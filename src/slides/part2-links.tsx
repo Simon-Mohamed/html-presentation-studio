@@ -128,6 +128,7 @@ function SeminarPage({ linked }: { linked: boolean }) {
 export const PART2_LINKS: SlideDef[] = [
   /* P2-1 — Part 2 title (red) */
   {
+    id: "html-part-2",
     title: "HTML — Part 2",
     steps: 1,
     render: (_s, n) => (
@@ -153,6 +154,7 @@ export const PART2_LINKS: SlideDef[] = [
   },
   /* P2-2 — course map, with progress */
   {
+    id: "course-map-part-2",
     title: "Course map — Part 2",
     steps: 1,
     render: (_s, n) => {
@@ -217,6 +219,7 @@ export const PART2_LINKS: SlideDef[] = [
   },
   /* P2-3 — the Quill project */
   {
+    id: "the-quill-project",
     title: "The Quill project",
     steps: 1,
     render: (_s, n) => (
@@ -254,6 +257,7 @@ export const PART2_LINKS: SlideDef[] = [
   },
   /* P2-4/5 — relative vs absolute */
   {
+    id: "relative-and-absolute-paths",
     title: "Relative and absolute paths",
     steps: 2,
     render: (s, n) => (
@@ -299,6 +303,7 @@ export const PART2_LINKS: SlideDef[] = [
   },
   /* P2-6 — Hyperlinks divider (ink) */
   {
+    id: "hyperlinks",
     title: "Hyperlinks",
     steps: 1,
     render: (_s, n) => (
@@ -318,6 +323,7 @@ export const PART2_LINKS: SlideDef[] = [
   },
   /* P2-7..9 — the anchor tag */
   {
+    id: "the-anchor-tag",
     title: "The anchor tag",
     steps: 3,
     render: (s, n) => (
@@ -413,6 +419,7 @@ export const PART2_LINKS: SlideDef[] = [
   },
   /* P2-10 — external vs internal */
   {
+    id: "external-and-internal-links",
     title: "External and internal links",
     steps: 1,
     render: (_s, n) => {
@@ -466,6 +473,7 @@ export const PART2_LINKS: SlideDef[] = [
   },
   /* P2-11..13 — links in a navigation list (ink) */
   {
+    id: "links-in-a-navigation-list",
     title: "Links in a navigation list",
     steps: 3,
     render: (s, n) => {
@@ -511,6 +519,7 @@ export const PART2_LINKS: SlideDef[] = [
   },
   /* P2-14 — the id attribute */
   {
+    id: "the-id-attribute",
     title: "The id attribute",
     steps: 1,
     render: (_s, n) => (
@@ -557,6 +566,7 @@ export const PART2_LINKS: SlideDef[] = [
   },
   /* P2-15..17 — jumping within a page */
   {
+    id: "linking-to-an-id",
     title: "Linking to an id",
     steps: 3,
     render: (s, n) => (

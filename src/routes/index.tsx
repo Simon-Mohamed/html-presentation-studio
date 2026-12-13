@@ -2,17 +2,26 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { createFileRoute, useNavigate } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight, Copy, ListVideo, Maximize, Printer, X } from "lucide-react";
 
-import { FRAMES, SLIDES, TOTAL_FRAMES } from "@/slides/slides";
+import { FRAMES, TOTAL_FRAMES } from "@/slides/slides";
+import { frameFromSearch, searchForFrame, type SlideSearch } from "@/slides/navigation";
 
 const DECK_W = 1920;
 const DECK_H = 1080;
 
-export function parseSlideSearch(search: Record<string, unknown>) {
-  const rawSlide = search["slide"];
-  const slide = typeof rawSlide === "number" ? rawSlide : Number(rawSlide);
-  const result: { slide: number; print?: true } = {
-    slide: Number.isSafeInteger(slide) && slide > 0 ? slide : 1,
-  };
+export function parseSlideSearch(search: Record<string, unknown>): SlideSearch {
+  const result: SlideSearch = {};
+  const rawId = search["s"];
+  if (typeof rawId === "string" && /^[a-z0-9-]{1,120}$/.test(rawId)) {
+    // Canonical link: `?s=<slide id>&step=<n>`; `step` counts the slide's builds from 1.
+    result.s = rawId;
+    const step = Number(search["step"]);
+    if (search["step"] !== undefined && Number.isSafeInteger(step) && step > 0) result.step = step;
+  } else {
+    // Legacy link: `?slide=N` is always frame N of the original deck.
+    const rawSlide = search["slide"];
+    const slide = typeof rawSlide === "number" ? rawSlide : Number(rawSlide);
+    result.slide = Number.isSafeInteger(slide) && slide > 0 ? slide : 1;
+  }
   const rawPrint = search["print"];
   if (rawPrint !== undefined && rawPrint !== false && rawPrint !== "false" && rawPrint !== "0") {
     result.print = true;
@@ -56,14 +65,14 @@ function Index() {
 
   const totalSlides = TOTAL_FRAMES;
   const printing = search.print === true;
-  const activeSlide = Math.max(1, Math.min(search.slide, totalSlides));
+  const activeSlide = frameFromSearch(search);
 
   const frame = FRAMES[activeSlide - 1]!;
 
   const goToSlide = useCallback(
     (requestedSlide: number) => {
       const boundedSlide = Math.min(totalSlides, Math.max(1, Math.trunc(requestedSlide)));
-      void navigate({ search: { slide: boundedSlide }, replace: true });
+      void navigate({ search: searchForFrame(boundedSlide), replace: true });
     },
     [navigate, totalSlides],
   );
@@ -83,9 +92,16 @@ function Index() {
     return () => observer.disconnect();
   }, [printing]);
 
+  // Rewrite legacy (`?slide=N`) or invalid links to the canonical `?s=<id>&step=<n>` form.
+  // A bare `/` (or `?slide=1`) already means the first page and is left alone.
   useEffect(() => {
-    if (!printing && activeSlide !== search.slide) goToSlide(activeSlide);
-  }, [activeSlide, goToSlide, search.slide, printing]);
+    if (printing) return;
+    const canonical = searchForFrame(activeSlide);
+    const isFirstPageDefault = search.s === undefined && activeSlide === 1;
+    if (!isFirstPageDefault && (search.s !== canonical.s || search.step !== canonical.step)) {
+      goToSlide(activeSlide);
+    }
+  }, [activeSlide, goToSlide, search.s, search.step, printing]);
 
   useEffect(() => {
     document.title = printing
@@ -187,7 +203,7 @@ function Index() {
         </div>
         {FRAMES.map((f, i) => (
           <div key={i} className="print-slide">
-            {SLIDES[f.slide]!.render(f.step, i + 1)}
+            {f.slide.render(f.build, i + 1)}
           </div>
         ))}
       </div>
@@ -226,7 +242,7 @@ function Index() {
                   onClick={() => goToSlide(slideNumber)}
                 >
                   <span className="slide-list-number">{String(slideNumber).padStart(2, "0")}</span>
-                  <span>{SLIDES[FRAMES[slideNumber - 1]!.slide]!.title}</span>
+                  <span>{FRAMES[slideNumber - 1]!.slide.title}</span>
                 </button>
               ))}
             </div>
@@ -242,7 +258,7 @@ function Index() {
           <div className="stage-viewport" ref={viewportRef}>
             <div className="deck-scaler" style={{ transform: `scale(${scale})` }}>
               <div key={activeSlide} className="h-full w-full">
-                {SLIDES[frame.slide]!.render(frame.step, activeSlide)}
+                {frame.slide.render(frame.build, activeSlide)}
               </div>
             </div>
           </div>

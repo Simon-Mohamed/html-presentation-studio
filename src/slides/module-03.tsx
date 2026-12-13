@@ -8,6 +8,7 @@ const M3 = "03 · Hyperlinks & attributes";
 export const MODULE_03: SlideDef[] = [
   /* 77 — module opener (red) */
   {
+    id: "hyperlinks-and-attributes",
     title: "Hyperlinks & attributes",
     steps: 1,
     render: (_s, n) => (
@@ -16,6 +17,7 @@ export const MODULE_03: SlideDef[] = [
   },
   /* 78 — file paths divider (ink) */
   {
+    id: "file-paths",
     title: "File paths",
     steps: 1,
     render: (_s, n) => (
@@ -34,6 +36,7 @@ export const MODULE_03: SlideDef[] = [
   },
   /* 79 — how computers have developed: a timeline */
   {
+    id: "how-computers-have-developed",
     title: "How computers have developed",
     steps: 1,
     render: (_s, n) => (
@@ -61,6 +64,7 @@ export const MODULE_03: SlideDef[] = [
   },
   /* 80 — text-based computers (ink terminal) */
   {
+    id: "textbased-computers",
     title: "Text-based computers",
     steps: 1,
     render: (_s, n) => (
@@ -101,6 +105,7 @@ export const MODULE_03: SlideDef[] = [
   },
   /* 81 — graphical computers */
   {
+    id: "graphical-computers",
     title: "Graphical computers",
     steps: 1,
     render: (_s, n) => (
@@ -162,6 +167,7 @@ export const MODULE_03: SlideDef[] = [
   },
   /* 82 — directory structure */
   {
+    id: "directory-structure",
     title: "Directory structure",
     steps: 1,
     render: (_s, n) => (
@@ -218,6 +224,7 @@ export const MODULE_03: SlideDef[] = [
   },
   /* 83 — absolute file paths */
   {
+    id: "absolute-file-paths",
     title: "Absolute file paths",
     steps: 1,
     render: (_s, n) => (
@@ -261,6 +268,7 @@ export const MODULE_03: SlideDef[] = [
   },
   /* 84 — relative file paths */
   {
+    id: "relative-file-paths",
     title: "Relative file paths",
     steps: 1,
     render: (_s, n) => (

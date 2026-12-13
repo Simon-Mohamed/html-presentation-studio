@@ -273,6 +273,7 @@ const SEC_C = C.section;
 
 export const PART3_SCIENCE: SlideDef[] = [
   {
+    id: "scientific-html",
     title: "Scientific HTML",
     steps: 1,
     render: (_s, n) => (
@@ -293,6 +294,7 @@ export const PART3_SCIENCE: SlideDef[] = [
     ),
   },
   {
+    id: "tables",
     title: "Tables",
     steps: 1,
     render: (_s, n) => (
@@ -312,6 +314,7 @@ export const PART3_SCIENCE: SlideDef[] = [
   },
   /* what is a table */
   {
+    id: "what-is-a-table",
     title: "What is a table?",
     steps: 1,
     render: (_s, n) => (
@@ -358,6 +361,7 @@ export const PART3_SCIENCE: SlideDef[] = [
   },
   /* table elements */
   {
+    id: "table-elements",
     title: "Table elements",
     steps: 5,
     render: (s, n) => {
@@ -413,6 +417,7 @@ export const PART3_SCIENCE: SlideDef[] = [
   },
   /* colspan */
   {
+    id: "col-span",
     title: "Col span",
     steps: 2,
     render: (s, n) => (
@@ -491,6 +496,7 @@ export const PART3_SCIENCE: SlideDef[] = [
   },
   /* rowspan */
   {
+    id: "row-span",
     title: "Row span",
     steps: 2,
     render: (s, n) => (
@@ -606,6 +612,7 @@ export const PART3_SCIENCE: SlideDef[] = [
   },
   /* complete table in code */
   {
+    id: "a-complete-table",
     title: "A complete table",
     steps: 1,
     render: (_s, n) => (
@@ -676,6 +683,7 @@ export const PART3_SCIENCE: SlideDef[] = [
   },
   /* evolution of layouts */
   {
+    id: "evolution-of-layouts",
     title: "Evolution of layouts",
     steps: 2,
     render: (s, n) => (
@@ -720,6 +728,7 @@ export const PART3_SCIENCE: SlideDef[] = [
     ),
   },
   {
+    id: "scientific-elements",
     title: "Scientific elements",
     steps: 1,
     render: (_s, n) => (
@@ -734,6 +743,7 @@ export const PART3_SCIENCE: SlideDef[] = [
   },
   /* history 1 */
   {
+    id: "a-brief-history-of-html",
     title: "A brief history of HTML",
     steps: 1,
     render: (_s, n) => (
@@ -765,6 +775,7 @@ export const PART3_SCIENCE: SlideDef[] = [
   },
   /* history 2 */
   {
+    id: "html-for-scientists",
     title: "HTML for scientists",
     steps: 1,
     render: (_s, n) => (
@@ -786,6 +797,7 @@ export const PART3_SCIENCE: SlideDef[] = [
   },
   /* sup & sub */
   {
+    id: "superscript-and-subscript",
     title: "Superscript and subscript",
     steps: 2,
     render: (s, n) => (
@@ -833,6 +845,7 @@ export const PART3_SCIENCE: SlideDef[] = [
   },
   /* figure */
   {
+    id: "figure-and-figcaption",
     title: "Figure and figcaption",
     steps: 2,
     render: (s, n) => (
@@ -884,6 +897,7 @@ export const PART3_SCIENCE: SlideDef[] = [
   },
   /* finale */
   {
+    id: "html-complete",
     title: "HTML — complete",
     steps: 1,
     render: (_s, n) => (

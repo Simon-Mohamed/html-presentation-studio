@@ -37,12 +37,14 @@ function HierarchyRow({ show, code, chips }: { show: boolean; code: string; chip
 export const MODULE_02: SlideDef[] = [
   /* 38 — module opener (red) */
   {
+    id: "html-text",
     title: "HTML text",
     steps: 1,
     render: (_s, n) => <ModuleOpener n={n} num="02" kicker="Module 02" title="HTML text" />,
   },
   /* 39 — headings divider (ink) */
   {
+    id: "headings",
     title: "Headings",
     steps: 1,
     render: (_s, n) => (
@@ -57,6 +59,7 @@ export const MODULE_02: SlideDef[] = [
   },
   /* 40–41 — what are headings? */
   {
+    id: "what-are-headings",
     title: "What are headings?",
     steps: 2,
     render: (s, n) => (
@@ -92,6 +95,7 @@ export const MODULE_02: SlideDef[] = [
   },
   /* 42–43 — the heading tag */
   {
+    id: "the-heading-tag",
     title: "The heading tag",
     steps: 2,
     render: (s, n) => (
@@ -139,6 +143,7 @@ export const MODULE_02: SlideDef[] = [
   },
   /* 44–50 — heading hierarchy */
   {
+    id: "heading-hierarchy",
     title: "Heading hierarchy",
     steps: 7,
     render: (s, n) => {
@@ -233,6 +238,7 @@ export const MODULE_02: SlideDef[] = [
   },
   /* 51–53 — spot the headings */
   {
+    id: "headings-in-a-real-homepage",
     title: "Headings in a real homepage",
     steps: 3,
     render: (s, n) => (
@@ -263,6 +269,7 @@ export const MODULE_02: SlideDef[] = [
   },
   /* 54 — paragraphs divider (ink) */
   {
+    id: "paragraphs",
     title: "Paragraphs",
     steps: 1,
     render: (_s, n) => (
@@ -277,6 +284,7 @@ export const MODULE_02: SlideDef[] = [
   },
   /* 55–57 — what are paragraphs? */
   {
+    id: "what-are-paragraphs",
     title: "What are paragraphs?",
     steps: 3,
     render: (s, n) => (
@@ -335,6 +343,7 @@ export const MODULE_02: SlideDef[] = [
   },
   /* 58 — the paragraph tag (ink, key syntax) */
   {
+    id: "the-paragraph-tag",
     title: "The paragraph tag",
     steps: 1,
     render: (_s, n) => (
@@ -359,6 +368,7 @@ export const MODULE_02: SlideDef[] = [
   },
   /* 59–61 — spot the paragraphs */
   {
+    id: "paragraphs-in-a-real-homepage",
     title: "Paragraphs in a real homepage",
     steps: 3,
     render: (s, n) => (
@@ -387,6 +397,7 @@ export const MODULE_02: SlideDef[] = [
   },
   /* 62 — lists divider (ink) */
   {
+    id: "lists",
     title: "Lists",
     steps: 1,
     render: (_s, n) => (
@@ -401,6 +412,7 @@ export const MODULE_02: SlideDef[] = [
   },
   /* 63 — list types: side-by-side contrast */
   {
+    id: "list-types",
     title: "List types",
     steps: 1,
     render: (_s, n) => (
@@ -452,6 +464,7 @@ export const MODULE_02: SlideDef[] = [
   },
   /* 64 — ordered list */
   {
+    id: "ordered-list",
     title: "Ordered list",
     steps: 1,
     render: (_s, n) => (
@@ -496,6 +509,7 @@ export const MODULE_02: SlideDef[] = [
   },
   /* 65 — ordered list tags (ink, code) */
   {
+    id: "ordered-list-tags",
     title: "Ordered list tags",
     steps: 1,
     render: (_s, n) => (
@@ -531,6 +545,7 @@ export const MODULE_02: SlideDef[] = [
   },
   /* 66 — unordered list */
   {
+    id: "unordered-list",
     title: "Unordered list",
     steps: 1,
     render: (_s, n) => (
@@ -573,6 +588,7 @@ export const MODULE_02: SlideDef[] = [
   },
   /* 67 — unordered list tags (ink, code) */
   {
+    id: "unordered-list-tags",
     title: "Unordered list tags",
     steps: 1,
     render: (_s, n) => (
@@ -600,6 +616,7 @@ export const MODULE_02: SlideDef[] = [
   },
   /* 68 — nested lists */
   {
+    id: "nested-lists",
     title: "Nested lists",
     steps: 1,
     render: (_s, n) => (
@@ -640,6 +657,7 @@ export const MODULE_02: SlideDef[] = [
   },
   /* 69 — nested list combinations: a 2×2 matrix */
   {
+    id: "nested-list-combinations",
     title: "Nested list combinations",
     steps: 1,
     render: (_s, n) => (
@@ -690,6 +708,7 @@ export const MODULE_02: SlideDef[] = [
   },
   /* 70–71 — spot the lists */
   {
+    id: "lists-in-a-real-homepage",
     title: "Lists in a real homepage",
     steps: 2,
     render: (s, n) => (
@@ -726,6 +745,7 @@ export const MODULE_02: SlideDef[] = [
   },
   /* 72 — comments divider (ink) */
   {
+    id: "comments",
     title: "Comments",
     steps: 1,
     render: (_s, n) => (
@@ -740,6 +760,7 @@ export const MODULE_02: SlideDef[] = [
   },
   /* 73 — what are comments? */
   {
+    id: "what-are-comments",
     title: "What are comments?",
     steps: 1,
     render: (_s, n) => {
@@ -788,6 +809,7 @@ export const MODULE_02: SlideDef[] = [
   },
   /* 74 — comment syntax (ink) */
   {
+    id: "comment-syntax",
     title: "Comment syntax",
     steps: 1,
     render: (_s, n) => (
@@ -834,6 +856,7 @@ export const MODULE_02: SlideDef[] = [
   },
   /* 75 — DevTools divider (ink) */
   {
+    id: "chrome-devtools",
     title: "Chrome DevTools",
     steps: 1,
     render: (_s, n) => (
@@ -848,6 +871,7 @@ export const MODULE_02: SlideDef[] = [
   },
   /* 76 — what are Chrome DevTools? */
   {
+    id: "what-are-chrome-devtools",
     title: "What are Chrome DevTools?",
     steps: 1,
     render: (_s, n) => {

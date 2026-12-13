@@ -67,6 +67,7 @@ function Step({ n, text }: { n: number; text: string }) {
 
 export const PART2_FORMS: SlideDef[] = [
   {
+    id: "html-forms",
     title: "HTML forms",
     steps: 1,
     render: (_s, n) => (
@@ -87,6 +88,7 @@ export const PART2_FORMS: SlideDef[] = [
   },
   /* form tag, 3 steps */
   {
+    id: "the-form-tag",
     title: "The form tag",
     steps: 3,
     render: (s, n) => (
@@ -145,6 +147,7 @@ export const PART2_FORMS: SlideDef[] = [
   },
   /* http methods */
   {
+    id: "http-methods",
     title: "HTTP methods",
     steps: 1,
     render: (_s, n) => (
@@ -184,6 +187,7 @@ export const PART2_FORMS: SlideDef[] = [
   },
   /* GET vs POST request diagrams */
   {
+    id: "get-and-post-requests",
     title: "GET and POST requests",
     steps: 2,
     render: (s, n) => {
@@ -235,6 +239,7 @@ export const PART2_FORMS: SlideDef[] = [
   },
   /* get vs post summary: two examples */
   {
+    id: "get-vs-post-at-a-glance",
     title: "GET vs POST at a glance",
     steps: 1,
     render: (_s, n) => (
@@ -261,6 +266,7 @@ export const PART2_FORMS: SlideDef[] = [
   },
   /* input types */
   {
+    id: "input-types",
     title: "Input types",
     steps: 4,
     render: (s, n) => {
@@ -314,6 +320,7 @@ export const PART2_FORMS: SlideDef[] = [
   },
   /* name attribute */
   {
+    id: "the-name-attribute",
     title: "The name attribute",
     steps: 2,
     render: (s, n) => (
@@ -353,6 +360,7 @@ export const PART2_FORMS: SlideDef[] = [
   },
   /* attribute gallery */
   {
+    id: "input-attributes",
     title: "Input attributes",
     steps: 1,
     render: (_s, n) => (
@@ -402,6 +410,7 @@ export const PART2_FORMS: SlideDef[] = [
   },
   /* min/max */
   {
+    id: "limits-length-and-range",
     title: "Limits: length and range",
     steps: 1,
     render: (_s, n) => (
@@ -432,6 +441,7 @@ export const PART2_FORMS: SlideDef[] = [
   },
   /* label */
   {
+    id: "label",
     title: "Label",
     steps: 2,
     render: (s, n) => (
@@ -478,6 +488,7 @@ export const PART2_FORMS: SlideDef[] = [
   },
   /* textarea */
   {
+    id: "textarea",
     title: "Textarea",
     steps: 1,
     render: (_s, n) => (
@@ -518,6 +529,7 @@ export const PART2_FORMS: SlideDef[] = [
   },
   /* select */
   {
+    id: "select",
     title: "Select",
     steps: 2,
     render: (s, n) => (
@@ -568,6 +580,7 @@ export const PART2_FORMS: SlideDef[] = [
   },
   /* button */
   {
+    id: "button",
     title: "Button",
     steps: 2,
     render: (s, n) => (
@@ -609,6 +622,7 @@ export const PART2_FORMS: SlideDef[] = [
   },
   /* put together, 3 steps */
   {
+    id: "putting-it-together",
     title: "Putting it together",
     steps: 3,
     render: (s, n) => (
@@ -631,6 +645,7 @@ export const PART2_FORMS: SlideDef[] = [
   },
   /* submitted data */
   {
+    id: "what-gets-submitted",
     title: "What gets submitted",
     steps: 2,
     render: (s, n) => (
@@ -664,6 +679,7 @@ export const PART2_FORMS: SlideDef[] = [
   },
   /* checkbox */
   {
+    id: "checkboxes",
     title: "Checkboxes",
     steps: 2,
     render: (s, n) => (
@@ -707,6 +723,7 @@ export const PART2_FORMS: SlideDef[] = [
   },
   /* radio */
   {
+    id: "radio-buttons",
     title: "Radio buttons",
     steps: 2,
     render: (s, n) => (
@@ -751,6 +768,7 @@ export const PART2_FORMS: SlideDef[] = [
   },
   /* recap */
   {
+    id: "forms-recap",
     title: "Forms recap",
     steps: 1,
     render: (_s, n) => (

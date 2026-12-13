@@ -39,6 +39,7 @@ function Dolphin({ w = 360 }: { w?: number }) {
 
 export const PART2_IMAGES: SlideDef[] = [
   {
+    id: "selfclosing-tags-and-images",
     title: "Self-closing tags & images",
     steps: 1,
     render: (_s, n) => (
@@ -59,6 +60,7 @@ export const PART2_IMAGES: SlideDef[] = [
   },
   /* wrapping vs self-closing */
   {
+    id: "wrapping-vs-selfclosing-tags",
     title: "Wrapping vs self-closing tags",
     steps: 2,
     render: (s, n) => (
@@ -90,6 +92,7 @@ export const PART2_IMAGES: SlideDef[] = [
   },
   /* void list */
   {
+    id: "void-elements",
     title: "Void elements",
     steps: 1,
     render: (_s, n) => (
@@ -121,6 +124,7 @@ export const PART2_IMAGES: SlideDef[] = [
   },
   /* hr / br */
   {
+    id: "hr-and-br",
     title: "hr and br",
     steps: 1,
     render: (_s, n) => (
@@ -153,6 +157,7 @@ export const PART2_IMAGES: SlideDef[] = [
   },
   /* images divider */
   {
+    id: "images",
     title: "Images",
     steps: 1,
     render: (_s, n) => (
@@ -173,6 +178,7 @@ export const PART2_IMAGES: SlideDef[] = [
   },
   /* img anatomy */
   {
+    id: "the-img-tag",
     title: "The img tag",
     steps: 3,
     render: (s, n) => (
@@ -227,6 +233,7 @@ export const PART2_IMAGES: SlideDef[] = [
   },
   /* remote vs local */
   {
+    id: "local-vs-remote-images",
     title: "Local vs remote images",
     steps: 2,
     render: (s, n) => (
@@ -265,6 +272,7 @@ export const PART2_IMAGES: SlideDef[] = [
   },
   /* alt text */
   {
+    id: "alternative-text",
     title: "Alternative text",
     steps: 2,
     render: (s, n) => (
@@ -307,6 +315,7 @@ export const PART2_IMAGES: SlideDef[] = [
   },
   /* raster vs vector */
   {
+    id: "raster-vs-vector",
     title: "Raster vs vector",
     steps: 2,
     render: (s, n) => {
@@ -357,6 +366,7 @@ export const PART2_IMAGES: SlideDef[] = [
   },
   /* svg inline */
   {
+    id: "inline-svg",
     title: "Inline SVG",
     steps: 1,
     render: (_s, n) => (
@@ -405,6 +415,7 @@ export const PART2_IMAGES: SlideDef[] = [
   },
   /* svg two ways */
   {
+    id: "two-ways-to-use-svg",
     title: "Two ways to use SVG",
     steps: 2,
     render: (s, n) => (

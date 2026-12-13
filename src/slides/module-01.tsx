@@ -76,6 +76,7 @@ const ico = "h-[48px] w-[48px]";
 export const MODULE_01: SlideDef[] = [
   /* 1 — title (red) */
   {
+    id: "html-presentation-slides",
     title: "HTML — presentation slides",
     steps: 1,
     render: (_s, n) => (
@@ -93,6 +94,7 @@ export const MODULE_01: SlideDef[] = [
   },
   /* 2 — course map: a roadmap, not a grid of cards */
   {
+    id: "course-map",
     title: "Course map",
     steps: 1,
     render: (_s, n) => {
@@ -147,6 +149,7 @@ export const MODULE_01: SlideDef[] = [
   },
   /* 3–4 — module opener (red) */
   {
+    id: "introduction-to-html",
     title: "Introduction to HTML",
     steps: 2,
     render: (s, n) => (
@@ -161,6 +164,7 @@ export const MODULE_01: SlideDef[] = [
   },
   /* 5–6 — What is HTML? (ink, key concept) */
   {
+    id: "what-is-html",
     title: "What is HTML?",
     steps: 2,
     render: (s, n) => {
@@ -223,6 +227,7 @@ export const MODULE_01: SlideDef[] = [
   },
   /* 7 — a page and its parts */
   {
+    id: "a-page-and-its-parts",
     title: "A page and its parts",
     steps: 1,
     render: (_s, n) => (
@@ -273,6 +278,7 @@ export const MODULE_01: SlideDef[] = [
   },
   /* 8 — foundation (ink): a stack, HTML at the base */
   {
+    id: "the-foundation-of-a-webpage",
     title: "The foundation of a webpage",
     steps: 1,
     render: (_s, n) => {
@@ -333,6 +339,7 @@ export const MODULE_01: SlideDef[] = [
   },
   /* 9–11 — HTML tags */
   {
+    id: "html-tags",
     title: "HTML tags",
     steps: 3,
     render: (s, n) => (
@@ -390,6 +397,7 @@ export const MODULE_01: SlideDef[] = [
   },
   /* 12 — list of tags */
   {
+    id: "list-of-html-tags",
     title: "List of HTML tags",
     steps: 1,
     render: (_s, n) => (
@@ -408,6 +416,7 @@ export const MODULE_01: SlideDef[] = [
   },
   /* 13 — HTML files (ink divider) */
   {
+    id: "html-files",
     title: "HTML files",
     steps: 1,
     render: (_s, n) => (
@@ -422,6 +431,7 @@ export const MODULE_01: SlideDef[] = [
   },
   /* 14 — file types: document sheets */
   {
+    id: "file-types",
     title: "File types",
     steps: 1,
     render: (_s, n) => {
@@ -482,6 +492,7 @@ export const MODULE_01: SlideDef[] = [
   },
   /* 15 — creating, editing, viewing: two pipelines */
   {
+    id: "creating-editing-and-viewing-files",
     title: "Creating, editing and viewing files",
     steps: 1,
     render: (_s, n) => {
@@ -555,6 +566,7 @@ export const MODULE_01: SlideDef[] = [
   },
   /* 16 — saving HTML files (red, impact) */
   {
+    id: "saving-html-files",
     title: "Saving HTML files",
     steps: 1,
     render: (_s, n) => (
@@ -583,6 +595,7 @@ export const MODULE_01: SlideDef[] = [
   },
   /* 17–18 — boilerplate: contract analogy, then the incomplete page */
   {
+    id: "html-document-structure-boilerplate",
     title: "HTML document structure — boilerplate",
     steps: 2,
     render: (s, n) => (
@@ -631,6 +644,7 @@ export const MODULE_01: SlideDef[] = [
   },
   /* 19–20 — the template */
   {
+    id: "html-document-structure-template",
     title: "HTML document structure — template",
     steps: 2,
     render: (s, n) => (
@@ -661,6 +675,7 @@ export const MODULE_01: SlideDef[] = [
   },
   /* 21–22 — DOCTYPE */
   {
+    id: "doctype",
     title: "DOCTYPE",
     steps: 2,
     render: (s, n) => (
@@ -721,6 +736,7 @@ export const MODULE_01: SlideDef[] = [
   },
   /* 23–25 — the html tag */
   {
+    id: "the-html-tag",
     title: "The html tag",
     steps: 3,
     render: (s, n) => (
@@ -761,6 +777,7 @@ export const MODULE_01: SlideDef[] = [
   },
   /* 26–28 — the head tag */
   {
+    id: "the-head-tag",
     title: "The head tag",
     steps: 3,
     render: (s, n) => (
@@ -801,6 +818,7 @@ export const MODULE_01: SlideDef[] = [
   },
   /* 29–31 — the body tag */
   {
+    id: "the-body-tag",
     title: "The body tag",
     steps: 3,
     render: (s, n) => (
@@ -842,6 +860,7 @@ export const MODULE_01: SlideDef[] = [
   },
   /* 32 — boilerplate shortcut (ink) */
   {
+    id: "boilerplate-shortcut",
     title: "Boilerplate shortcut",
     steps: 1,
     render: (_s, n) => (
@@ -894,6 +913,7 @@ export const MODULE_01: SlideDef[] = [
   },
   /* 33 — nesting & indenting (ink divider) */
   {
+    id: "nesting-and-indenting",
     title: "Nesting & indenting",
     steps: 1,
     render: (_s, n) => (
@@ -908,6 +928,7 @@ export const MODULE_01: SlideDef[] = [
   },
   /* 34 — nesting */
   {
+    id: "nesting",
     title: "Nesting",
     steps: 1,
     render: (_s, n) => (
@@ -936,6 +957,7 @@ export const MODULE_01: SlideDef[] = [
   },
   /* 35 — nesting dolls (ink) */
   {
+    id: "nesting-dolls",
     title: "Nesting — dolls",
     steps: 1,
     render: (_s, n) => {
@@ -982,6 +1004,7 @@ export const MODULE_01: SlideDef[] = [
   },
   /* 36–37 — indenting: before / after */
   {
+    id: "indenting",
     title: "Indenting",
     steps: 2,
     render: (s, n) => {

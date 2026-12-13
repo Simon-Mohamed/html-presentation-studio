@@ -188,6 +188,7 @@ function OrbitSite({ s }: { s: number }) {
 export const PART3_CONTAINERS: SlideDef[] = [
   /* value attribute reminder */
   {
+    id: "value-attribute-reminder",
     title: "Value attribute reminder",
     steps: 2,
     render: (s, n) => (
@@ -231,6 +232,7 @@ export const PART3_CONTAINERS: SlideDef[] = [
   },
   /* checkbox vs radio */
   {
+    id: "checkbox-vs-radio-buttons",
     title: "Checkbox vs radio buttons",
     steps: 2,
     render: (s, n) => (
@@ -297,6 +299,7 @@ export const PART3_CONTAINERS: SlideDef[] = [
 
   /* ------------------------------ module 06 ------------------------------ */
   {
+    id: "containers-and-semantic-html",
     title: "Containers & semantic HTML",
     steps: 1,
     render: (_s, n) => (
@@ -310,6 +313,7 @@ export const PART3_CONTAINERS: SlideDef[] = [
     ),
   },
   {
+    id: "block-and-inline",
     title: "Block and inline",
     steps: 1,
     render: (_s, n) => (
@@ -324,6 +328,7 @@ export const PART3_CONTAINERS: SlideDef[] = [
   },
   /* what are block and inline */
   {
+    id: "what-are-block-and-inline-elements",
     title: "What are block and inline elements?",
     steps: 3,
     render: (s, n) => (
@@ -403,6 +408,7 @@ export const PART3_CONTAINERS: SlideDef[] = [
   },
   /* nesting: inline inside block */
   {
+    id: "nesting-inline-inside-block",
     title: "Nesting inline inside block",
     steps: 1,
     render: (_s, n) => (
@@ -446,6 +452,7 @@ export const PART3_CONTAINERS: SlideDef[] = [
   },
   /* invalid vs valid */
   {
+    id: "block-inside-inline",
     title: "Block inside inline",
     steps: 2,
     render: (s, n) => (
@@ -506,6 +513,7 @@ export const PART3_CONTAINERS: SlideDef[] = [
   },
   /* matrix */
   {
+    id: "nesting-rules-at-a-glance",
     title: "Nesting rules at a glance",
     steps: 2,
     render: (s, n) => {
@@ -549,6 +557,7 @@ export const PART3_CONTAINERS: SlideDef[] = [
     },
   },
   {
+    id: "div-and-span",
     title: "Div and span",
     steps: 1,
     render: (_s, n) => (
@@ -563,6 +572,7 @@ export const PART3_CONTAINERS: SlideDef[] = [
   },
   /* container analogy */
   {
+    id: "containers",
     title: "Containers",
     steps: 3,
     render: (s, n) => (
@@ -604,6 +614,7 @@ export const PART3_CONTAINERS: SlideDef[] = [
   },
   /* container definition */
   {
+    id: "containers-in-a-web-page",
     title: "Containers in a web page",
     steps: 2,
     render: (s, n) => (
@@ -643,6 +654,7 @@ export const PART3_CONTAINERS: SlideDef[] = [
   },
   /* div element */
   {
+    id: "the-div-element",
     title: "The div element",
     steps: 1,
     render: (_s, n) => (
@@ -682,6 +694,7 @@ export const PART3_CONTAINERS: SlideDef[] = [
   },
   /* inline containers */
   {
+    id: "inline-containers",
     title: "Inline containers",
     steps: 1,
     render: (_s, n) => (
@@ -740,6 +753,7 @@ export const PART3_CONTAINERS: SlideDef[] = [
   },
   /* span element */
   {
+    id: "the-span-element",
     title: "The span element",
     steps: 2,
     render: (s, n) => (
@@ -780,6 +794,7 @@ export const PART3_CONTAINERS: SlideDef[] = [
   },
   /* div vs span */
   {
+    id: "div-vs-span",
     title: "Div vs. span",
     steps: 1,
     render: (_s, n) => (
@@ -828,6 +843,7 @@ export const PART3_CONTAINERS: SlideDef[] = [
   },
   /* Quill homepage anatomy */
   {
+    id: "quill-homepage",
     title: "Quill homepage",
     steps: 4,
     render: (s, n) => {
@@ -872,6 +888,7 @@ export const PART3_CONTAINERS: SlideDef[] = [
 
   /* ----------------------------- semantic HTML ----------------------------- */
   {
+    id: "semantic-html",
     title: "Semantic HTML",
     steps: 1,
     render: (_s, n) => (
@@ -886,6 +903,7 @@ export const PART3_CONTAINERS: SlideDef[] = [
   },
   /* box analogy → tags */
   {
+    id: "containers-need-meaning",
     title: "Containers need meaning",
     steps: 2,
     render: (s, n) => (
@@ -917,6 +935,7 @@ export const PART3_CONTAINERS: SlideDef[] = [
   },
   /* definition + benefits */
   {
+    id: "what-is-semantic-html",
     title: "What is semantic HTML?",
     steps: 3,
     render: (s, n) => {
@@ -961,6 +980,7 @@ export const PART3_CONTAINERS: SlideDef[] = [
   },
   /* wireframe build */
   {
+    id: "semantic-elements-in-a-wireframe",
     title: "Semantic elements in a wireframe",
     steps: 4,
     render: (s, n) => {
@@ -1020,6 +1040,7 @@ export const PART3_CONTAINERS: SlideDef[] = [
   },
   /* skeleton variants */
   {
+    id: "semantic-page-structure",
     title: "Semantic page structure",
     steps: 3,
     render: (s, n) => (
@@ -1046,6 +1067,7 @@ export const PART3_CONTAINERS: SlideDef[] = [
   },
   /* semantic vs div */
   {
+    id: "semantic-elements-vs-the-div-element",
     title: "Semantic elements vs. the div element",
     steps: 1,
     render: (_s, n) => (
@@ -1120,6 +1142,7 @@ export const PART3_CONTAINERS: SlideDef[] = [
   },
   /* Quill semantic mapping */
   {
+    id: "quill-homepage-semantic-structure",
     title: "Quill homepage — semantic structure",
     steps: 3,
     render: (s, n) => {
