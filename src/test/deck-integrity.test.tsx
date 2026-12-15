@@ -95,7 +95,9 @@ describe("Legacy ?slide=N links", () => {
 
 describe("Slide input-types (#82) is placed twice, by builds", () => {
   const placements = MANIFEST.flatMap((m) =>
-    m.entries.filter((e) => e.id === "input-types").map((e) => ({ module: m.id, builds: e.builds })),
+    m.entries
+      .filter((e) => e.id === "input-types")
+      .map((e) => ({ module: m.id, builds: e.builds })),
   );
 
   it("shows text and password in Forms and email and date in HTML5 form features", () => {

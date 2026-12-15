@@ -1,5 +1,5 @@
-import type { ReactNode } from "react";
 import { Anatomy, Callout, Card, Code, Notes, Slide, Split, Title } from "./parts";
+import { TabMock, HeadRow } from "./new-parts";
 import { M1 } from "./module-01";
 import type { SlideDef } from "./slides";
 
@@ -8,37 +8,6 @@ import type { SlideDef } from "./slides";
  * Content comes only from the instructor's handwritten notes (pages 5–7) and the demo files
  * (`demo.txt`, `index.html`). Plan ids: N-06 … N-13.
  */
-
-/** A browser tab with the page title, drawn with plain shapes (no screenshot). */
-function TabMock({ title }: { title: string }) {
-  return (
-    <div className="browser">
-      <div className="browser-bar">
-        <i />
-        <i />
-        <i />
-        <span
-          className="rounded-t-[14px] bg-white px-6 py-1 text-[26px] font-semibold text-ink"
-          style={{ minWidth: 360 }}
-        >
-          {title}
-        </span>
-      </div>
-      <div className="flex h-[210px] items-center justify-center text-[28px] opacity-60">
-        The tab shows the title; the page content is below.
-      </div>
-    </div>
-  );
-}
-
-function HeadRow({ name, text }: { name: string; text: ReactNode }) {
-  return (
-    <Card className="!p-7">
-      <div className="slide-mono text-[34px] font-bold text-primary">{name}</div>
-      <div className="mt-2 text-[28px] leading-[1.3] opacity-80">{text}</div>
-    </Card>
-  );
-}
 
 export const NEW_STRUCTURE: SlideDef[] = [
   /* N-06 — what is an attribute (notes p5) */

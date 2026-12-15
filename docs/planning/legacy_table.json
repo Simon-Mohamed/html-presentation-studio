@@ -1,0 +1,1107 @@
+{
+"1": {
+"id": "html-presentation-slides",
+"build": 0,
+"title": "HTML \u2014 presentation slides"
+},
+"2": {
+"id": "course-map",
+"build": 0,
+"title": "Course map"
+},
+"3": {
+"id": "introduction-to-html",
+"build": 0,
+"title": "Introduction to HTML"
+},
+"4": {
+"id": "introduction-to-html",
+"build": 1,
+"title": "Introduction to HTML"
+},
+"5": {
+"id": "what-is-html",
+"build": 0,
+"title": "What is HTML?"
+},
+"6": {
+"id": "what-is-html",
+"build": 1,
+"title": "What is HTML?"
+},
+"7": {
+"id": "a-page-and-its-parts",
+"build": 0,
+"title": "A page and its parts"
+},
+"8": {
+"id": "the-foundation-of-a-webpage",
+"build": 0,
+"title": "The foundation of a webpage"
+},
+"9": {
+"id": "html-tags",
+"build": 0,
+"title": "HTML tags"
+},
+"10": {
+"id": "html-tags",
+"build": 1,
+"title": "HTML tags"
+},
+"11": {
+"id": "html-tags",
+"build": 2,
+"title": "HTML tags"
+},
+"12": {
+"id": "list-of-html-tags",
+"build": 0,
+"title": "List of HTML tags"
+},
+"13": {
+"id": "html-files",
+"build": 0,
+"title": "HTML files"
+},
+"14": {
+"id": "file-types",
+"build": 0,
+"title": "File types"
+},
+"15": {
+"id": "creating-editing-and-viewing-files",
+"build": 0,
+"title": "Creating, editing and viewing files"
+},
+"16": {
+"id": "saving-html-files",
+"build": 0,
+"title": "Saving HTML files"
+},
+"17": {
+"id": "html-document-structure-boilerplate",
+"build": 0,
+"title": "HTML document structure \u2014 boilerplate"
+},
+"18": {
+"id": "html-document-structure-boilerplate",
+"build": 1,
+"title": "HTML document structure \u2014 boilerplate"
+},
+"19": {
+"id": "html-document-structure-template",
+"build": 0,
+"title": "HTML document structure \u2014 template"
+},
+"20": {
+"id": "html-document-structure-template",
+"build": 1,
+"title": "HTML document structure \u2014 template"
+},
+"21": {
+"id": "doctype",
+"build": 0,
+"title": "DOCTYPE"
+},
+"22": {
+"id": "doctype",
+"build": 1,
+"title": "DOCTYPE"
+},
+"23": {
+"id": "the-html-tag",
+"build": 0,
+"title": "The html tag"
+},
+"24": {
+"id": "the-html-tag",
+"build": 1,
+"title": "The html tag"
+},
+"25": {
+"id": "the-html-tag",
+"build": 2,
+"title": "The html tag"
+},
+"26": {
+"id": "the-head-tag",
+"build": 0,
+"title": "The head tag"
+},
+"27": {
+"id": "the-head-tag",
+"build": 1,
+"title": "The head tag"
+},
+"28": {
+"id": "the-head-tag",
+"build": 2,
+"title": "The head tag"
+},
+"29": {
+"id": "the-body-tag",
+"build": 0,
+"title": "The body tag"
+},
+"30": {
+"id": "the-body-tag",
+"build": 1,
+"title": "The body tag"
+},
+"31": {
+"id": "the-body-tag",
+"build": 2,
+"title": "The body tag"
+},
+"32": {
+"id": "boilerplate-shortcut",
+"build": 0,
+"title": "Boilerplate shortcut"
+},
+"33": {
+"id": "nesting-and-indenting",
+"build": 0,
+"title": "Nesting & indenting"
+},
+"34": {
+"id": "nesting",
+"build": 0,
+"title": "Nesting"
+},
+"35": {
+"id": "nesting-dolls",
+"build": 0,
+"title": "Nesting \u2014 dolls"
+},
+"36": {
+"id": "indenting",
+"build": 0,
+"title": "Indenting"
+},
+"37": {
+"id": "indenting",
+"build": 1,
+"title": "Indenting"
+},
+"38": {
+"id": "html-text",
+"build": 0,
+"title": "HTML text"
+},
+"39": {
+"id": "headings",
+"build": 0,
+"title": "Headings"
+},
+"40": {
+"id": "what-are-headings",
+"build": 0,
+"title": "What are headings?"
+},
+"41": {
+"id": "what-are-headings",
+"build": 1,
+"title": "What are headings?"
+},
+"42": {
+"id": "the-heading-tag",
+"build": 0,
+"title": "The heading tag"
+},
+"43": {
+"id": "the-heading-tag",
+"build": 1,
+"title": "The heading tag"
+},
+"44": {
+"id": "heading-hierarchy",
+"build": 0,
+"title": "Heading hierarchy"
+},
+"45": {
+"id": "heading-hierarchy",
+"build": 1,
+"title": "Heading hierarchy"
+},
+"46": {
+"id": "heading-hierarchy",
+"build": 2,
+"title": "Heading hierarchy"
+},
+"47": {
+"id": "heading-hierarchy",
+"build": 3,
+"title": "Heading hierarchy"
+},
+"48": {
+"id": "heading-hierarchy",
+"build": 4,
+"title": "Heading hierarchy"
+},
+"49": {
+"id": "heading-hierarchy",
+"build": 5,
+"title": "Heading hierarchy"
+},
+"50": {
+"id": "heading-hierarchy",
+"build": 6,
+"title": "Heading hierarchy"
+},
+"51": {
+"id": "headings-in-a-real-homepage",
+"build": 0,
+"title": "Headings in a real homepage"
+},
+"52": {
+"id": "headings-in-a-real-homepage",
+"build": 1,
+"title": "Headings in a real homepage"
+},
+"53": {
+"id": "headings-in-a-real-homepage",
+"build": 2,
+"title": "Headings in a real homepage"
+},
+"54": {
+"id": "paragraphs",
+"build": 0,
+"title": "Paragraphs"
+},
+"55": {
+"id": "what-are-paragraphs",
+"build": 0,
+"title": "What are paragraphs?"
+},
+"56": {
+"id": "what-are-paragraphs",
+"build": 1,
+"title": "What are paragraphs?"
+},
+"57": {
+"id": "what-are-paragraphs",
+"build": 2,
+"title": "What are paragraphs?"
+},
+"58": {
+"id": "the-paragraph-tag",
+"build": 0,
+"title": "The paragraph tag"
+},
+"59": {
+"id": "paragraphs-in-a-real-homepage",
+"build": 0,
+"title": "Paragraphs in a real homepage"
+},
+"60": {
+"id": "paragraphs-in-a-real-homepage",
+"build": 1,
+"title": "Paragraphs in a real homepage"
+},
+"61": {
+"id": "paragraphs-in-a-real-homepage",
+"build": 2,
+"title": "Paragraphs in a real homepage"
+},
+"62": {
+"id": "lists",
+"build": 0,
+"title": "Lists"
+},
+"63": {
+"id": "list-types",
+"build": 0,
+"title": "List types"
+},
+"64": {
+"id": "ordered-list",
+"build": 0,
+"title": "Ordered list"
+},
+"65": {
+"id": "ordered-list-tags",
+"build": 0,
+"title": "Ordered list tags"
+},
+"66": {
+"id": "unordered-list",
+"build": 0,
+"title": "Unordered list"
+},
+"67": {
+"id": "unordered-list-tags",
+"build": 0,
+"title": "Unordered list tags"
+},
+"68": {
+"id": "nested-lists",
+"build": 0,
+"title": "Nested lists"
+},
+"69": {
+"id": "nested-list-combinations",
+"build": 0,
+"title": "Nested list combinations"
+},
+"70": {
+"id": "lists-in-a-real-homepage",
+"build": 0,
+"title": "Lists in a real homepage"
+},
+"71": {
+"id": "lists-in-a-real-homepage",
+"build": 1,
+"title": "Lists in a real homepage"
+},
+"72": {
+"id": "comments",
+"build": 0,
+"title": "Comments"
+},
+"73": {
+"id": "what-are-comments",
+"build": 0,
+"title": "What are comments?"
+},
+"74": {
+"id": "comment-syntax",
+"build": 0,
+"title": "Comment syntax"
+},
+"75": {
+"id": "chrome-devtools",
+"build": 0,
+"title": "Chrome DevTools"
+},
+"76": {
+"id": "what-are-chrome-devtools",
+"build": 0,
+"title": "What are Chrome DevTools?"
+},
+"77": {
+"id": "hyperlinks-and-attributes",
+"build": 0,
+"title": "Hyperlinks & attributes"
+},
+"78": {
+"id": "file-paths",
+"build": 0,
+"title": "File paths"
+},
+"79": {
+"id": "how-computers-have-developed",
+"build": 0,
+"title": "How computers have developed"
+},
+"80": {
+"id": "textbased-computers",
+"build": 0,
+"title": "Text-based computers"
+},
+"81": {
+"id": "graphical-computers",
+"build": 0,
+"title": "Graphical computers"
+},
+"82": {
+"id": "directory-structure",
+"build": 0,
+"title": "Directory structure"
+},
+"83": {
+"id": "absolute-file-paths",
+"build": 0,
+"title": "Absolute file paths"
+},
+"84": {
+"id": "relative-file-paths",
+"build": 0,
+"title": "Relative file paths"
+},
+"85": {
+"id": "html-part-2",
+"build": 0,
+"title": "HTML \u2014 Part 2"
+},
+"86": {
+"id": "course-map-part-2",
+"build": 0,
+"title": "Course map \u2014 Part 2"
+},
+"87": {
+"id": "the-quill-project",
+"build": 0,
+"title": "The Quill project"
+},
+"88": {
+"id": "relative-and-absolute-paths",
+"build": 0,
+"title": "Relative and absolute paths"
+},
+"89": {
+"id": "relative-and-absolute-paths",
+"build": 1,
+"title": "Relative and absolute paths"
+},
+"90": {
+"id": "hyperlinks",
+"build": 0,
+"title": "Hyperlinks"
+},
+"91": {
+"id": "the-anchor-tag",
+"build": 0,
+"title": "The anchor tag"
+},
+"92": {
+"id": "the-anchor-tag",
+"build": 1,
+"title": "The anchor tag"
+},
+"93": {
+"id": "the-anchor-tag",
+"build": 2,
+"title": "The anchor tag"
+},
+"94": {
+"id": "external-and-internal-links",
+"build": 0,
+"title": "External and internal links"
+},
+"95": {
+"id": "links-in-a-navigation-list",
+"build": 0,
+"title": "Links in a navigation list"
+},
+"96": {
+"id": "links-in-a-navigation-list",
+"build": 1,
+"title": "Links in a navigation list"
+},
+"97": {
+"id": "links-in-a-navigation-list",
+"build": 2,
+"title": "Links in a navigation list"
+},
+"98": {
+"id": "the-id-attribute",
+"build": 0,
+"title": "The id attribute"
+},
+"99": {
+"id": "linking-to-an-id",
+"build": 0,
+"title": "Linking to an id"
+},
+"100": {
+"id": "linking-to-an-id",
+"build": 1,
+"title": "Linking to an id"
+},
+"101": {
+"id": "linking-to-an-id",
+"build": 2,
+"title": "Linking to an id"
+},
+"102": {
+"id": "selfclosing-tags-and-images",
+"build": 0,
+"title": "Self-closing tags & images"
+},
+"103": {
+"id": "wrapping-vs-selfclosing-tags",
+"build": 0,
+"title": "Wrapping vs self-closing tags"
+},
+"104": {
+"id": "wrapping-vs-selfclosing-tags",
+"build": 1,
+"title": "Wrapping vs self-closing tags"
+},
+"105": {
+"id": "void-elements",
+"build": 0,
+"title": "Void elements"
+},
+"106": {
+"id": "hr-and-br",
+"build": 0,
+"title": "hr and br"
+},
+"107": {
+"id": "images",
+"build": 0,
+"title": "Images"
+},
+"108": {
+"id": "the-img-tag",
+"build": 0,
+"title": "The img tag"
+},
+"109": {
+"id": "the-img-tag",
+"build": 1,
+"title": "The img tag"
+},
+"110": {
+"id": "the-img-tag",
+"build": 2,
+"title": "The img tag"
+},
+"111": {
+"id": "local-vs-remote-images",
+"build": 0,
+"title": "Local vs remote images"
+},
+"112": {
+"id": "local-vs-remote-images",
+"build": 1,
+"title": "Local vs remote images"
+},
+"113": {
+"id": "alternative-text",
+"build": 0,
+"title": "Alternative text"
+},
+"114": {
+"id": "alternative-text",
+"build": 1,
+"title": "Alternative text"
+},
+"115": {
+"id": "raster-vs-vector",
+"build": 0,
+"title": "Raster vs vector"
+},
+"116": {
+"id": "raster-vs-vector",
+"build": 1,
+"title": "Raster vs vector"
+},
+"117": {
+"id": "inline-svg",
+"build": 0,
+"title": "Inline SVG"
+},
+"118": {
+"id": "two-ways-to-use-svg",
+"build": 0,
+"title": "Two ways to use SVG"
+},
+"119": {
+"id": "two-ways-to-use-svg",
+"build": 1,
+"title": "Two ways to use SVG"
+},
+"120": {
+"id": "html-forms",
+"build": 0,
+"title": "HTML forms"
+},
+"121": {
+"id": "the-form-tag",
+"build": 0,
+"title": "The form tag"
+},
+"122": {
+"id": "the-form-tag",
+"build": 1,
+"title": "The form tag"
+},
+"123": {
+"id": "the-form-tag",
+"build": 2,
+"title": "The form tag"
+},
+"124": {
+"id": "http-methods",
+"build": 0,
+"title": "HTTP methods"
+},
+"125": {
+"id": "get-and-post-requests",
+"build": 0,
+"title": "GET and POST requests"
+},
+"126": {
+"id": "get-and-post-requests",
+"build": 1,
+"title": "GET and POST requests"
+},
+"127": {
+"id": "get-vs-post-at-a-glance",
+"build": 0,
+"title": "GET vs POST at a glance"
+},
+"128": {
+"id": "input-types",
+"build": 0,
+"title": "Input types"
+},
+"129": {
+"id": "input-types",
+"build": 1,
+"title": "Input types"
+},
+"130": {
+"id": "input-types",
+"build": 2,
+"title": "Input types"
+},
+"131": {
+"id": "input-types",
+"build": 3,
+"title": "Input types"
+},
+"132": {
+"id": "the-name-attribute",
+"build": 0,
+"title": "The name attribute"
+},
+"133": {
+"id": "the-name-attribute",
+"build": 1,
+"title": "The name attribute"
+},
+"134": {
+"id": "input-attributes",
+"build": 0,
+"title": "Input attributes"
+},
+"135": {
+"id": "limits-length-and-range",
+"build": 0,
+"title": "Limits: length and range"
+},
+"136": {
+"id": "label",
+"build": 0,
+"title": "Label"
+},
+"137": {
+"id": "label",
+"build": 1,
+"title": "Label"
+},
+"138": {
+"id": "textarea",
+"build": 0,
+"title": "Textarea"
+},
+"139": {
+"id": "select",
+"build": 0,
+"title": "Select"
+},
+"140": {
+"id": "select",
+"build": 1,
+"title": "Select"
+},
+"141": {
+"id": "button",
+"build": 0,
+"title": "Button"
+},
+"142": {
+"id": "button",
+"build": 1,
+"title": "Button"
+},
+"143": {
+"id": "putting-it-together",
+"build": 0,
+"title": "Putting it together"
+},
+"144": {
+"id": "putting-it-together",
+"build": 1,
+"title": "Putting it together"
+},
+"145": {
+"id": "putting-it-together",
+"build": 2,
+"title": "Putting it together"
+},
+"146": {
+"id": "what-gets-submitted",
+"build": 0,
+"title": "What gets submitted"
+},
+"147": {
+"id": "what-gets-submitted",
+"build": 1,
+"title": "What gets submitted"
+},
+"148": {
+"id": "checkboxes",
+"build": 0,
+"title": "Checkboxes"
+},
+"149": {
+"id": "checkboxes",
+"build": 1,
+"title": "Checkboxes"
+},
+"150": {
+"id": "radio-buttons",
+"build": 0,
+"title": "Radio buttons"
+},
+"151": {
+"id": "radio-buttons",
+"build": 1,
+"title": "Radio buttons"
+},
+"152": {
+"id": "forms-recap",
+"build": 0,
+"title": "Forms recap"
+},
+"153": {
+"id": "value-attribute-reminder",
+"build": 0,
+"title": "Value attribute reminder"
+},
+"154": {
+"id": "value-attribute-reminder",
+"build": 1,
+"title": "Value attribute reminder"
+},
+"155": {
+"id": "checkbox-vs-radio-buttons",
+"build": 0,
+"title": "Checkbox vs radio buttons"
+},
+"156": {
+"id": "checkbox-vs-radio-buttons",
+"build": 1,
+"title": "Checkbox vs radio buttons"
+},
+"157": {
+"id": "containers-and-semantic-html",
+"build": 0,
+"title": "Containers & semantic HTML"
+},
+"158": {
+"id": "block-and-inline",
+"build": 0,
+"title": "Block and inline"
+},
+"159": {
+"id": "what-are-block-and-inline-elements",
+"build": 0,
+"title": "What are block and inline elements?"
+},
+"160": {
+"id": "what-are-block-and-inline-elements",
+"build": 1,
+"title": "What are block and inline elements?"
+},
+"161": {
+"id": "what-are-block-and-inline-elements",
+"build": 2,
+"title": "What are block and inline elements?"
+},
+"162": {
+"id": "nesting-inline-inside-block",
+"build": 0,
+"title": "Nesting inline inside block"
+},
+"163": {
+"id": "block-inside-inline",
+"build": 0,
+"title": "Block inside inline"
+},
+"164": {
+"id": "block-inside-inline",
+"build": 1,
+"title": "Block inside inline"
+},
+"165": {
+"id": "nesting-rules-at-a-glance",
+"build": 0,
+"title": "Nesting rules at a glance"
+},
+"166": {
+"id": "nesting-rules-at-a-glance",
+"build": 1,
+"title": "Nesting rules at a glance"
+},
+"167": {
+"id": "div-and-span",
+"build": 0,
+"title": "Div and span"
+},
+"168": {
+"id": "containers",
+"build": 0,
+"title": "Containers"
+},
+"169": {
+"id": "containers",
+"build": 1,
+"title": "Containers"
+},
+"170": {
+"id": "containers",
+"build": 2,
+"title": "Containers"
+},
+"171": {
+"id": "containers-in-a-web-page",
+"build": 0,
+"title": "Containers in a web page"
+},
+"172": {
+"id": "containers-in-a-web-page",
+"build": 1,
+"title": "Containers in a web page"
+},
+"173": {
+"id": "the-div-element",
+"build": 0,
+"title": "The div element"
+},
+"174": {
+"id": "inline-containers",
+"build": 0,
+"title": "Inline containers"
+},
+"175": {
+"id": "the-span-element",
+"build": 0,
+"title": "The span element"
+},
+"176": {
+"id": "the-span-element",
+"build": 1,
+"title": "The span element"
+},
+"177": {
+"id": "div-vs-span",
+"build": 0,
+"title": "Div vs. span"
+},
+"178": {
+"id": "quill-homepage",
+"build": 0,
+"title": "Quill homepage"
+},
+"179": {
+"id": "quill-homepage",
+"build": 1,
+"title": "Quill homepage"
+},
+"180": {
+"id": "quill-homepage",
+"build": 2,
+"title": "Quill homepage"
+},
+"181": {
+"id": "quill-homepage",
+"build": 3,
+"title": "Quill homepage"
+},
+"182": {
+"id": "semantic-html",
+"build": 0,
+"title": "Semantic HTML"
+},
+"183": {
+"id": "containers-need-meaning",
+"build": 0,
+"title": "Containers need meaning"
+},
+"184": {
+"id": "containers-need-meaning",
+"build": 1,
+"title": "Containers need meaning"
+},
+"185": {
+"id": "what-is-semantic-html",
+"build": 0,
+"title": "What is semantic HTML?"
+},
+"186": {
+"id": "what-is-semantic-html",
+"build": 1,
+"title": "What is semantic HTML?"
+},
+"187": {
+"id": "what-is-semantic-html",
+"build": 2,
+"title": "What is semantic HTML?"
+},
+"188": {
+"id": "semantic-elements-in-a-wireframe",
+"build": 0,
+"title": "Semantic elements in a wireframe"
+},
+"189": {
+"id": "semantic-elements-in-a-wireframe",
+"build": 1,
+"title": "Semantic elements in a wireframe"
+},
+"190": {
+"id": "semantic-elements-in-a-wireframe",
+"build": 2,
+"title": "Semantic elements in a wireframe"
+},
+"191": {
+"id": "semantic-elements-in-a-wireframe",
+"build": 3,
+"title": "Semantic elements in a wireframe"
+},
+"192": {
+"id": "semantic-page-structure",
+"build": 0,
+"title": "Semantic page structure"
+},
+"193": {
+"id": "semantic-page-structure",
+"build": 1,
+"title": "Semantic page structure"
+},
+"194": {
+"id": "semantic-page-structure",
+"build": 2,
+"title": "Semantic page structure"
+},
+"195": {
+"id": "semantic-elements-vs-the-div-element",
+"build": 0,
+"title": "Semantic elements vs. the div element"
+},
+"196": {
+"id": "quill-homepage-semantic-structure",
+"build": 0,
+"title": "Quill homepage \u2014 semantic structure"
+},
+"197": {
+"id": "quill-homepage-semantic-structure",
+"build": 1,
+"title": "Quill homepage \u2014 semantic structure"
+},
+"198": {
+"id": "quill-homepage-semantic-structure",
+"build": 2,
+"title": "Quill homepage \u2014 semantic structure"
+},
+"199": {
+"id": "scientific-html",
+"build": 0,
+"title": "Scientific HTML"
+},
+"200": {
+"id": "tables",
+"build": 0,
+"title": "Tables"
+},
+"201": {
+"id": "what-is-a-table",
+"build": 0,
+"title": "What is a table?"
+},
+"202": {
+"id": "table-elements",
+"build": 0,
+"title": "Table elements"
+},
+"203": {
+"id": "table-elements",
+"build": 1,
+"title": "Table elements"
+},
+"204": {
+"id": "table-elements",
+"build": 2,
+"title": "Table elements"
+},
+"205": {
+"id": "table-elements",
+"build": 3,
+"title": "Table elements"
+},
+"206": {
+"id": "table-elements",
+"build": 4,
+"title": "Table elements"
+},
+"207": {
+"id": "col-span",
+"build": 0,
+"title": "Col span"
+},
+"208": {
+"id": "col-span",
+"build": 1,
+"title": "Col span"
+},
+"209": {
+"id": "row-span",
+"build": 0,
+"title": "Row span"
+},
+"210": {
+"id": "row-span",
+"build": 1,
+"title": "Row span"
+},
+"211": {
+"id": "a-complete-table",
+"build": 0,
+"title": "A complete table"
+},
+"212": {
+"id": "evolution-of-layouts",
+"build": 0,
+"title": "Evolution of layouts"
+},
+"213": {
+"id": "evolution-of-layouts",
+"build": 1,
+"title": "Evolution of layouts"
+},
+"214": {
+"id": "scientific-elements",
+"build": 0,
+"title": "Scientific elements"
+},
+"215": {
+"id": "a-brief-history-of-html",
+"build": 0,
+"title": "A brief history of HTML"
+},
+"216": {
+"id": "html-for-scientists",
+"build": 0,
+"title": "HTML for scientists"
+},
+"217": {
+"id": "superscript-and-subscript",
+"build": 0,
+"title": "Superscript and subscript"
+},
+"218": {
+"id": "superscript-and-subscript",
+"build": 1,
+"title": "Superscript and subscript"
+},
+"219": {
+"id": "figure-and-figcaption",
+"build": 0,
+"title": "Figure and figcaption"
+},
+"220": {
+"id": "figure-and-figcaption",
+"build": 1,
+"title": "Figure and figcaption"
+},
+"221": {
+"id": "html-complete",
+"build": 0,
+"title": "HTML \u2014 complete"
+}
+}

@@ -1,0 +1,643 @@
+[
+ {
+  "module": "A",
+  "title": "Introduction & working environment",
+  "class": "html4",
+  "entries": [
+   {
+    "id": "html-presentation-slides"
+   },
+   {
+    "id": "course-map"
+   },
+   {
+    "id": "introduction-to-html"
+   },
+   {
+    "id": "what-is-html"
+   },
+   {
+    "id": "a-page-and-its-parts"
+   },
+   {
+    "id": "the-foundation-of-a-webpage"
+   },
+   {
+    "id": "N-01",
+    "new": true
+   },
+   {
+    "id": "N-02",
+    "new": true
+   },
+   {
+    "id": "N-03",
+    "new": true
+   },
+   {
+    "id": "N-04",
+    "new": true
+   },
+   {
+    "id": "html-files"
+   },
+   {
+    "id": "file-types"
+   },
+   {
+    "id": "creating-editing-and-viewing-files"
+   },
+   {
+    "id": "N-05",
+    "new": true
+   },
+   {
+    "id": "saving-html-files"
+   }
+  ]
+ },
+ {
+  "module": "B",
+  "title": "Comments, tags & attributes",
+  "class": "html4",
+  "entries": [
+   {
+    "id": "list-of-html-tags"
+   },
+   {
+    "id": "comments"
+   },
+   {
+    "id": "what-are-comments"
+   },
+   {
+    "id": "comment-syntax"
+   },
+   {
+    "id": "html-tags"
+   },
+   {
+    "id": "wrapping-vs-selfclosing-tags"
+   },
+   {
+    "id": "N-06",
+    "new": true
+   },
+   {
+    "id": "N-07",
+    "new": true
+   }
+  ]
+ },
+ {
+  "module": "C",
+  "title": "Document structure",
+  "class": "html4",
+  "entries": [
+   {
+    "id": "html-document-structure-boilerplate"
+   },
+   {
+    "id": "html-document-structure-template"
+   },
+   {
+    "id": "doctype"
+   },
+   {
+    "id": "the-html-tag"
+   },
+   {
+    "id": "the-head-tag"
+   },
+   {
+    "id": "the-body-tag"
+   },
+   {
+    "id": "N-08",
+    "new": true
+   },
+   {
+    "id": "boilerplate-shortcut"
+   },
+   {
+    "id": "nesting-and-indenting"
+   },
+   {
+    "id": "nesting"
+   },
+   {
+    "id": "nesting-dolls"
+   },
+   {
+    "id": "indenting"
+   }
+  ]
+ },
+ {
+  "module": "D",
+  "title": "Head tags",
+  "class": "html4",
+  "entries": [
+   {
+    "id": "N-09",
+    "new": true
+   },
+   {
+    "id": "N-10",
+    "new": true
+   },
+   {
+    "id": "N-11",
+    "new": true
+   },
+   {
+    "id": "N-12",
+    "new": true
+   },
+   {
+    "id": "N-13",
+    "new": true
+   }
+  ]
+ },
+ {
+  "module": "E",
+  "title": "HTML text",
+  "class": "html4",
+  "entries": [
+   {
+    "id": "html-text"
+   },
+   {
+    "id": "headings"
+   },
+   {
+    "id": "what-are-headings"
+   },
+   {
+    "id": "the-heading-tag"
+   },
+   {
+    "id": "heading-hierarchy"
+   },
+   {
+    "id": "headings-in-a-real-homepage"
+   },
+   {
+    "id": "N-14",
+    "new": true
+   },
+   {
+    "id": "paragraphs"
+   },
+   {
+    "id": "what-are-paragraphs"
+   },
+   {
+    "id": "the-paragraph-tag"
+   },
+   {
+    "id": "paragraphs-in-a-real-homepage"
+   },
+   {
+    "id": "N-15",
+    "new": true
+   },
+   {
+    "id": "N-16",
+    "new": true
+   },
+   {
+    "id": "N-17",
+    "new": true
+   },
+   {
+    "id": "void-elements"
+   },
+   {
+    "id": "hr-and-br"
+   },
+   {
+    "id": "N-18",
+    "new": true
+   },
+   {
+    "id": "N-19",
+    "new": true
+   },
+   {
+    "id": "superscript-and-subscript"
+   },
+   {
+    "id": "lists"
+   },
+   {
+    "id": "list-types"
+   },
+   {
+    "id": "ordered-list"
+   },
+   {
+    "id": "ordered-list-tags"
+   },
+   {
+    "id": "unordered-list"
+   },
+   {
+    "id": "unordered-list-tags"
+   },
+   {
+    "id": "N-20",
+    "new": true
+   },
+   {
+    "id": "N-21",
+    "new": true
+   },
+   {
+    "id": "nested-lists"
+   },
+   {
+    "id": "nested-list-combinations"
+   },
+   {
+    "id": "N-22",
+    "new": true
+   },
+   {
+    "id": "lists-in-a-real-homepage"
+   },
+   {
+    "id": "chrome-devtools"
+   },
+   {
+    "id": "what-are-chrome-devtools"
+   }
+  ]
+ },
+ {
+  "module": "F",
+  "title": "File paths & images",
+  "class": "html4",
+  "entries": [
+   {
+    "id": "selfclosing-tags-and-images"
+   },
+   {
+    "id": "file-paths"
+   },
+   {
+    "id": "how-computers-have-developed"
+   },
+   {
+    "id": "textbased-computers"
+   },
+   {
+    "id": "graphical-computers"
+   },
+   {
+    "id": "directory-structure"
+   },
+   {
+    "id": "absolute-file-paths"
+   },
+   {
+    "id": "relative-file-paths"
+   },
+   {
+    "id": "the-quill-project"
+   },
+   {
+    "id": "relative-and-absolute-paths"
+   },
+   {
+    "id": "images"
+   },
+   {
+    "id": "the-img-tag"
+   },
+   {
+    "id": "local-vs-remote-images"
+   },
+   {
+    "id": "alternative-text"
+   },
+   {
+    "id": "N-23",
+    "new": true
+   },
+   {
+    "id": "N-24",
+    "new": true
+   },
+   {
+    "id": "N-25",
+    "new": true
+   }
+  ]
+ },
+ {
+  "module": "G",
+  "title": "Hyperlinks",
+  "class": "html4",
+  "entries": [
+   {
+    "id": "hyperlinks-and-attributes"
+   },
+   {
+    "id": "hyperlinks"
+   },
+   {
+    "id": "the-anchor-tag"
+   },
+   {
+    "id": "external-and-internal-links"
+   },
+   {
+    "id": "N-26",
+    "new": true
+   },
+   {
+    "id": "links-in-a-navigation-list"
+   },
+   {
+    "id": "the-id-attribute"
+   },
+   {
+    "id": "linking-to-an-id"
+   },
+   {
+    "id": "N-27",
+    "new": true
+   },
+   {
+    "id": "N-28",
+    "new": true
+   }
+  ]
+ },
+ {
+  "module": "H",
+  "title": "Block, inline & containers",
+  "class": "html4",
+  "entries": [
+   {
+    "id": "containers-and-semantic-html"
+   },
+   {
+    "id": "block-and-inline"
+   },
+   {
+    "id": "what-are-block-and-inline-elements"
+   },
+   {
+    "id": "N-29",
+    "new": true
+   },
+   {
+    "id": "N-30",
+    "new": true
+   },
+   {
+    "id": "nesting-inline-inside-block"
+   },
+   {
+    "id": "block-inside-inline"
+   },
+   {
+    "id": "nesting-rules-at-a-glance"
+   },
+   {
+    "id": "div-and-span"
+   },
+   {
+    "id": "containers"
+   },
+   {
+    "id": "containers-in-a-web-page"
+   },
+   {
+    "id": "the-div-element"
+   },
+   {
+    "id": "inline-containers"
+   },
+   {
+    "id": "the-span-element"
+   },
+   {
+    "id": "div-vs-span"
+   },
+   {
+    "id": "quill-homepage"
+   }
+  ]
+ },
+ {
+  "module": "I",
+  "title": "Tables",
+  "class": "html4",
+  "entries": [
+   {
+    "id": "tables"
+   },
+   {
+    "id": "what-is-a-table"
+   },
+   {
+    "id": "table-elements"
+   },
+   {
+    "id": "col-span"
+   },
+   {
+    "id": "row-span"
+   },
+   {
+    "id": "a-complete-table"
+   }
+  ]
+ },
+ {
+  "module": "J",
+  "title": "Forms",
+  "class": "html4",
+  "entries": [
+   {
+    "id": "html-forms"
+   },
+   {
+    "id": "the-form-tag"
+   },
+   {
+    "id": "input-types",
+    "builds": [
+     0,
+     1
+    ]
+   },
+   {
+    "id": "button"
+   },
+   {
+    "id": "N-31",
+    "new": true
+   },
+   {
+    "id": "the-name-attribute"
+   },
+   {
+    "id": "N-32",
+    "new": true
+   },
+   {
+    "id": "input-attributes"
+   },
+   {
+    "id": "label"
+   },
+   {
+    "id": "checkboxes"
+   },
+   {
+    "id": "radio-buttons"
+   },
+   {
+    "id": "value-attribute-reminder"
+   },
+   {
+    "id": "checkbox-vs-radio-buttons"
+   },
+   {
+    "id": "select"
+   },
+   {
+    "id": "N-33",
+    "new": true
+   },
+   {
+    "id": "textarea"
+   },
+   {
+    "id": "putting-it-together"
+   },
+   {
+    "id": "what-gets-submitted"
+   },
+   {
+    "id": "forms-recap"
+   },
+   {
+    "id": "http-methods"
+   },
+   {
+    "id": "get-and-post-requests"
+   },
+   {
+    "id": "get-vs-post-at-a-glance"
+   }
+  ]
+ },
+ {
+  "module": "K",
+  "title": "Semantic HTML",
+  "class": "html5",
+  "entries": [
+   {
+    "id": "semantic-html"
+   },
+   {
+    "id": "containers-need-meaning"
+   },
+   {
+    "id": "what-is-semantic-html"
+   },
+   {
+    "id": "semantic-elements-in-a-wireframe"
+   },
+   {
+    "id": "semantic-page-structure"
+   },
+   {
+    "id": "semantic-elements-vs-the-div-element"
+   },
+   {
+    "id": "quill-homepage-semantic-structure"
+   }
+  ]
+ },
+ {
+  "module": "L",
+  "title": "Figures & vector graphics",
+  "class": "html5",
+  "entries": [
+   {
+    "id": "figure-and-figcaption"
+   },
+   {
+    "id": "raster-vs-vector"
+   },
+   {
+    "id": "inline-svg"
+   },
+   {
+    "id": "two-ways-to-use-svg"
+   }
+  ]
+ },
+ {
+  "module": "M",
+  "title": "HTML5 form features",
+  "class": "html5",
+  "entries": [
+   {
+    "id": "input-types",
+    "builds": [
+     2,
+     3
+    ]
+   },
+   {
+    "id": "limits-length-and-range"
+   }
+  ]
+ },
+ {
+  "module": "P",
+  "title": "Parked (outside current teaching)",
+  "class": "parked",
+  "entries": [
+   {
+    "id": "html-part-2"
+   },
+   {
+    "id": "course-map-part-2"
+   },
+   {
+    "id": "scientific-html"
+   },
+   {
+    "id": "evolution-of-layouts"
+   },
+   {
+    "id": "scientific-elements"
+   },
+   {
+    "id": "a-brief-history-of-html"
+   },
+   {
+    "id": "html-for-scientists"
+   }
+  ]
+ },
+ {
+  "module": "Z",
+  "title": "Final recap",
+  "class": "final",
+  "entries": [
+   {
+    "id": "html-complete"
+   }
+  ]
+ }
+]

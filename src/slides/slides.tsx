@@ -9,6 +9,9 @@ import { PART3_CONTAINERS } from "./part3-containers";
 import { PART3_SCIENCE } from "./part3-science";
 import { NEW_STRUCTURE } from "./new-structure";
 import { NEW_TEXT } from "./new-text";
+import { NEW_CONTAINERS_FORMS } from "./new-containers-forms";
+import { NEW_LINKS_IMAGES } from "./new-links-images";
+import { NEW_ENVIRONMENT } from "./new-environment";
 import { MANIFEST } from "./manifest";
 
 export type SlideDef = {
@@ -35,6 +38,9 @@ export const SLIDES: SlideDef[] = [
   ...PART3_SCIENCE,
   ...NEW_STRUCTURE,
   ...NEW_TEXT,
+  ...NEW_CONTAINERS_FORMS,
+  ...NEW_LINKS_IMAGES,
+  ...NEW_ENVIRONMENT,
 ];
 
 export const SLIDE_BY_ID: ReadonlyMap<string, SlideDef> = (() => {

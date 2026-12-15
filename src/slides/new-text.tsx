@@ -1,5 +1,5 @@
-import type { ReactNode } from "react";
 import { Callout, Card, Code, Slide, Split, Title } from "./parts";
+import { Result, Pair, FormatRow } from "./new-parts";
 import type { SlideDef } from "./slides";
 
 /*
@@ -9,49 +9,6 @@ import type { SlideDef } from "./slides";
  */
 
 const M2 = "02 · HTML text";
-
-/** The rendered result of a snippet, in a white card with a small label. */
-function Result({ label = "In the browser", children }: { label?: string; children: ReactNode }) {
-  return (
-    <Card className="!p-8">
-      <div className="slide-kicker mb-4 !text-[20px] text-primary">{label}</div>
-      <div className="text-[34px] leading-[1.4]">{children}</div>
-    </Card>
-  );
-}
-
-function Pair({ left, right }: { left: ReactNode; right: ReactNode }) {
-  return (
-    <div className="grid grid-cols-[1fr_1fr] items-center gap-8">
-      <div>{left}</div>
-      <div>{right}</div>
-    </div>
-  );
-}
-
-/** One formatting element: its name, meaning, the demo code and how it looks. */
-function FormatRow({
-  tag,
-  meaning,
-  code,
-  shown,
-}: {
-  tag: string;
-  meaning: string;
-  code: string;
-  shown: ReactNode;
-}) {
-  return (
-    <Card className="!px-8 !py-4">
-      <div className="grid grid-cols-[170px_250px_1fr_330px] items-center gap-6">
-        <span className="slide-mono text-[38px] font-bold text-primary">{tag}</span>
-        <span className="text-[27px] opacity-75">{meaning}</span>
-        <Code size={24} className="!py-3" lines={[code]} />
-        <span className="text-[32px]">This is a {shown}</span>
-      </div>
-    </Card>
-  );
-}
 
 export const NEW_TEXT: SlideDef[] = [
   /* N-14 — SEO and heading rules (notes p7–8) */

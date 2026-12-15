@@ -30,4 +30,4 @@ use the editor.
 <!-- LOVABLE:END -->
 
 ## Project decisions
-- Slides are real React components in `src/slides/` (1920×1080 canvas, scaled to fit), styled in the ITI identity. Each slide has `steps` (animation builds); `FRAMES` flattens them so `?slide=N` stays stable. Add later course parts by appending to `SLIDES`.
+- Slides are real React components in `src/slides/` (1920×1080 canvas, scaled to fit), styled in the ITI identity. Each slide has a unique, never-reused `id` and `steps` (animation builds). The deck order is `src/slides/manifest.ts` (modules listing slide ids; an entry may list only some `builds`); `FRAMES` flattens it into one page per build. `?slide=N` always means frame N of the ORIGINAL deck via the frozen `src/slides/legacy-frames.ts` (never edit it); the canonical link is `?s=<id>&step=<n>`. Never change `steps` of an existing slide or reuse an id. New slides go in a slide array registered in `slides.tsx` and listed in `manifest.ts`. Run `npx vitest run` (content fingerprint of the original 221 frames) and `python3 scripts/overflow-scan.py` after changes. The deck is ONE continuous presentation: modules are groupings, not separate decks.

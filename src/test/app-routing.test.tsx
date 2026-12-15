@@ -21,8 +21,15 @@ describe("App routing", () => {
     expect(parseSlideSearch({ slide: 84 })).toEqual({ slide: 84 });
   });
 
-  it("renders Parts 1, 2 and 3 (221 frames)", () => {
-    expect(TOTAL_FRAMES).toBe(221);
+  it("renders the 221 original frames plus the 43 new ones (264 frames)", () => {
+    expect(TOTAL_FRAMES).toBe(264);
+  });
+
+  it("accepts a canonical slide link with a slide id and a step", () => {
+    expect(parseSlideSearch({ s: "relative-file-paths", step: "1" })).toEqual({
+      s: "relative-file-paths",
+      step: 1,
+    });
   });
 
   it("returns to slide 1 when a slide URL is invalid", () => {
