@@ -75,33 +75,69 @@ const ico = "h-[48px] w-[48px]";
 
 export const MODULE_01: SlideDef[] = [
   /* 1 — title (red) */
-    /* 1 — title (red) */
+  /* 1 — title: Developer Monolith */
   {
     id: "html-presentation-slides",
     title: "HTML — presentation slides",
     steps: 1,
     render: (_s, n) => (
       <Slide tone="red" n={n} module="Information Technology Institute · Menoufia">
-        <div className="rise flex h-full flex-col items-center justify-center text-center">
-          {/* Main Title */}
-          <h1 className="slide-title-lg !text-[250px] !leading-none tracking-tight font-black">
-            <span className="font-light opacity-35">&lt;</span>
-            <span>HTML</span>
-            <span className="font-light opacity-35">/&gt;</span>
-          </h1>
+        <div className="rise relative grid h-full grid-cols-[1.1fr_0.9fr] items-center gap-16">
+          {/* Left: Bold Hero */}
+          <div className="flex flex-col justify-center">
+            <div className="mb-6 inline-flex w-fit items-center gap-3 rounded-full border border-white/20 bg-black/20 px-6 py-2.5 backdrop-blur-md">
+              <span className="h-2.5 w-2.5 rounded-full bg-emerald-400 shadow-[0_0_12px_#34d399]" />
+              <span className="slide-mono text-[18px] font-bold tracking-widest uppercase text-white/90">
+                Web Development Core Track
+              </span>
+            </div>
 
-          {/* Fine Elegant Divider */}
-          <div className="my-10 h-[2px] w-[120px] rounded-full bg-white/25" />
+            <h1 className="slide-title-lg !text-[210px] !leading-[0.88] tracking-tight font-black">
+              <span className="font-light opacity-30">&lt;</span>
+              HTML
+              <span className="font-light opacity-30">/&gt;</span>
+            </h1>
 
-          {/* Presenter Line */}
-          <p className="slide-mono text-[28px] font-normal tracking-wide text-white/80">
-            Prepared &amp; Delivered by{" "}
-            <span className="font-bold text-white">Simon Mohamed</span>
-          </p>
+            <p className="mt-8 text-[32px] font-medium leading-relaxed text-white/85">
+              The Fundamental Architecture of the Web
+            </p>
+          </div>
+
+          {/* Right: Glassmorphic Code Card & Instructor Seal */}
+          <div className="flex flex-col gap-6">
+            <div className="overflow-hidden rounded-3xl border border-white/20 bg-black/35 p-8 shadow-2xl backdrop-blur-xl">
+              <div className="flex items-center gap-3 border-b border-white/10 pb-4">
+                <span className="h-3.5 w-3.5 rounded-full bg-red-500/80" />
+                <span className="h-3.5 w-3.5 rounded-full bg-amber-500/80" />
+                <span className="h-3.5 w-3.5 rounded-full bg-emerald-500/80" />
+                <span className="slide-mono ml-4 text-[16px] text-white/40">index.html</span>
+              </div>
+              <div className="slide-mono mt-6 space-y-2 text-[22px] leading-relaxed text-white/90">
+                <div><span className="text-white/40">&lt;!</span><span className="text-amber-300">DOCTYPE</span> <span className="text-blue-300">html</span><span className="text-white/40">&gt;</span></div>
+                <div className="pl-6"><span className="text-blue-300">&lt;html</span> <span className="text-purple-300">lang</span>=<span className="text-emerald-300">"en"</span><span className="text-blue-300">&gt;</span></div>
+                <div className="pl-12"><span className="text-blue-300">&lt;body&gt;</span></div>
+                <div className="pl-16 text-white font-bold">Hello, Web Developers!</div>
+                <div className="pl-12"><span className="text-blue-300">&lt;/body&gt;</span></div>
+                <div className="pl-6"><span className="text-blue-300">&lt;/html&gt;</span></div>
+              </div>
+            </div>
+
+            {/* Presenter Badge */}
+            <div className="flex items-center justify-between rounded-2xl border border-white/15 bg-white/10 px-8 py-5 backdrop-blur-md">
+              <div>
+                <span className="slide-mono text-[14px] uppercase tracking-widest text-white/60">Delivered by</span>
+                <div className="text-[26px] font-extrabold text-white">Simon Mohamed</div>
+              </div>
+              <div className="rounded-xl bg-white/15 px-4 py-2 text-[18px] font-semibold text-white/90">
+                ITI Intake
+              </div>
+            </div>
+          </div>
         </div>
       </Slide>
     ),
   },
+
 
   
   /* 2 — course map: a roadmap, not a grid of cards */
