@@ -71,20 +71,20 @@ export const MANIFEST: DeckOrderManifest = [
       { id: "row-span" },
     ],
   },
-  {
+    {
     id: "G",
     title: "Forms & HTTP Methods",
     class: "html4",
     entries: [
-      // Slides 225-228 moved immediately BEFORE Slide 196 (input-types)
-      { id: "http-methods" },                         // Slide 225
-      { id: "get-and-post" },                         // Slide 226
-      { id: "get-method" },                           // Slide 227
-      { id: "post-method" },                          // Slide 228
-      { id: "input-types" },                          // Slide 196
-      { id: "forms" },
+      { id: "http-methods" },
+      { id: "get-and-post-requests" },
+      { id: "get-vs-post-at-a-glance" },
+      { id: "input-types" },
+      { id: "html-forms" },
     ],
   },
+
+  
   {
     id: "H",
     title: "Course Conclusion",
