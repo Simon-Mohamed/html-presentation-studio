@@ -85,29 +85,14 @@ export const MODULE_01: SlideDef[] = [
         <div className="rise relative grid h-full grid-cols-[1.1fr_0.9fr] items-center gap-16">
           {/* Left: Bold Hero */}
           <div className="flex flex-col justify-center">
-            <div className="mb-6 inline-flex w-fit items-center gap-3 rounded-full border border-white/20 bg-black/20 px-6 py-2.5 backdrop-blur-md">
-              <span className="h-2.5 w-2.5 rounded-full bg-emerald-400 shadow-[0_0_12px_#34d399]" />
-             
-            </div>
-
+            
             <h1 className="slide-title-lg !text-[210px] !leading-[0.88] tracking-tight font-black">
               <span className="font-light opacity-30">&lt;</span>
               HTML
               <span className="font-light opacity-30">/&gt;</span>
             </h1>
 
-            <div className="flex items-center justify-between rounded-2xl border border-white/15 bg-white/10 px-8 py-5 backdrop-blur-md">
-              <div>
-                <span className="slide-mono text-[14px] uppercase tracking-widest text-white/60">Delivered by</span>
-                <div className="text-[26px] font-extrabold text-white">Simon Mohamed</div>
-              </div>
-              <div className="rounded-xl bg-white/15 px-4 py-2 text-[18px] font-semibold text-white/90">
-                ITI Intake
-              </div>
-            </div> 
-            {/* <p className="mt-8 text-[32px] font-medium leading-relaxed text-white/85">
-              The Fundamental Architecture of the Web
-            </p> */}
+           
           </div>
 
           {/* Right: Glassmorphic Code Card & Instructor Seal */}
@@ -129,16 +114,7 @@ export const MODULE_01: SlideDef[] = [
               </div>
             </div>
 
-            {/* Presenter Badge */}
-            {/* <div className="flex items-center justify-between rounded-2xl border border-white/15 bg-white/10 px-8 py-5 backdrop-blur-md">
-              <div>
-                <span className="slide-mono text-[14px] uppercase tracking-widest text-white/60">Delivered by</span>
-                <div className="text-[26px] font-extrabold text-white">Simon Mohamed</div>
-              </div>
-              <div className="rounded-xl bg-white/15 px-4 py-2 text-[18px] font-semibold text-white/90">
-                ITI Intake
-              </div>
-            </div> */}
+           
           </div>
         </div>
       </Slide>
@@ -148,61 +124,139 @@ export const MODULE_01: SlideDef[] = [
 
   
   /* 2 — course map: a roadmap, not a grid of cards */
+    /* 2 — course map: Connected Learning Journey */
   {
     id: "course-map",
     title: "Course map",
     steps: 1,
     render: (_s, n) => {
-      const topics: [ReactNode, string, string][] = [
-        [<Code2 key="a" className={ico} />, "01", "Introduction to HTML"],
-        [<Type key="b" className={ico} />, "02", "HTML text"],
-        [<Link2 key="c" className={ico} />, "03", "Hyperlinks & attributes"],
-        [<ImageIcon key="d" className={ico} />, "04", "Self-closing tags & images"],
-        [<AtSign key="e" className={ico} />, "05", "HTML forms"],
-        [<Boxes key="f" className={ico} />, "06", "Containers & semantic HTML"],
-        [<Sigma key="g" className={ico} />, "07", "Scientific HTML"],
+      const roadmapItems = [
+        {
+          num: "01",
+          title: "Introduction to HTML",
+          desc: "Document skeleton & syntax",
+          icon: <Code2 className="h-8 w-8" />,
+          phase: "Foundation",
+        },
+        {
+          num: "02",
+          title: "Head Tags",
+          desc: "Metadata, SEO & page setup",
+          icon: <FileCode className="h-8 w-8" />,
+          phase: "Foundation",
+        },
+        {
+          num: "03",
+          title: "HTML Text",
+          desc: "Headings, paragraphs & formatting",
+          icon: <Type className="h-8 w-8" />,
+          phase: "Content",
+        },
+        {
+          num: "04",
+          title: "Images",
+          desc: "Visual media & self-closing tags",
+          icon: <ImageIcon className="h-8 w-8" />,
+          phase: "Media",
+        },
+        {
+          num: "05",
+          title: "Hyperlinks & Attributes",
+          desc: "Navigation, links & element properties",
+          icon: <Link2 className="h-8 w-8" />,
+          phase: "Navigation",
+        },
+        {
+          num: "06",
+          title: "Containers",
+          desc: "div, span & semantic page layout",
+          icon: <Boxes className="h-8 w-8" />,
+          phase: "Structure",
+        },
+        {
+          num: "07",
+          title: "Tables",
+          desc: "Tabular data, rows & columns",
+          icon: <Layers className="h-8 w-8" />,
+          phase: "Data",
+        },
+        {
+          num: "08",
+          title: "Forms",
+          desc: "Inputs, buttons & user data collection",
+          icon: <AtSign className="h-8 w-8" />,
+          phase: "Interaction",
+        },
       ];
+
       return (
-        <Slide n={n} module="Course map">
-          <Title kicker="Where we are going">Seven topics, one language</Title>
-          <div className="rise mt-6">
-            <div className="relative">
-              <div className="absolute left-[calc(100%/14)] right-[calc(100%/14)] top-[45px] h-[6px] rounded bg-border" />
-              <div className="absolute left-[calc(100%/14)] top-[45px] h-[6px] w-[calc(100%*2/7)] rounded bg-[image:var(--gradient-red)]" />
-              <div className="relative grid grid-cols-7">
-                {topics.map(([icon, num, label], i) => {
-                  const on = i < 3;
-                  return (
-                    <div key={num} className="flex flex-col items-center px-3 text-center">
-                      <span
-                        className={`grid h-[96px] w-[96px] place-items-center rounded-full font-mono text-[34px] font-bold ${
-                          on
-                            ? "bg-[image:var(--gradient-red)] text-white shadow-[0_20px_30px_-14px_var(--primary)]"
-                            : "border-[5px] border-border bg-white text-muted-foreground"
-                        }`}
-                      >
-                        {num}
-                      </span>
-                      <span className={`mt-9 ${on ? "text-primary" : "text-muted-foreground/60"}`}>
-                        {icon}
-                      </span>
-                      <div
-                        className={`mt-4 font-display text-[32px] font-bold leading-[1.15] ${on ? "" : "text-muted-foreground"}`}
-                      >
-                        {label}
-                      </div>
-                    </div>
-                  );
-                })}
-              </div>
+        <Slide n={n} module="Course Curriculum">
+          <div className="flex h-full flex-col justify-between pb-4">
+            {/* Header */}
+            <div>
+              <Title kicker="Learning Journey">HTML Course Roadmap</Title>
+              <p className="mt-2 text-[24px] text-muted-foreground">
+                Eight structured milestones from your first tag to building complete, interactive web pages.
+              </p>
             </div>
-            <Callout className="mt-14 !text-[30px]">Topics 01–03 are covered in this part.</Callout>
+
+            {/* 8-Milestone Interactive Grid */}
+            <div className="rise grid grid-cols-4 gap-6 my-auto">
+              {roadmapItems.map((item, idx) => (
+                <div
+                  key={item.num}
+                  className="group relative flex flex-col justify-between rounded-2xl border-2 border-border/80 bg-white/60 p-6 shadow-sm transition-all duration-200 hover:border-primary/50 hover:shadow-md"
+                >
+                  {/* Top Bar: Number & Icon */}
+                  <div className="flex items-center justify-between border-b border-border/40 pb-4">
+                    <span className="slide-mono text-[38px] font-black text-primary">
+                      {item.num}
+                    </span>
+                    <div className="grid h-12 w-12 place-items-center rounded-xl bg-primary/10 text-primary">
+                      {item.icon}
+                    </div>
+                  </div>
+
+                  {/* Body: Topic Title & Brief */}
+                  <div className="mt-4">
+                    <span className="slide-mono text-[13px] font-bold uppercase tracking-wider text-muted-foreground/70">
+                      Phase {idx < 4 ? "1" : "2"} · {item.phase}
+                    </span>
+                    <h3 className="mt-1 font-display text-[26px] font-bold leading-tight text-foreground">
+                      {item.title}
+                    </h3>
+                    <p className="mt-2 text-[18px] leading-snug text-muted-foreground">
+                      {item.desc}
+                    </p>
+                  </div>
+
+                  {/* Bottom Progress Accent */}
+                  <div className="mt-4 h-1.5 w-full overflow-hidden rounded-full bg-border/40">
+                    <div
+                      className="h-full rounded-full bg-[image:var(--gradient-red)]"
+                      style={{ width: `${((idx + 1) / 8) * 100}%` }}
+                    />
+                  </div>
+                </div>
+              ))}
+            </div>
+
+            {/* Bottom Callout */}
+            <div className="flex items-center justify-between rounded-xl bg-primary/5 px-8 py-3.5 border border-primary/15">
+              <span className="text-[20px] font-semibold text-primary">
+                Comprehensive beginner-to-advanced syllabus designed for ITI web development cohorts.
+              </span>
+              <span className="slide-mono text-[18px] font-bold text-primary">
+                8 Core Topics
+              </span>
+            </div>
           </div>
         </Slide>
       );
     },
   },
-  /* 3–4 — module opener (red) */
+
+   /* 3–4 — module opener (red) */
   {
     id: "introduction-to-html",
     title: "Introduction to HTML",
