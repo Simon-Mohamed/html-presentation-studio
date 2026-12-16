@@ -15,56 +15,159 @@ import type { SlideDef } from "./slides";
 
 export const NEW_ENVIRONMENT: SlideDef[] = [
   /* N-01 — the web development toolkit (notes p. 3, demo.txt) */
+    /* N-01 — Web Development Toolkit (Integrated Editor + Browser) */
   {
     id: "toolkit-editor-and-browser",
-    title: "Your toolkit: an editor and a browser",
+    title: "Web Development Toolkit",
     steps: 2,
     render: (s, n) => (
       <Slide n={n} module={M1}>
-        <Title kicker="Web development toolkit" size="md" lead="To write HTML you need two things.">
-          {s === 0 ? "1 · A text editor" : "2 · A browser"}
+        <Title
+          kicker="Foundations & Workflow"
+          size="md"
+          lead="Web development requires only two fundamental tools: one to write your code, and one to run it."
+        >
+          WEB DEVELOPMENT TOOLKIT
         </Title>
-        <div key={s} className="fade-in">
-          {s === 0 ? (
-            <Row>
-              <div className="flex flex-col gap-6">
-                <Card className="!p-8">
-                  <div className="text-[34px] font-bold">Notepad</div>
-                  <p className="mt-2 text-[28px] leading-[1.3] opacity-80">
-                    The easiest one, available on every device.
-                  </p>
-                </Card>
-                <Card className="!p-8">
-                  <div className="text-[34px] font-bold text-primary">Visual Studio Code</div>
-                  <p className="mt-2 text-[28px] leading-[1.3] opacity-80">
-                    VS Code. Its capabilities are very strong and it is enjoyable to write in. This
-                    is the one we use.
-                  </p>
-                </Card>
+
+        <div className="mt-6 flex flex-col gap-6">
+          {/* Two-Column Grid: Editor & Browser */}
+          <div className="grid grid-cols-2 gap-8">
+            {/* Column 1: The Code Editor */}
+            <div
+              className={`flex flex-col rounded-2xl border p-8 transition-all duration-300 ${
+                s === 0
+                  ? "border-primary/50 bg-card shadow-lg ring-1 ring-primary/20"
+                  : "border-border/60 bg-card/60 opacity-85"
+              }`}
+            >
+              <div className="flex items-center justify-between border-b border-border/50 pb-4">
+                <span className="text-xs font-bold uppercase tracking-widest text-primary">
+                  Tool 01 · Authoring
+                </span>
+                <span className="rounded-md bg-primary/10 px-2.5 py-1 text-xs font-semibold text-primary">
+                  Code Editor
+                </span>
               </div>
-              <div className="grid grid-cols-2 gap-8">
-                <ScreenshotSlot id="S-01" caption="Notepad with a few lines of text" height={300} />
-                <ScreenshotSlot id="S-02" caption="VS Code with an HTML file open" height={300} />
-              </div>
-            </Row>
-          ) : (
-            <Row>
-              <div className="flex flex-col gap-6">
-                <Card className="!p-8">
-                  <div className="text-[34px] font-bold text-primary">Chrome</div>
-                  <p className="mt-2 text-[28px] leading-[1.3] opacity-80">
-                    A browser, to run the code and see the page.
+
+              <div className="mt-4 flex flex-col gap-4">
+                {/* Notepad Card */}
+                <div className="rounded-xl border border-border/40 bg-muted/30 p-5">
+                  <div className="flex items-center gap-2">
+                    <span className="font-mono text-sm text-muted-foreground">01</span>
+                    <h3 className="text-2xl font-bold">Notepad</h3>
+                  </div>
+                  <p className="mt-1 text-base leading-relaxed text-muted-foreground">
+                    Pre-installed on every device. Proves that HTML is pure plain text, but lacks modern development aids.
                   </p>
-                </Card>
+                </div>
+
+                {/* VS Code Card (Featured) */}
+                <div className="rounded-xl border border-primary/30 bg-primary/5 p-5">
+                  <div className="flex items-center justify-between">
+                    <div className="flex items-center gap-2">
+                      <span className="font-mono text-sm text-primary">02</span>
+                      <h3 className="text-2xl font-bold text-foreground">Visual Studio Code</h3>
+                    </div>
+                    <span className="rounded-full bg-primary px-2.5 py-0.5 text-xs font-bold text-primary-foreground">
+                      Our Choice
+                    </span>
+                  </div>
+                  <p className="mt-1.5 text-base leading-relaxed text-muted-foreground">
+                    Free, lightweight, and industry-standard. Provides syntax highlighting, auto-completion (Emmet), and error detection.
+                  </p>
+
+                  {/* Clickable Download CTA */}
+                  <a
+                    href="https://code.visualstudio.com/download"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-4 flex items-center justify-between rounded-lg border border-primary/40 bg-background/90 px-4 py-3 text-sm font-semibold text-primary transition-colors hover:bg-primary hover:text-primary-foreground"
+                  >
+                    <span className="flex items-center gap-2">
+                      <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                      </svg>
+                      Download Visual Studio Code
+                    </span>
+                    <span className="font-mono text-xs opacity-75">code.visualstudio.com/download ↗</span>
+                  </a>
+                </div>
               </div>
-              <ScreenshotSlot id="S-03" caption="Chrome showing a simple page" height={380} />
-            </Row>
-          )}
+            </div>
+
+            {/* Column 2: The Web Browser */}
+            <div
+              className={`flex flex-col rounded-2xl border p-8 transition-all duration-300 ${
+                s === 1
+                  ? "border-primary/50 bg-card shadow-lg ring-1 ring-primary/20"
+                  : "border-border/60 bg-card/60 opacity-85"
+              }`}
+            >
+              <div className="flex items-center justify-between border-b border-border/50 pb-4">
+                <span className="text-xs font-bold uppercase tracking-widest text-primary">
+                  Tool 02 · Execution
+                </span>
+                <span className="rounded-md bg-primary/10 px-2.5 py-1 text-xs font-semibold text-primary">
+                  Web Browser
+                </span>
+              </div>
+
+              <div className="mt-4 flex flex-col gap-4">
+                {/* Primary Browser Card */}
+                <div className="rounded-xl border border-primary/30 bg-primary/5 p-5">
+                  <div className="flex items-center justify-between">
+                    <h3 className="text-2xl font-bold text-foreground">Google Chrome</h3>
+                    <span className="rounded-full bg-primary/20 px-2.5 py-0.5 text-xs font-bold text-primary">
+                      Recommended
+                    </span>
+                  </div>
+                  <p className="mt-1.5 text-base leading-relaxed text-muted-foreground">
+                    Parses HTML, builds the DOM tree, and paints the interface. Fast, standards-compliant, and consistent across platforms.
+                  </p>
+                </div>
+
+                {/* Developer Tools Feature */}
+                <div className="rounded-xl border border-border/40 bg-muted/30 p-5">
+                  <h4 className="text-lg font-bold text-foreground">Built-in Developer Tools (F12)</h4>
+                  <p className="mt-1 text-base leading-relaxed text-muted-foreground">
+                    Inspect the live DOM hierarchy, preview element styles, and debug layout issues in real time.
+                  </p>
+                </div>
+
+                {/* Cross-Browser Compatibility */}
+                <div className="rounded-xl border border-border/40 bg-muted/20 p-4 text-xs text-muted-foreground">
+                  <span className="font-semibold text-foreground">Open Standards:</span> Any modern browser (Chrome, Edge, Firefox, Safari) will interpret and render your HTML documents.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Bottom Workflow Strip */}
+          <div className="flex items-center justify-between rounded-xl border border-border/60 bg-muted/20 px-6 py-4">
+            <span className="text-xs font-bold uppercase tracking-wider text-muted-foreground">
+              Core Feedback Loop
+            </span>
+            <div className="flex items-center gap-4 text-sm font-semibold">
+              <span className="flex items-center gap-1.5 text-primary">
+                <span>1. Write & Edit in VS Code</span>
+              </span>
+              <span className="text-muted-foreground">→</span>
+              <span className="flex items-center gap-1.5 text-foreground">
+                <span>2. Save as <code className="rounded bg-muted px-1.5 py-0.5 font-mono text-xs">.html</code></span>
+              </span>
+              <span className="text-muted-foreground">→</span>
+              <span className="flex items-center gap-1.5 text-primary">
+                <span>3. Open & Refresh in Browser</span>
+              </span>
+            </div>
+          </div>
         </div>
       </Slide>
     ),
   },
-  /* N-02 — install VS Code (notes p. 3–4) */
+
+    /* N-02 — install VS Code (notes p. 3–4) */
   {
     id: "install-vs-code",
     title: "Install Visual Studio Code",
