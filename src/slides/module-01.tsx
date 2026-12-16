@@ -87,9 +87,7 @@ export const MODULE_01: SlideDef[] = [
           <div className="flex flex-col justify-center">
             <div className="mb-6 inline-flex w-fit items-center gap-3 rounded-full border border-white/20 bg-black/20 px-6 py-2.5 backdrop-blur-md">
               <span className="h-2.5 w-2.5 rounded-full bg-emerald-400 shadow-[0_0_12px_#34d399]" />
-              <span className="slide-mono text-[18px] font-bold tracking-widest uppercase text-white/90">
-                Web Development Core Track
-              </span>
+             
             </div>
 
             <h1 className="slide-title-lg !text-[210px] !leading-[0.88] tracking-tight font-black">
@@ -98,9 +96,13 @@ export const MODULE_01: SlideDef[] = [
               <span className="font-light opacity-30">/&gt;</span>
             </h1>
 
-            <p className="mt-8 text-[32px] font-medium leading-relaxed text-white/85">
+            <div>
+                <span className="slide-mono text-[14px] uppercase tracking-widest text-white/60">Delivered by</span>
+                <div className="text-[26px] font-extrabold text-white">Simon Mohamed</div>
+              </div>
+            {/* <p className="mt-8 text-[32px] font-medium leading-relaxed text-white/85">
               The Fundamental Architecture of the Web
-            </p>
+            </p> */}
           </div>
 
           {/* Right: Glassmorphic Code Card & Instructor Seal */}
@@ -123,7 +125,7 @@ export const MODULE_01: SlideDef[] = [
             </div>
 
             {/* Presenter Badge */}
-            <div className="flex items-center justify-between rounded-2xl border border-white/15 bg-white/10 px-8 py-5 backdrop-blur-md">
+            {/* <div className="flex items-center justify-between rounded-2xl border border-white/15 bg-white/10 px-8 py-5 backdrop-blur-md">
               <div>
                 <span className="slide-mono text-[14px] uppercase tracking-widest text-white/60">Delivered by</span>
                 <div className="text-[26px] font-extrabold text-white">Simon Mohamed</div>
@@ -131,7 +133,7 @@ export const MODULE_01: SlideDef[] = [
               <div className="rounded-xl bg-white/15 px-4 py-2 text-[18px] font-semibold text-white/90">
                 ITI Intake
               </div>
-            </div>
+            </div> */}
           </div>
         </div>
       </Slide>
