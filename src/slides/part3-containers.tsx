@@ -331,7 +331,7 @@ export const PART3_CONTAINERS: SlideDef[] = [
       />
     ),
   },
-,
+
   {
     id: "block-and-inline",
     title: "Block and inline",
@@ -864,7 +864,7 @@ export const PART3_CONTAINERS: SlideDef[] = [
   /* Quill homepage anatomy */
     /* FormCarry homepage anatomy (replacing Quill) */
   {
-    id: "quill-homepage",
+    id: "formcarry-homepage",
     title: "FormCarry homepage",
     steps: 4,
     render: (s, n) => {
