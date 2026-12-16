@@ -13,6 +13,8 @@ import { NEW_CONTAINERS_FORMS } from "./new-containers-forms";
 import { NEW_LINKS_IMAGES } from "./new-links-images";
 import { NEW_ENVIRONMENT } from "./new-environment";
 import { MANIFEST } from "./manifest";
+import { newRevisionSlides } from "./new-revision";
+
 
 export type SlideDef = {
   /** Stable, unique, never-reused identity. Used in links (`?s=<id>`) and the order list. */
@@ -41,6 +43,7 @@ export const SLIDES: SlideDef[] = [
   ...NEW_CONTAINERS_FORMS,
   ...NEW_LINKS_IMAGES,
   ...NEW_ENVIRONMENT,
+  ...newRevisionSlides
 ];
 
 export const SLIDE_BY_ID: ReadonlyMap<string, SlideDef> = (() => {
