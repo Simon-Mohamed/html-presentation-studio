@@ -27,9 +27,8 @@ export const MANIFEST: readonly ManifestModule[] = [
     entries: [
       { id: "html-presentation-slides" },
       { id: "course-map" },
-      { id: "introduction-to-html" },
+      { id: "introduction-to-html", builds: [0] }, 
       { id: "what-is-html" },
-      { id: "a-page-and-its-parts" },
       { id: "the-foundation-of-a-webpage" },
       { id: "toolkit-editor-and-browser" },
       { id: "install-vs-code" },
@@ -270,6 +269,8 @@ export const MANIFEST: readonly ManifestModule[] = [
     title: "Parked (outside current teaching)",
     class: "parked",
     entries: [
+       { id: "a-page-and-its-parts" }, // شريحة 7 أصبحت خارج مسار الشرح
+      { id: "introduction-to-html", builds: [1] }, // خطوة 4 أصبحت خارج مسار الشرح
       { id: "html-part-2" },
       { id: "course-map-part-2" },
       { id: "scientific-html" },
