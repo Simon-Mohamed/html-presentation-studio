@@ -75,23 +75,58 @@ const ico = "h-[48px] w-[48px]";
 
 export const MODULE_01: SlideDef[] = [
   /* 1 — title (red) */
+    /* 1 — title (red) */
   {
     id: "html-presentation-slides",
     title: "HTML — presentation slides",
     steps: 1,
     render: (_s, n) => (
       <Slide tone="red" n={n} module="Information Technology Institute · Menoufia">
-        <div className="rise flex h-full flex-col justify-center">
-          <h1 className="slide-title-lg !text-[300px] !leading-[0.95]">
-            <span className="opacity-40">&lt;</span>HTML<span className="opacity-40">/&gt;</span>
-          </h1>
-          <p className="slide-body-lg mt-12 max-w-[1100px] opacity-90">
-            Web development course · Part 1 presentation slides
-          </p>
+        <div className="rise flex h-full flex-col justify-between py-10">
+          {/* Top metadata badge */}
+          <div>
+            <div className="inline-flex items-center gap-3 rounded-full border border-white/20 bg-white/10 px-6 py-2 backdrop-blur-sm">
+              <span className="h-2 w-2 rounded-full bg-white animate-pulse" />
+              <span className="slide-mono text-[18px] font-semibold tracking-wider uppercase text-white/90">
+                Web Development Track · Core Foundations
+              </span>
+            </div>
+          </div>
+
+          {/* Main Title & Description */}
+          <div className="max-w-[1400px]">
+            <h1 className="slide-title-lg !text-[190px] !leading-[0.9] tracking-tight">
+              <span className="font-light opacity-40">&lt;</span>
+              <span className="font-black">HTML</span>
+              <span className="font-light opacity-40">/&gt;</span>
+            </h1>
+            <p className="slide-body mt-8 max-w-[980px] text-[36px] font-medium leading-snug text-white/90">
+              HyperText Markup Language — Building the Semantic Structure of the Web
+            </p>
+          </div>
+
+          {/* Bottom metadata indicators */}
+          <div className="flex items-center gap-12 border-t border-white/15 pt-8 text-white/80">
+            <div>
+              <div className="slide-mono text-[16px] uppercase tracking-wider opacity-60">Module Scope</div>
+              <div className="mt-1 text-[22px] font-bold text-white">Part 1: Syntax, Tags & Content</div>
+            </div>
+            <div className="h-10 w-[1px] bg-white/15" />
+            <div>
+              <div className="slide-mono text-[16px] uppercase tracking-wider opacity-60">Audience</div>
+              <div className="mt-1 text-[22px] font-bold text-white">ITI Intake Cohort</div>
+            </div>
+            <div className="h-10 w-[1px] bg-white/15" />
+            <div>
+              <div className="slide-mono text-[16px] uppercase tracking-wider opacity-60">Format</div>
+              <div className="mt-1 text-[22px] font-bold text-white">Live Lecture & Code Labs</div>
+            </div>
+          </div>
         </div>
       </Slide>
     ),
   },
+
   /* 2 — course map: a roadmap, not a grid of cards */
   {
     id: "course-map",
