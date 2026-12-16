@@ -74,7 +74,6 @@ function Landscape() {
 const ico = "h-[48px] w-[48px]";
 
 export const MODULE_01: SlideDef[] = [
-  /* 1 — title (red) */
   /* 1 — title: Developer Monolith */
   {
     id: "html-presentation-slides",
@@ -124,144 +123,237 @@ export const MODULE_01: SlideDef[] = [
 
   
   /* 2 — course map: a roadmap, not a grid of cards */
-    /* 2 — course map: Connected Learning Journey */
-  {
+
+ {
     id: "course-map",
     title: "Course map",
     steps: 1,
     render: (_s, n) => {
-      const roadmapItems = [
+      const phaseOne = [
         {
           num: "01",
           title: "Introduction to HTML",
           desc: "Document skeleton & syntax",
-          icon: <Code2 className="h-5 w-5" />,
-          phase: "Foundation",
+          icon: <Code2 className="h-4 w-4" />,
         },
         {
           num: "02",
           title: "Head Tags",
           desc: "Metadata, SEO & page setup",
-          icon: <FileCode className="h-5 w-5" />,
-          phase: "Foundation",
+          icon: <FileCode className="h-4 w-4" />,
         },
         {
           num: "03",
           title: "HTML Text",
           desc: "Headings, paragraphs & formatting",
-          icon: <Type className="h-5 w-5" />,
-          phase: "Content",
+          icon: <Type className="h-4 w-4" />,
         },
         {
           num: "04",
           title: "Images",
           desc: "Visual media & self-closing tags",
-          icon: <ImageIcon className="h-5 w-5" />,
-          phase: "Media",
+          icon: <ImageIcon className="h-4 w-4" />,
         },
+      ];
+
+      const phaseTwo = [
         {
           num: "05",
           title: "Hyperlinks & Attributes",
           desc: "Navigation, links & properties",
-          icon: <Link2 className="h-5 w-5" />,
-          phase: "Navigation",
+          icon: <Link2 className="h-4 w-4" />,
         },
         {
           num: "06",
           title: "Containers",
           desc: "div, span & semantic layout",
-          icon: <Boxes className="h-5 w-5" />,
-          phase: "Structure",
+          icon: <Boxes className="h-4 w-4" />,
         },
         {
           num: "07",
           title: "Tables",
           desc: "Tabular data, rows & columns",
-          icon: <Layers className="h-5 w-5" />,
-          phase: "Data",
+          icon: <Layers className="h-4 w-4" />,
         },
         {
           num: "08",
           title: "Forms",
           desc: "Inputs, buttons & user data",
-          icon: <AtSign className="h-5 w-5" />,
-          phase: "Interaction",
+          icon: <AtSign className="h-4 w-4" />,
         },
       ];
 
       return (
         <Slide n={n} module="Course Curriculum">
-          <div className="flex h-full flex-col justify-between py-2">
-            {/* Header — Clean Editorial Alignment */}
-            <div className="flex items-end justify-between border-b border-border/50 pb-6">
-              <div>
-                <Title kicker="Learning Journey">HTML Course Roadmap</Title>
-                <p className="mt-2 max-w-3xl text-[22px] font-normal text-muted-foreground/90">
-                  Eight structured milestones from your first tag to interactive web pages.
-                </p>
-              </div>
-              <div className="hidden sm:flex items-center gap-3 text-right">
-                <span className="slide-mono text-[14px] uppercase tracking-[0.2em] text-muted-foreground">
-                  ITI Web Track
-                </span>
-                <span className="h-1.5 w-1.5 rounded-full bg-primary" />
-                <span className="slide-mono text-[15px] font-semibold text-foreground">
-                  08 Modules
-                </span>
-              </div>
-            </div>
+          <div className="relative flex h-full flex-col justify-between overflow-hidden py-2">
+            {/* Ambient Architectural Glow & Subtle Grid Backdrop */}
+            <div
+              className="pointer-events-none absolute -right-24 -top-24 h-[420px] w-[420px] rounded-full opacity-[0.07] blur-3xl"
+              style={{ background: "var(--gradient-red)" }}
+            />
 
-            {/* 8-Milestone Architectural Grid — Minimalist & Airy */}
-            <div className="rise my-auto grid grid-cols-4 gap-x-8 gap-y-10 py-4">
-              {roadmapItems.map((item, idx) => (
-                <div
-                  key={item.num}
-                  className="group relative flex flex-col justify-between rounded-xl border border-border/40 bg-white/80 p-6 backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:border-primary/30 hover:bg-white hover:shadow-[0_12px_30px_-10px_rgba(0,0,0,0.06)]"
-                >
-                  {/* Subtle Top Accent Line on Hover */}
-                  <div className="absolute inset-x-6 top-0 h-[2px] scale-x-0 bg-primary transition-transform duration-300 group-hover:scale-x-100" />
+            {/* 12-Column Asymmetric Editorial Split */}
+            <div className="grid h-full grid-cols-12 gap-10">
+              {/* LEFT COLUMN (4 Cols): Bold Narrative Anchor & Visual Metaphor */}
+              <div className="col-span-4 flex flex-col justify-between border-r border-border/50 pr-8">
+                <div>
+                  <Title kicker="Learning Architecture">
+                    HTML Course Roadmap
+                  </Title>
 
-                  {/* Top Row: Minimal Number & Refined Icon */}
-                  <div className="flex items-center justify-between">
-                    <span className="slide-mono text-[15px] font-semibold tracking-widest text-primary/80">
-                      {item.num}
+                  <p className="mt-5 text-[21px] font-normal leading-relaxed text-muted-foreground">
+                    An engineered progression from raw document syntax to
+                    structured, interactive web interfaces.
+                  </p>
+                </div>
+
+                {/* Sculptural Progress / Architecture Metric */}
+                <div className="my-auto py-6">
+                  <div className="relative pl-5 before:absolute before:inset-y-1 before:left-0 before:w-[3px] before:rounded-full before:bg-primary">
+                    <span className="slide-mono text-[13px] font-semibold uppercase tracking-[0.2em] text-muted-foreground">
+                      Curriculum Scope
                     </span>
-                    <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-muted/50 text-foreground/70 transition-colors duration-300 group-hover:bg-primary/10 group-hover:text-primary">
-                      {item.icon}
+                    <div className="mt-1 flex items-baseline gap-3">
+                      <span className="font-display text-[68px] font-black leading-none tracking-tighter text-foreground">
+                        08
+                      </span>
+                      <span className="text-[20px] font-medium text-muted-foreground">
+                        Core Milestones
+                      </span>
                     </div>
                   </div>
 
-                  {/* Middle: Clean Typography */}
-                  <div className="mt-6">
-                    <p className="slide-mono text-[11px] font-medium uppercase tracking-[0.15em] text-muted-foreground/70">
-                      Phase {idx < 4 ? "01" : "02"} — {item.phase}
-                    </p>
-                    <h3 className="mt-1.5 font-display text-[22px] font-semibold tracking-tight text-foreground">
-                      {item.title}
-                    </h3>
-                    <p className="mt-1.5 text-[16px] leading-relaxed text-muted-foreground">
-                      {item.desc}
-                    </p>
+                  {/* Visual Transformation Spectrum */}
+                  <div className="mt-8 space-y-2.5">
+                    <div className="flex justify-between text-[13px] font-medium text-muted-foreground">
+                      <span>Static Markup</span>
+                      <span className="text-primary">Interactive DOM</span>
+                    </div>
+                    <div className="relative h-1.5 w-full overflow-hidden rounded-full bg-muted">
+                      <div
+                        className="h-full w-full rounded-full"
+                        style={{ background: "var(--gradient-red)" }}
+                      />
+                    </div>
                   </div>
                 </div>
-              ))}
-            </div>
 
-            {/* Minimalist Footer Strip — Replacing Heavy Box */}
-            <div className="flex items-center justify-between border-t border-border/50 pt-4 text-[16px] text-muted-foreground">
-              <div className="flex items-center gap-6">
-                <span className="flex items-center gap-2">
-                  <span className="h-2 w-2 rounded-full bg-primary/40" />
-                  <span><strong className="font-medium text-foreground">Phase 01:</strong> Core Structure & Content</span>
-                </span>
-                <span className="flex items-center gap-2">
-                  <span className="h-2 w-2 rounded-full bg-primary" />
-                  <span><strong className="font-medium text-foreground">Phase 02:</strong> Layout & Interactivity</span>
-                </span>
+                {/* Editorial Cohort Signature */}
+                <div className="border-t border-border/40 pt-4">
+                  <p className="slide-mono text-[13px] font-medium uppercase tracking-widest text-muted-foreground/80">
+                    ITI Web Development Track
+                  </p>
+                  <p className="mt-0.5 text-[15px] text-foreground/80">
+                    Beginner to Production-Ready Foundations
+                  </p>
+                </div>
               </div>
-              <span className="slide-mono text-[14px] tracking-wider text-muted-foreground/80">
-                FOUNDATION TO PRACTICE
-              </span>
+
+              {/* RIGHT COLUMN (8 Cols): Two-Tier Connected Pathway (No Heavy Boxes) */}
+              <div className="col-span-8 flex flex-col justify-center gap-10 pl-2">
+                {/* PHASE 01: FOUNDATION & CONTENT */}
+                <div className="relative">
+                  <div className="mb-5 flex items-center gap-4">
+                    <span className="slide-mono rounded-md bg-foreground px-2.5 py-1 text-[12px] font-bold tracking-widest text-background">
+                      PHASE 01
+                    </span>
+                    <span className="text-[16px] font-semibold tracking-tight text-foreground">
+                      Foundation & Content Semantics
+                    </span>
+                    <div className="h-[1px] flex-1 bg-border/60" />
+                  </div>
+
+                  {/* Connected Horizontal Spine */}
+                  <div className="relative grid grid-cols-4 gap-6">
+                    {/* Continuous Connecting Line Behind Nodes */}
+                    <div className="absolute left-4 right-4 top-[18px] h-[1.5px] bg-gradient-to-r from-border via-border to-primary/40" />
+
+                    {phaseOne.map((item) => (
+                      <div
+                        key={item.num}
+                        className="group relative flex flex-col pt-0.5"
+                      >
+                        {/* Node Marker */}
+                        <div className="relative z-10 mb-4 flex items-center gap-2.5">
+                          <div className="flex h-9 w-9 items-center justify-center rounded-full border border-border bg-background text-foreground shadow-sm transition-all duration-300 group-hover:border-primary group-hover:bg-primary group-hover:text-white">
+                            {item.icon}
+                          </div>
+                          <span className="slide-mono bg-background pr-2 text-[14px] font-bold tracking-wider text-muted-foreground transition-colors group-hover:text-primary">
+                            {item.num}
+                          </span>
+                        </div>
+
+                        {/* Clean Borderless Typography */}
+                        <h3 className="font-display text-[20px] font-bold leading-snug text-foreground transition-colors group-hover:text-primary">
+                          {item.title}
+                        </h3>
+                        <p className="mt-1.5 text-[15px] leading-relaxed text-muted-foreground">
+                          {item.desc}
+                        </p>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+
+                {/* PHASE 02: STRUCTURE & INTERACTIVITY */}
+                <div className="relative">
+                  <div className="mb-5 flex items-center gap-4">
+                    <span className="slide-mono rounded-md bg-primary px-2.5 py-1 text-[12px] font-bold tracking-widest text-white">
+                      PHASE 02
+                    </span>
+                    <span className="text-[16px] font-semibold tracking-tight text-foreground">
+                      Layout Architecture & User Interaction
+                    </span>
+                    <div className="h-[1px] flex-1 bg-primary/25" />
+                  </div>
+
+                  {/* Connected Horizontal Spine */}
+                  <div className="relative grid grid-cols-4 gap-6">
+                    {/* Continuous Connecting Line Behind Nodes */}
+                    <div className="absolute left-4 right-4 top-[18px] h-[1.5px] bg-gradient-to-r from-primary/40 via-primary/70 to-primary" />
+
+                    {phaseTwo.map((item, i) => {
+                      const isCapstone = i === 3;
+                      return (
+                        <div
+                          key={item.num}
+                          className="group relative flex flex-col pt-0.5"
+                        >
+                          {/* Node Marker */}
+                          <div className="relative z-10 mb-4 flex items-center gap-2.5">
+                            <div
+                              className={`flex h-9 w-9 items-center justify-center rounded-full border transition-all duration-300 ${
+                                isCapstone
+                                  ? "border-primary bg-primary text-white shadow-md shadow-primary/25"
+                                  : "border-primary/40 bg-background text-primary group-hover:bg-primary group-hover:text-white"
+                              }`}
+                            >
+                              {item.icon}
+                            </div>
+                            <span
+                              className={`slide-mono bg-background pr-2 text-[14px] font-bold tracking-wider ${
+                                isCapstone
+                                  ? "text-primary"
+                                  : "text-muted-foreground group-hover:text-primary"
+                              }`}
+                            >
+                              {item.num}
+                            </span>
+                          </div>
+
+                          {/* Clean Borderless Typography */}
+                          <h3 className="font-display text-[20px] font-bold leading-snug text-foreground transition-colors group-hover:text-primary">
+                            {item.title}
+                          </h3>
+                          <p className="mt-1.5 text-[15px] leading-relaxed text-muted-foreground">
+                            {item.desc}
+                          </p>
+                        </div>
+                      );
+                    })}
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </Slide>
