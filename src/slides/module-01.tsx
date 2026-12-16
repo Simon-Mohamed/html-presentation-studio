@@ -135,119 +135,132 @@ export const MODULE_01: SlideDef[] = [
           num: "01",
           title: "Introduction to HTML",
           desc: "Document skeleton & syntax",
-          icon: <Code2 className="h-8 w-8" />,
+          icon: <Code2 className="h-5 w-5" />,
           phase: "Foundation",
         },
         {
           num: "02",
           title: "Head Tags",
           desc: "Metadata, SEO & page setup",
-          icon: <FileCode className="h-8 w-8" />,
+          icon: <FileCode className="h-5 w-5" />,
           phase: "Foundation",
         },
         {
           num: "03",
           title: "HTML Text",
           desc: "Headings, paragraphs & formatting",
-          icon: <Type className="h-8 w-8" />,
+          icon: <Type className="h-5 w-5" />,
           phase: "Content",
         },
         {
           num: "04",
           title: "Images",
           desc: "Visual media & self-closing tags",
-          icon: <ImageIcon className="h-8 w-8" />,
+          icon: <ImageIcon className="h-5 w-5" />,
           phase: "Media",
         },
         {
           num: "05",
           title: "Hyperlinks & Attributes",
-          desc: "Navigation, links & element properties",
-          icon: <Link2 className="h-8 w-8" />,
+          desc: "Navigation, links & properties",
+          icon: <Link2 className="h-5 w-5" />,
           phase: "Navigation",
         },
         {
           num: "06",
           title: "Containers",
-          desc: "div, span & semantic page layout",
-          icon: <Boxes className="h-8 w-8" />,
+          desc: "div, span & semantic layout",
+          icon: <Boxes className="h-5 w-5" />,
           phase: "Structure",
         },
         {
           num: "07",
           title: "Tables",
           desc: "Tabular data, rows & columns",
-          icon: <Layers className="h-8 w-8" />,
+          icon: <Layers className="h-5 w-5" />,
           phase: "Data",
         },
         {
           num: "08",
           title: "Forms",
-          desc: "Inputs, buttons & user data collection",
-          icon: <AtSign className="h-8 w-8" />,
+          desc: "Inputs, buttons & user data",
+          icon: <AtSign className="h-5 w-5" />,
           phase: "Interaction",
         },
       ];
 
       return (
         <Slide n={n} module="Course Curriculum">
-          <div className="flex h-full flex-col justify-between pb-4">
-            {/* Header */}
-            <div>
-              <Title kicker="Learning Journey">HTML Course Roadmap</Title>
-              <p className="mt-2 text-[24px] text-muted-foreground">
-                Eight structured milestones from your first tag to building complete, interactive web pages.
-              </p>
+          <div className="flex h-full flex-col justify-between py-2">
+            {/* Header — Clean Editorial Alignment */}
+            <div className="flex items-end justify-between border-b border-border/50 pb-6">
+              <div>
+                <Title kicker="Learning Journey">HTML Course Roadmap</Title>
+                <p className="mt-2 max-w-3xl text-[22px] font-normal text-muted-foreground/90">
+                  Eight structured milestones from your first tag to interactive web pages.
+                </p>
+              </div>
+              <div className="hidden sm:flex items-center gap-3 text-right">
+                <span className="slide-mono text-[14px] uppercase tracking-[0.2em] text-muted-foreground">
+                  ITI Web Track
+                </span>
+                <span className="h-1.5 w-1.5 rounded-full bg-primary" />
+                <span className="slide-mono text-[15px] font-semibold text-foreground">
+                  08 Modules
+                </span>
+              </div>
             </div>
 
-            {/* 8-Milestone Interactive Grid */}
-            <div className="rise grid grid-cols-4 gap-6 my-auto">
+            {/* 8-Milestone Architectural Grid — Minimalist & Airy */}
+            <div className="rise my-auto grid grid-cols-4 gap-x-8 gap-y-10 py-4">
               {roadmapItems.map((item, idx) => (
                 <div
                   key={item.num}
-                  className="group relative flex flex-col justify-between rounded-2xl border-2 border-border/80 bg-white/60 p-6 shadow-sm transition-all duration-200 hover:border-primary/50 hover:shadow-md"
+                  className="group relative flex flex-col justify-between rounded-xl border border-border/40 bg-white/80 p-6 backdrop-blur-sm transition-all duration-300 hover:-translate-y-1 hover:border-primary/30 hover:bg-white hover:shadow-[0_12px_30px_-10px_rgba(0,0,0,0.06)]"
                 >
-                  {/* Top Bar: Number & Icon */}
-                  <div className="flex items-center justify-between border-b border-border/40 pb-4">
-                    <span className="slide-mono text-[38px] font-black text-primary">
+                  {/* Subtle Top Accent Line on Hover */}
+                  <div className="absolute inset-x-6 top-0 h-[2px] scale-x-0 bg-primary transition-transform duration-300 group-hover:scale-x-100" />
+
+                  {/* Top Row: Minimal Number & Refined Icon */}
+                  <div className="flex items-center justify-between">
+                    <span className="slide-mono text-[15px] font-semibold tracking-widest text-primary/80">
                       {item.num}
                     </span>
-                    <div className="grid h-12 w-12 place-items-center rounded-xl bg-primary/10 text-primary">
+                    <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-muted/50 text-foreground/70 transition-colors duration-300 group-hover:bg-primary/10 group-hover:text-primary">
                       {item.icon}
                     </div>
                   </div>
 
-                  {/* Body: Topic Title & Brief */}
-                  <div className="mt-4">
-                    <span className="slide-mono text-[13px] font-bold uppercase tracking-wider text-muted-foreground/70">
-                      Phase {idx < 4 ? "1" : "2"} · {item.phase}
-                    </span>
-                    <h3 className="mt-1 font-display text-[26px] font-bold leading-tight text-foreground">
+                  {/* Middle: Clean Typography */}
+                  <div className="mt-6">
+                    <p className="slide-mono text-[11px] font-medium uppercase tracking-[0.15em] text-muted-foreground/70">
+                      Phase {idx < 4 ? "01" : "02"} — {item.phase}
+                    </p>
+                    <h3 className="mt-1.5 font-display text-[22px] font-semibold tracking-tight text-foreground">
                       {item.title}
                     </h3>
-                    <p className="mt-2 text-[18px] leading-snug text-muted-foreground">
+                    <p className="mt-1.5 text-[16px] leading-relaxed text-muted-foreground">
                       {item.desc}
                     </p>
-                  </div>
-
-                  {/* Bottom Progress Accent */}
-                  <div className="mt-4 h-1.5 w-full overflow-hidden rounded-full bg-border/40">
-                    <div
-                      className="h-full rounded-full bg-[image:var(--gradient-red)]"
-                      style={{ width: `${((idx + 1) / 8) * 100}%` }}
-                    />
                   </div>
                 </div>
               ))}
             </div>
 
-            {/* Bottom Callout */}
-            <div className="flex items-center justify-between rounded-xl bg-primary/5 px-8 py-3.5 border border-primary/15">
-              <span className="text-[20px] font-semibold text-primary">
-                Comprehensive beginner-to-advanced syllabus designed for ITI web development cohorts.
-              </span>
-              <span className="slide-mono text-[18px] font-bold text-primary">
-                8 Core Topics
+            {/* Minimalist Footer Strip — Replacing Heavy Box */}
+            <div className="flex items-center justify-between border-t border-border/50 pt-4 text-[16px] text-muted-foreground">
+              <div className="flex items-center gap-6">
+                <span className="flex items-center gap-2">
+                  <span className="h-2 w-2 rounded-full bg-primary/40" />
+                  <span><strong className="font-medium text-foreground">Phase 01:</strong> Core Structure & Content</span>
+                </span>
+                <span className="flex items-center gap-2">
+                  <span className="h-2 w-2 rounded-full bg-primary" />
+                  <span><strong className="font-medium text-foreground">Phase 02:</strong> Layout & Interactivity</span>
+                </span>
+              </div>
+              <span className="slide-mono text-[14px] tracking-wider text-muted-foreground/80">
+                FOUNDATION TO PRACTICE
               </span>
             </div>
           </div>
@@ -255,7 +268,6 @@ export const MODULE_01: SlideDef[] = [
       );
     },
   },
-
    /* 3–4 — module opener (red) */
   {
     id: "introduction-to-html",
