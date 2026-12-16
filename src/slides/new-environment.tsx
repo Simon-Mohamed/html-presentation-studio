@@ -15,92 +15,56 @@ import type { SlideDef } from "./slides";
 
 export const NEW_ENVIRONMENT: SlideDef[] = [
   /* N-01 — the web development toolkit (notes p. 3, demo.txt) */
-     /* N-01 — Web Development Toolkit (Integrated Editor + Browser) */
   {
     id: "toolkit-editor-and-browser",
-    title: "Web Development Toolkit",
+    title: "Your toolkit: an editor and a browser",
     steps: 2,
     render: (s, n) => (
       <Slide n={n} module={M1}>
-        <Title
-          kicker="Web development toolkit"
-          size="md"
-          lead="To write HTML you need two things: an editor to write the code, and a browser to run it."
-        >
-          WEB DEVELOPMENT TOOLKIT
+        <Title kicker="Web development toolkit" size="md" lead="To write HTML you need two things.">
+          {s === 0 ? "1 · A text editor" : "2 · A browser"}
         </Title>
-
-        <div className="mt-8 grid grid-cols-2 gap-10">
-          {/* Column 1: Text Editor */}
-          <div
-            className={`flex flex-col gap-6 transition-opacity duration-300 ${
-              s === 0 ? "opacity-100" : "opacity-75"
-            }`}
-          >
-            <div className="slide-kicker !text-[24px] text-primary">
-              1 · A Text Editor (Writing Code)
-            </div>
-
-            <Card className="!p-8">
-              <div className="text-[34px] font-bold">Notepad</div>
-              <p className="mt-2 text-[26px] leading-[1.3] opacity-80">
-                The easiest one, available on every device. It proves that HTML is pure plain text, but lacks modern aids.
-              </p>
-            </Card>
-
-            <Card className="!p-8">
-              <div className="flex items-center justify-between">
-                <div className="text-[34px] font-bold text-primary">Visual Studio Code</div>
-                <span className="pill is-solid !text-[20px]">Our Choice</span>
+        <div key={s} className="fade-in">
+          {s === 0 ? (
+            <Row>
+              <div className="flex flex-col gap-6">
+                <Card className="!p-8">
+                  <div className="text-[34px] font-bold">Notepad</div>
+                  <p className="mt-2 text-[28px] leading-[1.3] opacity-80">
+                    The easiest one, available on every device.
+                  </p>
+                </Card>
+                <Card className="!p-8">
+                  <div className="text-[34px] font-bold text-primary">Visual Studio Code</div>
+                  <p className="mt-2 text-[28px] leading-[1.3] opacity-80">
+                    VS Code. Its capabilities are very strong and it is enjoyable to write in. This
+                    is the one we use.
+                  </p>
+                </Card>
               </div>
-              <p className="mt-2 text-[26px] leading-[1.3] opacity-80">
-                VS Code. Its capabilities are very strong and it is enjoyable to write in. This is the one we use.
-              </p>
-              <a
-                href="https://code.visualstudio.com/download"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-5 inline-flex items-center gap-3 text-[24px] font-bold text-primary hover:underline"
-              >
-                <span>Download Visual Studio Code ↗</span>
-                <span className="slide-mono text-[20px] opacity-70">code.visualstudio.com/download</span>
-              </a>
-            </Card>
-          </div>
-
-          {/* Column 2: Web Browser */}
-          <div
-            className={`flex flex-col gap-6 transition-opacity duration-300 ${
-              s === 1 ? "opacity-100" : "opacity-75"
-            }`}
-          >
-            <div className="slide-kicker !text-[24px] text-primary">
-              2 · A Web Browser (Running Code)
-            </div>
-
-            <Card className="!p-8">
-              <div className="flex items-center justify-between">
-                <div className="text-[34px] font-bold text-primary">Google Chrome</div>
-                <span className="pill !text-[20px]">Recommended</span>
+              <div className="grid grid-cols-2 gap-8">
+                <ScreenshotSlot id="S-01" caption="Notepad with a few lines of text" height={300} />
+                <ScreenshotSlot id="S-02" caption="VS Code with an HTML file open" height={300} />
               </div>
-              <p className="mt-2 text-[26px] leading-[1.3] opacity-80">
-                A browser, to run the code and see the page. Fast, modern, and standard across all operating systems.
-              </p>
-            </Card>
-
-            <Card className="!p-8">
-              <div className="text-[34px] font-bold">DevTools & Live Preview</div>
-              <p className="mt-2 text-[26px] leading-[1.3] opacity-80">
-                Built-in Developer Tools (F12) let you inspect live HTML elements and debug layouts in real time.
-              </p>
-            </Card>
-          </div>
+            </Row>
+          ) : (
+            <Row>
+              <div className="flex flex-col gap-6">
+                <Card className="!p-8">
+                  <div className="text-[34px] font-bold text-primary">Chrome</div>
+                  <p className="mt-2 text-[28px] leading-[1.3] opacity-80">
+                    A browser, to run the code and see the page.
+                  </p>
+                </Card>
+              </div>
+              <ScreenshotSlot id="S-03" caption="Chrome showing a simple page" height={380} />
+            </Row>
+          )}
         </div>
       </Slide>
     ),
   },
-
-    /* N-02 — install VS Code (notes p. 3–4) */
+  /* N-02 — install VS Code (notes p. 3–4) */
   {
     id: "install-vs-code",
     title: "Install Visual Studio Code",
