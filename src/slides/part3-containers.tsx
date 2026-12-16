@@ -84,24 +84,6 @@ function Tick({ ok }: { ok: boolean }) {
     </span>
   );
 }
-function FormCarryView({ off }: { off: number }) {
-  const k = 0.48;
-  return (
-    <Browser url="formcarry.com">
-      <div style={{ width: 1500 * k, height: 580, overflow: "hidden", position: "relative" }} className="bg-white">
-        <img
-          src="/formcarry.png"
-          alt="FormCarry homepage"
-          style={{
-            width: 1500 * k,
-            transform: `translateY(${-off}px)`,
-            transition: "transform .8s ease",
-          }}
-        />
-      </div>
-    </Browser>
-  );
-}
 
 function QuillView({ m, off }: { m: QMarks; off: number }) {
   const k = 0.48;
@@ -316,22 +298,20 @@ export const PART3_CONTAINERS: SlideDef[] = [
   },
 
   /* ------------------------------ module 06 ------------------------------ */
-    /* ------------------------------ module 06 ------------------------------ */
   {
     id: "containers-and-semantic-html",
-    title: "Containers",
+    title: "Containers & semantic HTML",
     steps: 1,
     render: (_s, n) => (
       <ModuleOpener
         n={n}
         num="06"
         kicker="Module 06"
-        title="Containers"
-        items={["Block and inline", "Div and span"]}
+        title="Containers & semantic HTML"
+        items={["Block and inline", "Div and span", "Semantic HTML", "Semantic vs div"]}
       />
     ),
   },
-
   {
     id: "block-and-inline",
     title: "Block and inline",
@@ -862,29 +842,28 @@ export const PART3_CONTAINERS: SlideDef[] = [
     ),
   },
   /* Quill homepage anatomy */
-    /* FormCarry homepage anatomy (replacing Quill) */
   {
-    id: "formcarry-homepage",
-    title: "FormCarry homepage",
+    id: "quill-homepage",
+    title: "Quill homepage",
     steps: 4,
     render: (s, n) => {
-      const formcarryOffs = [0, 220, 460, 680];
-      const items = [
-        "Navbar & Hero section",
-        "How it works & Form code",
-        "Features & Email integrations",
-        "Dashboard preview & Footer",
+      const marks: QMarks[] = [
+        { nav: { tag: "Navbar", c: C.struct }, hero: { tag: "Hero", c: C.nav } },
+        { features: { tag: "Features", c: C.section } },
+        { cta: { tag: "CTA", c: C.article }, footer: { tag: "Footer", c: C.aside } },
+        { sp1: { tag: "span", c: C.struct }, sp2: { tag: "span", c: C.struct } },
       ];
-      const active = [[0], [1], [2], [3]][s]!;
+      const items = ["Navbar", "Hero", "Features", "CTA", "Footer", "span"];
+      const active = [[0, 1], [2], [3, 4], [5]][s]!;
       return (
         <Slide n={n} module={M6}>
           <div className="grid grid-cols-[840px_1fr] gap-14">
             <div>
               <Title kicker="A real page" size="sm">
-                FormCarry homepage
+                Quill homepage
               </Title>
               <div className="mt-4">
-                <FormCarryView off={formcarryOffs[s]!} />
+                <QuillView m={marks[s]!} off={OFFS[Math.min(s, 2)]!} />
               </div>
             </div>
             <div className="flex flex-col justify-center gap-5 pt-20">
