@@ -83,13 +83,18 @@ export const MODULE_01: SlideDef[] = [
       <Slide tone="red" n={n} module="Information Technology Institute · Menoufia">
         <div className="rise relative grid h-full grid-cols-[1.1fr_0.9fr] items-center gap-16">
           {/* Left: Bold Hero */}
+                    {/* Left: Bold Hero */}
           <div className="flex flex-col justify-center">
-            
             <h1 className="slide-title-lg !text-[210px] !leading-[0.88] tracking-tight font-black">
               <span className="font-light opacity-30">&lt;</span>
               HTML
               <span className="font-light opacity-30">/&gt;</span>
             </h1>
+
+            <p className="mt-8 text-[32px] font-semibold text-white tracking-tight">
+              Prepared &amp; Delivered by Simon Mohamed
+            </p>
+          </div>
 
            
           </div>
