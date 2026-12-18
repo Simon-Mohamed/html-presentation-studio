@@ -12,12 +12,10 @@ export function parseSlideSearch(search: Record<string, unknown>): SlideSearch {
   const result: SlideSearch = {};
   const rawId = search["s"];
   if (typeof rawId === "string" && /^[a-z0-9-]{1,120}$/.test(rawId)) {
-    // Canonical link: `?s=<slide id>&step=<n>`; `step` counts the slide's builds from 1.
     result.s = rawId;
     const step = Number(search["step"]);
     if (search["step"] !== undefined && Number.isSafeInteger(step) && step > 0) result.step = step;
   } else {
-    // Legacy link: `?slide=N` is always frame N of the original deck.
     const rawSlide = search["slide"];
     const slide = typeof rawSlide === "number" ? rawSlide : Number(rawSlide);
     result.slide = Number.isSafeInteger(slide) && slide > 0 ? slide : 1;
@@ -70,6 +68,11 @@ function Index() {
   const printing = search.print === true;
   const activeSlide = frameFromSearch(search);
 
+  // إمكانية التقدم تتوقف عند الشريحة 229
+  const canGoNext =
+    activeSlide < MAIN_PRESENTATION_END ||
+    (activeSlide > MAIN_PRESENTATION_END && activeSlide < totalSlides);
+
   const frame = FRAMES[activeSlide - 1]!;
 
   const goToSlide = useCallback(
@@ -95,7 +98,6 @@ function Index() {
     return () => observer.disconnect();
   }, [printing]);
 
-  // Rewrite legacy (`?slide=N`) or invalid links to the canonical `?s=<id>&step=<n>` form.
   useEffect(() => {
     if (printing) return;
     const canonical = searchForFrame(activeSlide);
@@ -150,7 +152,9 @@ function Index() {
 
       if (["ArrowRight", "ArrowDown", "PageDown", " "].includes(event.key)) {
         event.preventDefault();
-        goToSlide(activeSlide + 1);
+        if (canGoNext) {
+          goToSlide(activeSlide + 1);
+        }
       } else if (["ArrowLeft", "ArrowUp", "PageUp"].includes(event.key)) {
         event.preventDefault();
         goToSlide(activeSlide - 1);
@@ -159,7 +163,7 @@ function Index() {
         goToSlide(1);
       } else if (event.key === "End") {
         event.preventDefault();
-        goToSlide(totalSlides);
+        goToSlide(activeSlide <= MAIN_PRESENTATION_END ? MAIN_PRESENTATION_END : totalSlides);
       } else if (event.key.toLowerCase() === "f") {
         event.preventDefault();
         void togglePresentation();
@@ -168,7 +172,7 @@ function Index() {
 
     document.addEventListener("keydown", onKeyDown);
     return () => document.removeEventListener("keydown", onKeyDown);
-  }, [activeSlide, goToSlide, totalSlides, togglePresentation, printing]);
+  }, [activeSlide, goToSlide, totalSlides, togglePresentation, printing, canGoNext]);
 
   const copySlideLink = async () => {
     try {
@@ -193,10 +197,13 @@ function Index() {
 
     const distance = endX - startX;
     if (Math.abs(distance) < 48) return;
-    goToSlide(activeSlide + (distance < 0 ? 1 : -1));
+    if (distance < 0) {
+      if (canGoNext) goToSlide(activeSlide + 1);
+    } else {
+      goToSlide(activeSlide - 1);
+    }
   };
 
-  /* Print / PDF: every frame at its native 1920 × 1080, one per page. */
   if (printing) {
     return (
       <div className="print-deck">
@@ -212,7 +219,10 @@ function Index() {
     );
   }
 
-  const progress = (activeSlide / totalSlides) * 100;
+  const progress =
+    activeSlide <= MAIN_PRESENTATION_END
+      ? (activeSlide / MAIN_PRESENTATION_END) * 100
+      : 100;
 
   return (
     <div className="presentation-shell" ref={shellRef}>
@@ -235,7 +245,6 @@ function Index() {
               </button>
             </div>
             <div className="slide-list-items">
-              {/* الشرائح الأساسية للدورة حتى شريحة الشكر */}
               {Array.from({ length: MAIN_PRESENTATION_END }, (_, index) => index + 1).map((slideNumber) => (
                 <button
                   type="button"
@@ -249,7 +258,6 @@ function Index() {
                 </button>
               ))}
 
-              {/* قسم مخفي قابل للفتح للشرائح الإضافية والمتقدمة */}
               {totalSlides > MAIN_PRESENTATION_END && (
                 <div className="mt-4 pt-4 border-t border-white/10">
                   <button
@@ -318,8 +326,8 @@ function Index() {
             type="button"
             className="deck-btn is-icon"
             aria-label="Next slide"
-            title="Next slide (→)"
-            disabled={activeSlide >= totalSlides}
+            title={canGoNext ? "Next slide (→)" : "End of presentation"}
+            disabled={!canGoNext}
             onClick={() => goToSlide(activeSlide + 1)}
           >
             <ArrowRight aria-hidden="true" />
