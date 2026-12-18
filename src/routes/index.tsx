@@ -2,7 +2,6 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { createFileRoute, useNavigate } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight, ChevronDown, Copy, ListVideo, Maximize, Printer, X } from "lucide-react";
 
-
 import { FRAMES, TOTAL_FRAMES } from "@/slides/slides";
 import { frameFromSearch, searchForFrame, type SlideSearch } from "@/slides/navigation";
 
@@ -58,7 +57,8 @@ function Index() {
   const viewportRef = useRef<HTMLDivElement>(null);
   const touchStartXRef = useRef<number | null>(null);
 
-  const [scale, setScale] = useState(0.5);'  const [isArchiveOpen, setIsArchiveOpen] = useState(false);
+  const [scale, setScale] = useState(0.5);
+  const [isArchiveOpen, setIsArchiveOpen] = useState(false);
   const MAIN_PRESENTATION_END = 229; // تنتهي الدورة عند شريحة الختام رقم 229
 
   const [isSlideListOpen, setIsSlideListOpen] = useState(false);
@@ -96,7 +96,6 @@ function Index() {
   }, [printing]);
 
   // Rewrite legacy (`?slide=N`) or invalid links to the canonical `?s=<id>&step=<n>` form.
-  // A bare `/` (or `?slide=1`) already means the first page and is left alone.
   useEffect(() => {
     if (printing) return;
     const canonical = searchForFrame(activeSlide);
@@ -218,7 +217,7 @@ function Index() {
   return (
     <div className="presentation-shell" ref={shellRef}>
       <main className="presentation-workspace">
-                {isSlideListOpen && (
+        {isSlideListOpen && (
           <aside className="slide-list-panel" aria-label="Slide list">
             <div className="slide-list-heading">
               <div>
@@ -287,7 +286,21 @@ function Index() {
           </aside>
         )}
 
-             </main>
+        <section
+          className="presentation-stage"
+          aria-label={`Slide ${activeSlide} of ${totalSlides}`}
+          onTouchStart={onTouchStart}
+          onTouchEnd={onTouchEnd}
+        >
+          <div className="stage-viewport" ref={viewportRef}>
+            <div className="deck-scaler" style={{ transform: `scale(${scale})` }}>
+              <div key={activeSlide} className="h-full w-full">
+                {frame.slide.render(frame.build, activeSlide)}
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
 
       <footer className="presentation-controls" aria-label="Slide navigation">
         <div className="slide-control-group">
@@ -312,7 +325,7 @@ function Index() {
             <ArrowRight aria-hidden="true" />
           </button>
         </div>
-                <div className="slide-counter" aria-live="polite">
+        <div className="slide-counter" aria-live="polite">
           {activeSlide <= MAIN_PRESENTATION_END
             ? `${String(activeSlide).padStart(2, "0")} / ${String(MAIN_PRESENTATION_END).padStart(2, "0")}`
             : `${String(activeSlide).padStart(2, "0")} / ${String(totalSlides).padStart(2, "0")} (Bonus)`}
