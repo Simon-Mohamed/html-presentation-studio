@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { createFileRoute, useNavigate } from "@tanstack/react-router";
-import { ArrowLeft, ArrowRight, Copy, ListVideo, Maximize, Printer, X } from "lucide-react";
+import { ArrowLeft, ArrowRight, ChevronDown, Copy, ListVideo, Maximize, Printer, X } from "lucide-react";
+
 
 import { FRAMES, TOTAL_FRAMES } from "@/slides/slides";
 import { frameFromSearch, searchForFrame, type SlideSearch } from "@/slides/navigation";
@@ -57,7 +58,9 @@ function Index() {
   const viewportRef = useRef<HTMLDivElement>(null);
   const touchStartXRef = useRef<number | null>(null);
 
-  const [scale, setScale] = useState(0.5);
+  const [scale, setScale] = useState(0.5);'  const [isArchiveOpen, setIsArchiveOpen] = useState(false);
+  const MAIN_PRESENTATION_END = 229; // تنتهي الدورة عند شريحة الختام رقم 229
+
   const [isSlideListOpen, setIsSlideListOpen] = useState(false);
   const [isPresenting, setIsPresenting] = useState(false);
   const [shareFeedback, setShareFeedback] = useState("");
@@ -215,12 +218,12 @@ function Index() {
   return (
     <div className="presentation-shell" ref={shellRef}>
       <main className="presentation-workspace">
-        {isSlideListOpen && (
+                {isSlideListOpen && (
           <aside className="slide-list-panel" aria-label="Slide list">
             <div className="slide-list-heading">
               <div>
                 <strong>Slides</strong>
-                <span>{totalSlides} pages</span>
+                <span>{MAIN_PRESENTATION_END} pages</span>
               </div>
               <button
                 type="button"
@@ -233,7 +236,8 @@ function Index() {
               </button>
             </div>
             <div className="slide-list-items">
-              {Array.from({ length: totalSlides }, (_, index) => index + 1).map((slideNumber) => (
+              {/* الشرائح الأساسية للدورة حتى شريحة الشكر */}
+              {Array.from({ length: MAIN_PRESENTATION_END }, (_, index) => index + 1).map((slideNumber) => (
                 <button
                   type="button"
                   key={slideNumber}
@@ -245,25 +249,45 @@ function Index() {
                   <span>{FRAMES[slideNumber - 1]!.slide.title}</span>
                 </button>
               ))}
+
+              {/* قسم مخفي قابل للفتح للشرائح الإضافية والمتقدمة */}
+              {totalSlides > MAIN_PRESENTATION_END && (
+                <div className="mt-4 pt-4 border-t border-white/10">
+                  <button
+                    type="button"
+                    className="flex w-full items-center justify-between px-3 py-2.5 rounded-lg bg-white/5 hover:bg-white/10 text-left text-sm font-semibold text-white/80 transition-colors"
+                    onClick={() => setIsArchiveOpen((open) => !open)}
+                  >
+                    <span className="flex items-center gap-2">
+                      <span>📦 شرائح إضافية (Semantic HTML &amp; Extra)</span>
+                      <span className="text-xs opacity-60">({totalSlides - MAIN_PRESENTATION_END})</span>
+                    </span>
+                    <ChevronDown className={`h-4 w-4 transition-transform duration-200 ${isArchiveOpen ? "rotate-180" : ""}`} />
+                  </button>
+
+                  {isArchiveOpen && (
+                    <div className="mt-2 space-y-1 pl-1">
+                      {Array.from({ length: totalSlides - MAIN_PRESENTATION_END }, (_, index) => MAIN_PRESENTATION_END + index + 1).map((slideNumber) => (
+                        <button
+                          type="button"
+                          key={slideNumber}
+                          className={`slide-list-item opacity-80 hover:opacity-100${activeSlide === slideNumber ? " is-active" : ""}`}
+                          aria-current={activeSlide === slideNumber ? "page" : undefined}
+                          onClick={() => goToSlide(slideNumber)}
+                        >
+                          <span className="slide-list-number">{String(slideNumber).padStart(2, "0")}</span>
+                          <span>{FRAMES[slideNumber - 1]!.slide.title}</span>
+                        </button>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              )}
             </div>
           </aside>
         )}
 
-        <section
-          className="presentation-stage"
-          aria-label={`Slide ${activeSlide} of ${totalSlides}`}
-          onTouchStart={onTouchStart}
-          onTouchEnd={onTouchEnd}
-        >
-          <div className="stage-viewport" ref={viewportRef}>
-            <div className="deck-scaler" style={{ transform: `scale(${scale})` }}>
-              <div key={activeSlide} className="h-full w-full">
-                {frame.slide.render(frame.build, activeSlide)}
-              </div>
-            </div>
-          </div>
-        </section>
-      </main>
+             </main>
 
       <footer className="presentation-controls" aria-label="Slide navigation">
         <div className="slide-control-group">
@@ -288,11 +312,12 @@ function Index() {
             <ArrowRight aria-hidden="true" />
           </button>
         </div>
-        <div className="slide-counter" aria-live="polite">
-          <span>{String(activeSlide).padStart(2, "0")}</span>
-          <span>/</span>
-          <span>{String(totalSlides).padStart(2, "0")}</span>
+                <div className="slide-counter" aria-live="polite">
+          {activeSlide <= MAIN_PRESENTATION_END
+            ? `${String(activeSlide).padStart(2, "0")} / ${String(MAIN_PRESENTATION_END).padStart(2, "0")}`
+            : `${String(activeSlide).padStart(2, "0")} / ${String(totalSlides).padStart(2, "0")} (Bonus)`}
         </div>
+
         <nav className="presentation-actions" aria-label="Presentation actions">
           <button
             type="button"
