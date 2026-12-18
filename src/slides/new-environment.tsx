@@ -331,6 +331,7 @@ export const NEW_ENVIRONMENT: SlideDef[] = [
     ),
   },
     /* شريحة الختام والأسئلة - Course Conclusion */
+   /* شريحة الختام والأسئلة - Course Conclusion */
   {
     id: "thank-you-questions",
     title: "Thank You / Questions?",
@@ -338,34 +339,16 @@ export const NEW_ENVIRONMENT: SlideDef[] = [
     render: (_step, n) => (
       <Slide n={n} module="Information Technology Institute · Menoufia" tone="ink">
         <div className="flex h-full flex-col items-center justify-center text-center">
-          <div className="slide-kicker text-primary text-[28px] font-bold uppercase tracking-widest mb-4">
-            Course Completed · Web Development Track
-          </div>
-          <h1 className="slide-title text-[110px] font-black text-white mb-4 tracking-tight">
+          <h1 className="slide-title text-[130px] font-black text-white tracking-tight mb-6">
             Thank You!
           </h1>
-          <p className="text-[34px] text-white/80 max-w-[850px] leading-relaxed mb-8">
-            HyperText Markup Language — Building the Semantic Web
+          <p className="text-[52px] font-medium text-white/80 tracking-wide">
+            Questions?
           </p>
-
-          <div className="inline-flex items-center gap-3 px-8 py-3 rounded-full bg-white/5 border border-white/10 text-white/90 text-[26px] font-mono mb-12">
-            <span>Prepared &amp; Delivered by</span>
-            <span className="font-bold text-primary">Simon Mohamed</span>
-          </div>
-
-          <div className="flex gap-8">
-            <div className="flex items-center gap-4 px-8 py-5 rounded-2xl bg-primary text-white text-[26px] font-bold shadow-xl shadow-primary/30">
-              <span>💬</span>
-              <span>Open Q&amp;A Session</span>
-            </div>
-            <div className="flex items-center gap-4 px-8 py-5 rounded-2xl bg-white/10 border border-white/20 text-white text-[26px] font-semibold">
-              <span>💻</span>
-              <span>Hands-on Code Practice</span>
-            </div>
-          </div>
         </div>
       </Slide>
     ),
   },
+
 
 ];
