@@ -91,9 +91,6 @@ export const MODULE_01: SlideDef[] = [
               <span className="font-light opacity-30">/&gt;</span>
             </h1>
 
-            <p className="mt-8 text-[32px] font-semibold text-white tracking-tight">
-              Prepared &amp; Delivered by Simon Mohamed
-            </p>
           </div>
 
           {/* Right: Glassmorphic Code Card & Instructor Seal */}
