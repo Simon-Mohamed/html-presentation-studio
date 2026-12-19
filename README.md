@@ -32,29 +32,26 @@ npm run dev
 
 ## The course deck (teaching-flow edition)
 
-One continuous presentation of the whole HTML course, in the instructor's teaching sequence:
-**264 frames** = the 221 original frames (131 slides) + 43 new frames (33 new slides).
-Modules are only logical groupings (no separate parts or viewers). HTML4 modules come first,
-HTML5 content is collected towards the end, slides outside the current teaching scope are parked
-after it, and the final recap is always the last slide.
+One continuous presentation of the HTML course in the instructor's teaching sequence:
+**205 frames** (the cover, the roadmap, then modules A–J, then the closing slide). Modules are only
+logical groupings (no separate parts or viewers).
 
-| Module | Title | Class |
-|---|---|---|
-| A | Introduction & working environment | HTML4 |
-| B | Comments, tags & attributes | HTML4 |
-| C | Document structure | HTML4 |
-| D | Head tags | HTML4 |
-| E | HTML text | HTML4 |
-| F | File paths & images | HTML4 |
-| G | Hyperlinks | HTML4 |
-| H | Block, inline & containers | HTML4 |
-| I | Tables | HTML4 |
-| J | Forms | HTML4 |
-| K | Semantic HTML | HTML5 |
-| L | Figures & vector graphics | HTML5 |
-| M | HTML5 form features | HTML5 |
-| P | Parked (outside the current teaching scope) | parked |
-| Z | Final recap | final |
+| Module | Title |
+|---|---|
+| A | Introduction & working environment (cover, roadmap, FormCarry, what HTML is, toolkit, files) |
+| B | Comments, tags & attributes |
+| C | Document structure |
+| D | Head tags |
+| E | HTML text (headings, paragraphs, formatting, lists) |
+| F | File paths & images |
+| G | Hyperlinks |
+| H | Block, inline & containers |
+| I | Tables |
+| J | Forms |
+| Z | Closing ("Thank you") |
+
+The earlier HTML5 and appendix sections (semantic HTML, figures and SVG, HTML5 form features,
+history slides) and the final recap were removed in the revision pass.
 
 ### How the deck is built
 
@@ -63,14 +60,17 @@ after it, and the final recap is always the last slide.
   only some `builds` of a slide (slide `input-types` is shown in two places: text and password in
   Forms, email and date in HTML5 form features). To move a slide, edit the manifest only.
 - `src/slides/slides.tsx` builds `FRAMES` (one page per slide build) from the manifest.
-- `src/slides/legacy-frames.ts` is the **frozen** list of the original 221 frames. Never edit it.
+- `src/slides/legacy-frames.ts` is the **frozen** list of the original 221 frames, and
+  `src/slides/deck-264-frames.ts` the frozen 264-frame deck before the revision pass (original
+  slide N in the instructor's revision list = entry N). Never edit either.
 - `src/slides/navigation.ts` resolves links; `src/routes/index.tsx` is the viewer.
 
 ### Links
 
-- `?slide=N` (a number) always means frame N of the **original** deck, whatever the current order.
-  Old shared and bookmarked links keep opening the same content; the address is then rewritten to
-  the canonical form.
+- `?slide=N` (a number) always means frame N of the **original** 221-frame deck. Old links keep
+  opening the same content; if that page was deleted they open the next page that still exists,
+  and merged content opens the slide it was merged into. The address is then rewritten to the
+  canonical form.
 - `?s=<slide id>&step=<n>` is the canonical link (`n` is the slide's build number, from 1).
 - `?print=1` is the print / PDF view (one page per frame, in deck order).
 - Footer numbers and the "n / total" counter follow the current deck order, so they differ from the
@@ -97,7 +97,5 @@ python3 scripts/overflow-scan.py # every frame: content outside the slide area o
 
 ### Pending items
 
-See `docs/pending-input.md` and `docs/screenshots-needed.md`.
-The five VS Code slides (module A) show clearly marked screenshot placeholders until real Windows
-screenshots are supplied.
+See `docs/pending-input.md`.
 
