@@ -1,1549 +1,1549 @@
 [
-  {
-    "frame": 1,
-    "id": "html-presentation-slides",
-    "build": 0,
-    "title": "HTML — presentation slides",
-    "hash": "337d5262efef6a12"
-  },
-  {
-    "frame": 2,
-    "id": "course-map",
-    "build": 0,
-    "title": "Course map",
-    "hash": "4c063e1ce40e89a0"
-  },
-  {
-    "frame": 3,
-    "id": "introduction-to-html",
-    "build": 0,
-    "title": "Introduction to HTML",
-    "hash": "d85d590f74285763"
-  },
-  {
-    "frame": 4,
-    "id": "introduction-to-html",
-    "build": 1,
-    "title": "Introduction to HTML",
-    "hash": "48cff06b1701c745"
-  },
-  {
-    "frame": 5,
-    "id": "what-is-html",
-    "build": 0,
-    "title": "What is HTML?",
-    "hash": "dddd90245710eeba"
-  },
-  {
-    "frame": 6,
-    "id": "what-is-html",
-    "build": 1,
-    "title": "What is HTML?",
-    "hash": "9196eea8199ca9aa"
-  },
-  {
-    "frame": 7,
-    "id": "a-page-and-its-parts",
-    "build": 0,
-    "title": "A page and its parts",
-    "hash": "697a22c205a5dca4"
-  },
-  {
-    "frame": 8,
-    "id": "the-foundation-of-a-webpage",
-    "build": 0,
-    "title": "The foundation of a webpage",
-    "hash": "1a92e68fa4696417"
-  },
-  {
-    "frame": 9,
-    "id": "html-tags",
-    "build": 0,
-    "title": "HTML tags",
-    "hash": "3294eb9a6954b57a"
-  },
-  {
-    "frame": 10,
-    "id": "html-tags",
-    "build": 1,
-    "title": "HTML tags",
-    "hash": "3ea5e2b6dd14921b"
-  },
-  {
-    "frame": 11,
-    "id": "html-tags",
-    "build": 2,
-    "title": "HTML tags",
-    "hash": "58a6c6481b85f072"
-  },
-  {
-    "frame": 12,
-    "id": "list-of-html-tags",
-    "build": 0,
-    "title": "List of HTML tags",
-    "hash": "705ee0200ca7e5cf"
-  },
-  {
-    "frame": 13,
-    "id": "html-files",
-    "build": 0,
-    "title": "HTML files",
-    "hash": "23b85718b91e0334"
-  },
-  {
-    "frame": 14,
-    "id": "file-types",
-    "build": 0,
-    "title": "File types",
-    "hash": "4435d2099e95099b"
-  },
-  {
-    "frame": 15,
-    "id": "creating-editing-and-viewing-files",
-    "build": 0,
-    "title": "Creating, editing and viewing files",
-    "hash": "31a56186199f9686"
-  },
-  {
-    "frame": 16,
-    "id": "saving-html-files",
-    "build": 0,
-    "title": "Saving HTML files",
-    "hash": "e43cfaa73e95ee29"
-  },
-  {
-    "frame": 17,
-    "id": "html-document-structure-boilerplate",
-    "build": 0,
-    "title": "HTML document structure — boilerplate",
-    "hash": "5690db45c12e1696"
-  },
-  {
-    "frame": 18,
-    "id": "html-document-structure-boilerplate",
-    "build": 1,
-    "title": "HTML document structure — boilerplate",
-    "hash": "1c6d2bab56ba973d"
-  },
-  {
-    "frame": 19,
-    "id": "html-document-structure-template",
-    "build": 0,
-    "title": "HTML document structure — template",
-    "hash": "0d2423fc76d68d54"
-  },
-  {
-    "frame": 20,
-    "id": "html-document-structure-template",
-    "build": 1,
-    "title": "HTML document structure — template",
-    "hash": "51524fd0463d4066"
-  },
-  {
-    "frame": 21,
-    "id": "doctype",
-    "build": 0,
-    "title": "DOCTYPE",
-    "hash": "5fafe8667acf2973"
-  },
-  {
-    "frame": 22,
-    "id": "doctype",
-    "build": 1,
-    "title": "DOCTYPE",
-    "hash": "9e3e2551d8d03dbd"
-  },
-  {
-    "frame": 23,
-    "id": "the-html-tag",
-    "build": 0,
-    "title": "The html tag",
-    "hash": "848fb37562c3f54c"
-  },
-  {
-    "frame": 24,
-    "id": "the-html-tag",
-    "build": 1,
-    "title": "The html tag",
-    "hash": "179452bf78e99c78"
-  },
-  {
-    "frame": 25,
-    "id": "the-html-tag",
-    "build": 2,
-    "title": "The html tag",
-    "hash": "01bc91b79cdd2cab"
-  },
-  {
-    "frame": 26,
-    "id": "the-head-tag",
-    "build": 0,
-    "title": "The head tag",
-    "hash": "8988c3bb5911a2b3"
-  },
-  {
-    "frame": 27,
-    "id": "the-head-tag",
-    "build": 1,
-    "title": "The head tag",
-    "hash": "3160ac7dd5d3f422"
-  },
-  {
-    "frame": 28,
-    "id": "the-head-tag",
-    "build": 2,
-    "title": "The head tag",
-    "hash": "1e0956f4a729d666"
-  },
-  {
-    "frame": 29,
-    "id": "the-body-tag",
-    "build": 0,
-    "title": "The body tag",
-    "hash": "016085ceeaf35236"
-  },
-  {
-    "frame": 30,
-    "id": "the-body-tag",
-    "build": 1,
-    "title": "The body tag",
-    "hash": "69079f4f27b090a5"
-  },
-  {
-    "frame": 31,
-    "id": "the-body-tag",
-    "build": 2,
-    "title": "The body tag",
-    "hash": "717cafdcf6d6714d"
-  },
-  {
-    "frame": 32,
-    "id": "boilerplate-shortcut",
-    "build": 0,
-    "title": "Boilerplate shortcut",
-    "hash": "9bdd1018bbdb4140"
-  },
-  {
-    "frame": 33,
-    "id": "nesting-and-indenting",
-    "build": 0,
-    "title": "Nesting & indenting",
-    "hash": "a5e7961b795248b6"
-  },
-  {
-    "frame": 34,
-    "id": "nesting",
-    "build": 0,
-    "title": "Nesting",
-    "hash": "67468b7680915842"
-  },
-  {
-    "frame": 35,
-    "id": "nesting-dolls",
-    "build": 0,
-    "title": "Nesting — dolls",
-    "hash": "212719b1f4cc0814"
-  },
-  {
-    "frame": 36,
-    "id": "indenting",
-    "build": 0,
-    "title": "Indenting",
-    "hash": "ae096a89ed9d4343"
-  },
-  {
-    "frame": 37,
-    "id": "indenting",
-    "build": 1,
-    "title": "Indenting",
-    "hash": "601b6f5630f8ea40"
-  },
-  {
-    "frame": 38,
-    "id": "html-text",
-    "build": 0,
-    "title": "HTML text",
-    "hash": "bf81e87e0230f5b2"
-  },
-  {
-    "frame": 39,
-    "id": "headings",
-    "build": 0,
-    "title": "Headings",
-    "hash": "49653dcd32ac8e75"
-  },
-  {
-    "frame": 40,
-    "id": "what-are-headings",
-    "build": 0,
-    "title": "What are headings?",
-    "hash": "62f1f36445a2b74e"
-  },
-  {
-    "frame": 41,
-    "id": "what-are-headings",
-    "build": 1,
-    "title": "What are headings?",
-    "hash": "c22f1820ac255ca1"
-  },
-  {
-    "frame": 42,
-    "id": "the-heading-tag",
-    "build": 0,
-    "title": "The heading tag",
-    "hash": "e2e9d6da20f358b8"
-  },
-  {
-    "frame": 43,
-    "id": "the-heading-tag",
-    "build": 1,
-    "title": "The heading tag",
-    "hash": "dca9ed6f1c924e25"
-  },
-  {
-    "frame": 44,
-    "id": "heading-hierarchy",
-    "build": 0,
-    "title": "Heading hierarchy",
-    "hash": "3b466028ff0abbee"
-  },
-  {
-    "frame": 45,
-    "id": "heading-hierarchy",
-    "build": 1,
-    "title": "Heading hierarchy",
-    "hash": "9224a63d94df21e7"
-  },
-  {
-    "frame": 46,
-    "id": "heading-hierarchy",
-    "build": 2,
-    "title": "Heading hierarchy",
-    "hash": "9ea90529a59ac51a"
-  },
-  {
-    "frame": 47,
-    "id": "heading-hierarchy",
-    "build": 3,
-    "title": "Heading hierarchy",
-    "hash": "be056b6e971e50eb"
-  },
-  {
-    "frame": 48,
-    "id": "heading-hierarchy",
-    "build": 4,
-    "title": "Heading hierarchy",
-    "hash": "df134bde672bab7d"
-  },
-  {
-    "frame": 49,
-    "id": "heading-hierarchy",
-    "build": 5,
-    "title": "Heading hierarchy",
-    "hash": "cf31e38e0c08d1f3"
-  },
-  {
-    "frame": 50,
-    "id": "heading-hierarchy",
-    "build": 6,
-    "title": "Heading hierarchy",
-    "hash": "67e0580e8cb854d6"
-  },
-  {
-    "frame": 51,
-    "id": "headings-in-a-real-homepage",
-    "build": 0,
-    "title": "Headings in a real homepage",
-    "hash": "919948c18579866c"
-  },
-  {
-    "frame": 52,
-    "id": "headings-in-a-real-homepage",
-    "build": 1,
-    "title": "Headings in a real homepage",
-    "hash": "8ea0ab48bcbbf2f2"
-  },
-  {
-    "frame": 53,
-    "id": "headings-in-a-real-homepage",
-    "build": 2,
-    "title": "Headings in a real homepage",
-    "hash": "49bd6edb5ba2afe1"
-  },
-  {
-    "frame": 54,
-    "id": "paragraphs",
-    "build": 0,
-    "title": "Paragraphs",
-    "hash": "e92f5d51f95508ae"
-  },
-  {
-    "frame": 55,
-    "id": "what-are-paragraphs",
-    "build": 0,
-    "title": "What are paragraphs?",
-    "hash": "f342c1a5896c56cc"
-  },
-  {
-    "frame": 56,
-    "id": "what-are-paragraphs",
-    "build": 1,
-    "title": "What are paragraphs?",
-    "hash": "25481a9b8728b9ed"
-  },
-  {
-    "frame": 57,
-    "id": "what-are-paragraphs",
-    "build": 2,
-    "title": "What are paragraphs?",
-    "hash": "c440d0f36c7bdb04"
-  },
-  {
-    "frame": 58,
-    "id": "the-paragraph-tag",
-    "build": 0,
-    "title": "The paragraph tag",
-    "hash": "b82e79836e141161"
-  },
-  {
-    "frame": 59,
-    "id": "paragraphs-in-a-real-homepage",
-    "build": 0,
-    "title": "Paragraphs in a real homepage",
-    "hash": "9b767c58ff2731d1"
-  },
-  {
-    "frame": 60,
-    "id": "paragraphs-in-a-real-homepage",
-    "build": 1,
-    "title": "Paragraphs in a real homepage",
-    "hash": "0ff77cf126a80f09"
-  },
-  {
-    "frame": 61,
-    "id": "paragraphs-in-a-real-homepage",
-    "build": 2,
-    "title": "Paragraphs in a real homepage",
-    "hash": "f39adaa933bf9836"
-  },
-  {
-    "frame": 62,
-    "id": "lists",
-    "build": 0,
-    "title": "Lists",
-    "hash": "fde78bae55df3bfe"
-  },
-  {
-    "frame": 63,
-    "id": "list-types",
-    "build": 0,
-    "title": "List types",
-    "hash": "1bf896aea6a83747"
-  },
-  {
-    "frame": 64,
-    "id": "ordered-list",
-    "build": 0,
-    "title": "Ordered list",
-    "hash": "d22243330f956929"
-  },
-  {
-    "frame": 65,
-    "id": "ordered-list-tags",
-    "build": 0,
-    "title": "Ordered list tags",
-    "hash": "7eae11d5dcd79555"
-  },
-  {
-    "frame": 66,
-    "id": "unordered-list",
-    "build": 0,
-    "title": "Unordered list",
-    "hash": "b8dd891bad66c52b"
-  },
-  {
-    "frame": 67,
-    "id": "unordered-list-tags",
-    "build": 0,
-    "title": "Unordered list tags",
-    "hash": "516f85f1a8d33df6"
-  },
-  {
-    "frame": 68,
-    "id": "nested-lists",
-    "build": 0,
-    "title": "Nested lists",
-    "hash": "cc9011d3da65be53"
-  },
-  {
-    "frame": 69,
-    "id": "nested-list-combinations",
-    "build": 0,
-    "title": "Nested list combinations",
-    "hash": "3656dd5c47156131"
-  },
-  {
-    "frame": 70,
-    "id": "lists-in-a-real-homepage",
-    "build": 0,
-    "title": "Lists in a real homepage",
-    "hash": "53238f926f9176be"
-  },
-  {
-    "frame": 71,
-    "id": "lists-in-a-real-homepage",
-    "build": 1,
-    "title": "Lists in a real homepage",
-    "hash": "ed276a0c102f2cfa"
-  },
-  {
-    "frame": 72,
-    "id": "comments",
-    "build": 0,
-    "title": "Comments",
-    "hash": "39d70b6880aea75c"
-  },
-  {
-    "frame": 73,
-    "id": "what-are-comments",
-    "build": 0,
-    "title": "What are comments?",
-    "hash": "c05e26d02f49fafa"
-  },
-  {
-    "frame": 74,
-    "id": "comment-syntax",
-    "build": 0,
-    "title": "Comment syntax",
-    "hash": "d7a3df4823d5f814"
-  },
-  {
-    "frame": 75,
-    "id": "chrome-devtools",
-    "build": 0,
-    "title": "Chrome DevTools",
-    "hash": "9d39cbbc42021541"
-  },
-  {
-    "frame": 76,
-    "id": "what-are-chrome-devtools",
-    "build": 0,
-    "title": "What are Chrome DevTools?",
-    "hash": "b2abb2c67bd6a54f"
-  },
-  {
-    "frame": 77,
-    "id": "hyperlinks-and-attributes",
-    "build": 0,
-    "title": "Hyperlinks & attributes",
-    "hash": "f75f3246cafbe28c"
-  },
-  {
-    "frame": 78,
-    "id": "file-paths",
-    "build": 0,
-    "title": "File paths",
-    "hash": "cdca790e027028e0"
-  },
-  {
-    "frame": 79,
-    "id": "how-computers-have-developed",
-    "build": 0,
-    "title": "How computers have developed",
-    "hash": "a1a0ee149dca9d61"
-  },
-  {
-    "frame": 80,
-    "id": "textbased-computers",
-    "build": 0,
-    "title": "Text-based computers",
-    "hash": "3f278deef82c345a"
-  },
-  {
-    "frame": 81,
-    "id": "graphical-computers",
-    "build": 0,
-    "title": "Graphical computers",
-    "hash": "ad5721379bef0730"
-  },
-  {
-    "frame": 82,
-    "id": "directory-structure",
-    "build": 0,
-    "title": "Directory structure",
-    "hash": "dccf655c8585f342"
-  },
-  {
-    "frame": 83,
-    "id": "absolute-file-paths",
-    "build": 0,
-    "title": "Absolute file paths",
-    "hash": "88f4f329a509b63a"
-  },
-  {
-    "frame": 84,
-    "id": "relative-file-paths",
-    "build": 0,
-    "title": "Relative file paths",
-    "hash": "1fbdb786f802b13f"
-  },
-  {
-    "frame": 85,
-    "id": "html-part-2",
-    "build": 0,
-    "title": "HTML — Part 2",
-    "hash": "bffe09b7ac75c0b2"
-  },
-  {
-    "frame": 86,
-    "id": "course-map-part-2",
-    "build": 0,
-    "title": "Course map — Part 2",
-    "hash": "ee6e3bafffb0e6d5"
-  },
-  {
-    "frame": 87,
-    "id": "the-quill-project",
-    "build": 0,
-    "title": "The Quill project",
-    "hash": "db9bc5e3b443f7ff"
-  },
-  {
-    "frame": 88,
-    "id": "relative-and-absolute-paths",
-    "build": 0,
-    "title": "Relative and absolute paths",
-    "hash": "2e92de5d543edfe6"
-  },
-  {
-    "frame": 89,
-    "id": "relative-and-absolute-paths",
-    "build": 1,
-    "title": "Relative and absolute paths",
-    "hash": "8e6ead46a53ef3d3"
-  },
-  {
-    "frame": 90,
-    "id": "hyperlinks",
-    "build": 0,
-    "title": "Hyperlinks",
-    "hash": "200db27f42013f8b"
-  },
-  {
-    "frame": 91,
-    "id": "the-anchor-tag",
-    "build": 0,
-    "title": "The anchor tag",
-    "hash": "f7f0787e9dd42a35"
-  },
-  {
-    "frame": 92,
-    "id": "the-anchor-tag",
-    "build": 1,
-    "title": "The anchor tag",
-    "hash": "a3ceb382d947cefd"
-  },
-  {
-    "frame": 93,
-    "id": "the-anchor-tag",
-    "build": 2,
-    "title": "The anchor tag",
-    "hash": "fa56537a95ec42fe"
-  },
-  {
-    "frame": 94,
-    "id": "external-and-internal-links",
-    "build": 0,
-    "title": "External and internal links",
-    "hash": "8dee5d9f5ff476a1"
-  },
-  {
-    "frame": 95,
-    "id": "links-in-a-navigation-list",
-    "build": 0,
-    "title": "Links in a navigation list",
-    "hash": "2192f8bd0b62b06c"
-  },
-  {
-    "frame": 96,
-    "id": "links-in-a-navigation-list",
-    "build": 1,
-    "title": "Links in a navigation list",
-    "hash": "7801f7773364aa2e"
-  },
-  {
-    "frame": 97,
-    "id": "links-in-a-navigation-list",
-    "build": 2,
-    "title": "Links in a navigation list",
-    "hash": "18e777bc3c2f97b6"
-  },
-  {
-    "frame": 98,
-    "id": "the-id-attribute",
-    "build": 0,
-    "title": "The id attribute",
-    "hash": "890bc2ac5b875134"
-  },
-  {
-    "frame": 99,
-    "id": "linking-to-an-id",
-    "build": 0,
-    "title": "Linking to an id",
-    "hash": "ca9998cfb3b593fa"
-  },
-  {
-    "frame": 100,
-    "id": "linking-to-an-id",
-    "build": 1,
-    "title": "Linking to an id",
-    "hash": "43ee64890dbf4b42"
-  },
-  {
-    "frame": 101,
-    "id": "linking-to-an-id",
-    "build": 2,
-    "title": "Linking to an id",
-    "hash": "639ac7355842da30"
-  },
-  {
-    "frame": 102,
-    "id": "selfclosing-tags-and-images",
-    "build": 0,
-    "title": "Self-closing tags & images",
-    "hash": "ab9c8b8a8f4828aa"
-  },
-  {
-    "frame": 103,
-    "id": "wrapping-vs-selfclosing-tags",
-    "build": 0,
-    "title": "Wrapping vs self-closing tags",
-    "hash": "4a8278580f28d762"
-  },
-  {
-    "frame": 104,
-    "id": "wrapping-vs-selfclosing-tags",
-    "build": 1,
-    "title": "Wrapping vs self-closing tags",
-    "hash": "d637cd2797a3b1da"
-  },
-  {
-    "frame": 105,
-    "id": "void-elements",
-    "build": 0,
-    "title": "Void elements",
-    "hash": "5d893796cd6c066e"
-  },
-  {
-    "frame": 106,
-    "id": "hr-and-br",
-    "build": 0,
-    "title": "hr and br",
-    "hash": "b3725972f5de96bc"
-  },
-  {
-    "frame": 107,
-    "id": "images",
-    "build": 0,
-    "title": "Images",
-    "hash": "b5e87e389ca2ac5b"
-  },
-  {
-    "frame": 108,
-    "id": "the-img-tag",
-    "build": 0,
-    "title": "The img tag",
-    "hash": "08f908308464aec1"
-  },
-  {
-    "frame": 109,
-    "id": "the-img-tag",
-    "build": 1,
-    "title": "The img tag",
-    "hash": "3c159e7f83cd7362"
-  },
-  {
-    "frame": 110,
-    "id": "the-img-tag",
-    "build": 2,
-    "title": "The img tag",
-    "hash": "7e13f2a84ad3991f"
-  },
-  {
-    "frame": 111,
-    "id": "local-vs-remote-images",
-    "build": 0,
-    "title": "Local vs remote images",
-    "hash": "2e18e66a456b01a9"
-  },
-  {
-    "frame": 112,
-    "id": "local-vs-remote-images",
-    "build": 1,
-    "title": "Local vs remote images",
-    "hash": "df44f47c7eaa4715"
-  },
-  {
-    "frame": 113,
-    "id": "alternative-text",
-    "build": 0,
-    "title": "Alternative text",
-    "hash": "b6cdda80565dc918"
-  },
-  {
-    "frame": 114,
-    "id": "alternative-text",
-    "build": 1,
-    "title": "Alternative text",
-    "hash": "fc01032f3cb3c972"
-  },
-  {
-    "frame": 115,
-    "id": "raster-vs-vector",
-    "build": 0,
-    "title": "Raster vs vector",
-    "hash": "251f6c1623ccf0b9"
-  },
-  {
-    "frame": 116,
-    "id": "raster-vs-vector",
-    "build": 1,
-    "title": "Raster vs vector",
-    "hash": "783365abb6641484"
-  },
-  {
-    "frame": 117,
-    "id": "inline-svg",
-    "build": 0,
-    "title": "Inline SVG",
-    "hash": "3d3c9d6c9276e041"
-  },
-  {
-    "frame": 118,
-    "id": "two-ways-to-use-svg",
-    "build": 0,
-    "title": "Two ways to use SVG",
-    "hash": "a21745794121236d"
-  },
-  {
-    "frame": 119,
-    "id": "two-ways-to-use-svg",
-    "build": 1,
-    "title": "Two ways to use SVG",
-    "hash": "efd67883028904ae"
-  },
-  {
-    "frame": 120,
-    "id": "html-forms",
-    "build": 0,
-    "title": "HTML forms",
-    "hash": "fc3ea793f9cedcee"
-  },
-  {
-    "frame": 121,
-    "id": "the-form-tag",
-    "build": 0,
-    "title": "The form tag",
-    "hash": "c325410289e99ca2"
-  },
-  {
-    "frame": 122,
-    "id": "the-form-tag",
-    "build": 1,
-    "title": "The form tag",
-    "hash": "bdd6fdf858cb0450"
-  },
-  {
-    "frame": 123,
-    "id": "the-form-tag",
-    "build": 2,
-    "title": "The form tag",
-    "hash": "43e5792ef9151e48"
-  },
-  {
-    "frame": 124,
-    "id": "http-methods",
-    "build": 0,
-    "title": "HTTP methods",
-    "hash": "26889b722482fe9b"
-  },
-  {
-    "frame": 125,
-    "id": "get-and-post-requests",
-    "build": 0,
-    "title": "GET and POST requests",
-    "hash": "975470fec5bd9891"
-  },
-  {
-    "frame": 126,
-    "id": "get-and-post-requests",
-    "build": 1,
-    "title": "GET and POST requests",
-    "hash": "a3ca51f7f63e08be"
-  },
-  {
-    "frame": 127,
-    "id": "get-vs-post-at-a-glance",
-    "build": 0,
-    "title": "GET vs POST at a glance",
-    "hash": "f0c62c3fcffa9697"
-  },
-  {
-    "frame": 128,
-    "id": "input-types",
-    "build": 0,
-    "title": "Input types",
-    "hash": "3bad740e16b39ed0"
-  },
-  {
-    "frame": 129,
-    "id": "input-types",
-    "build": 1,
-    "title": "Input types",
-    "hash": "ed3422989e4cee8f"
-  },
-  {
-    "frame": 130,
-    "id": "input-types",
-    "build": 2,
-    "title": "Input types",
-    "hash": "c74b3d20f11082b6"
-  },
-  {
-    "frame": 131,
-    "id": "input-types",
-    "build": 3,
-    "title": "Input types",
-    "hash": "512bc1fe0733987e"
-  },
-  {
-    "frame": 132,
-    "id": "the-name-attribute",
-    "build": 0,
-    "title": "The name attribute",
-    "hash": "2c23c1dbfc180c2f"
-  },
-  {
-    "frame": 133,
-    "id": "the-name-attribute",
-    "build": 1,
-    "title": "The name attribute",
-    "hash": "4dadcd048c0d62d6"
-  },
-  {
-    "frame": 134,
-    "id": "input-attributes",
-    "build": 0,
-    "title": "Input attributes",
-    "hash": "1341f47dce2b54d9"
-  },
-  {
-    "frame": 135,
-    "id": "limits-length-and-range",
-    "build": 0,
-    "title": "Limits: length and range",
-    "hash": "fb19f132bc46b596"
-  },
-  {
-    "frame": 136,
-    "id": "label",
-    "build": 0,
-    "title": "Label",
-    "hash": "a5dcbec7f58d9baa"
-  },
-  {
-    "frame": 137,
-    "id": "label",
-    "build": 1,
-    "title": "Label",
-    "hash": "afb2e36dfe22b5b9"
-  },
-  {
-    "frame": 138,
-    "id": "textarea",
-    "build": 0,
-    "title": "Textarea",
-    "hash": "f106fd657d69acb5"
-  },
-  {
-    "frame": 139,
-    "id": "select",
-    "build": 0,
-    "title": "Select",
-    "hash": "32b7aad6d05166c9"
-  },
-  {
-    "frame": 140,
-    "id": "select",
-    "build": 1,
-    "title": "Select",
-    "hash": "f3efb44736e34f64"
-  },
-  {
-    "frame": 141,
-    "id": "button",
-    "build": 0,
-    "title": "Button",
-    "hash": "d9288ca27b105185"
-  },
-  {
-    "frame": 142,
-    "id": "button",
-    "build": 1,
-    "title": "Button",
-    "hash": "12b5177802e67db1"
-  },
-  {
-    "frame": 143,
-    "id": "putting-it-together",
-    "build": 0,
-    "title": "Putting it together",
-    "hash": "9ef0af769cbcbfde"
-  },
-  {
-    "frame": 144,
-    "id": "putting-it-together",
-    "build": 1,
-    "title": "Putting it together",
-    "hash": "495c9f44e034f711"
-  },
-  {
-    "frame": 145,
-    "id": "putting-it-together",
-    "build": 2,
-    "title": "Putting it together",
-    "hash": "25fb17e798c131e7"
-  },
-  {
-    "frame": 146,
-    "id": "what-gets-submitted",
-    "build": 0,
-    "title": "What gets submitted",
-    "hash": "80242131273f9458"
-  },
-  {
-    "frame": 147,
-    "id": "what-gets-submitted",
-    "build": 1,
-    "title": "What gets submitted",
-    "hash": "47d15a81a7d4df88"
-  },
-  {
-    "frame": 148,
-    "id": "checkboxes",
-    "build": 0,
-    "title": "Checkboxes",
-    "hash": "516779c41e5436a7"
-  },
-  {
-    "frame": 149,
-    "id": "checkboxes",
-    "build": 1,
-    "title": "Checkboxes",
-    "hash": "22cf958e2c3ce5e2"
-  },
-  {
-    "frame": 150,
-    "id": "radio-buttons",
-    "build": 0,
-    "title": "Radio buttons",
-    "hash": "43ff25e58b7fb170"
-  },
-  {
-    "frame": 151,
-    "id": "radio-buttons",
-    "build": 1,
-    "title": "Radio buttons",
-    "hash": "0052c85dd20b0c78"
-  },
-  {
-    "frame": 152,
-    "id": "forms-recap",
-    "build": 0,
-    "title": "Forms recap",
-    "hash": "c188725011cf76d6"
-  },
-  {
-    "frame": 153,
-    "id": "value-attribute-reminder",
-    "build": 0,
-    "title": "Value attribute reminder",
-    "hash": "38a623dd380e7a2c"
-  },
-  {
-    "frame": 154,
-    "id": "value-attribute-reminder",
-    "build": 1,
-    "title": "Value attribute reminder",
-    "hash": "6cfefdcfba2c99c0"
-  },
-  {
-    "frame": 155,
-    "id": "checkbox-vs-radio-buttons",
-    "build": 0,
-    "title": "Checkbox vs radio buttons",
-    "hash": "46aa6a1e88c04d38"
-  },
-  {
-    "frame": 156,
-    "id": "checkbox-vs-radio-buttons",
-    "build": 1,
-    "title": "Checkbox vs radio buttons",
-    "hash": "66cee2e4532b12b9"
-  },
-  {
-    "frame": 157,
-    "id": "containers-and-semantic-html",
-    "build": 0,
-    "title": "Containers & semantic HTML",
-    "hash": "39f3fdedb99d4942"
-  },
-  {
-    "frame": 158,
-    "id": "block-and-inline",
-    "build": 0,
-    "title": "Block and inline",
-    "hash": "c7c00203cddd9903"
-  },
-  {
-    "frame": 159,
-    "id": "what-are-block-and-inline-elements",
-    "build": 0,
-    "title": "What are block and inline elements?",
-    "hash": "b7ec509e97ba2379"
-  },
-  {
-    "frame": 160,
-    "id": "what-are-block-and-inline-elements",
-    "build": 1,
-    "title": "What are block and inline elements?",
-    "hash": "4a2fa8844cdaef28"
-  },
-  {
-    "frame": 161,
-    "id": "what-are-block-and-inline-elements",
-    "build": 2,
-    "title": "What are block and inline elements?",
-    "hash": "d3c30773acabe9f7"
-  },
-  {
-    "frame": 162,
-    "id": "nesting-inline-inside-block",
-    "build": 0,
-    "title": "Nesting inline inside block",
-    "hash": "dd65a09f03b2fbb1"
-  },
-  {
-    "frame": 163,
-    "id": "block-inside-inline",
-    "build": 0,
-    "title": "Block inside inline",
-    "hash": "941c874c333920f7"
-  },
-  {
-    "frame": 164,
-    "id": "block-inside-inline",
-    "build": 1,
-    "title": "Block inside inline",
-    "hash": "e242b92c50116858"
-  },
-  {
-    "frame": 165,
-    "id": "nesting-rules-at-a-glance",
-    "build": 0,
-    "title": "Nesting rules at a glance",
-    "hash": "6b60e6f2661d8444"
-  },
-  {
-    "frame": 166,
-    "id": "nesting-rules-at-a-glance",
-    "build": 1,
-    "title": "Nesting rules at a glance",
-    "hash": "848058b9fb7299f5"
-  },
-  {
-    "frame": 167,
-    "id": "div-and-span",
-    "build": 0,
-    "title": "Div and span",
-    "hash": "0d703cf6e2e50ac4"
-  },
-  {
-    "frame": 168,
-    "id": "containers",
-    "build": 0,
-    "title": "Containers",
-    "hash": "661bae3d1b62a000"
-  },
-  {
-    "frame": 169,
-    "id": "containers",
-    "build": 1,
-    "title": "Containers",
-    "hash": "ec6fc8522d3c5eba"
-  },
-  {
-    "frame": 170,
-    "id": "containers",
-    "build": 2,
-    "title": "Containers",
-    "hash": "06d34e66fb15e73a"
-  },
-  {
-    "frame": 171,
-    "id": "containers-in-a-web-page",
-    "build": 0,
-    "title": "Containers in a web page",
-    "hash": "caa68d6a12d49216"
-  },
-  {
-    "frame": 172,
-    "id": "containers-in-a-web-page",
-    "build": 1,
-    "title": "Containers in a web page",
-    "hash": "5b5fc7ca352e12ea"
-  },
-  {
-    "frame": 173,
-    "id": "the-div-element",
-    "build": 0,
-    "title": "The div element",
-    "hash": "d36f6241b67a6ce9"
-  },
-  {
-    "frame": 174,
-    "id": "inline-containers",
-    "build": 0,
-    "title": "Inline containers",
-    "hash": "673a031e8db6e8d1"
-  },
-  {
-    "frame": 175,
-    "id": "the-span-element",
-    "build": 0,
-    "title": "The span element",
-    "hash": "b4fd2d6a78c00185"
-  },
-  {
-    "frame": 176,
-    "id": "the-span-element",
-    "build": 1,
-    "title": "The span element",
-    "hash": "a13e1a52e051578a"
-  },
-  {
-    "frame": 177,
-    "id": "div-vs-span",
-    "build": 0,
-    "title": "Div vs. span",
-    "hash": "c71f0460af432b7f"
-  },
-  {
-    "frame": 178,
-    "id": "quill-homepage",
-    "build": 0,
-    "title": "Quill homepage",
-    "hash": "9f4b2adf5d59168f"
-  },
-  {
-    "frame": 179,
-    "id": "quill-homepage",
-    "build": 1,
-    "title": "Quill homepage",
-    "hash": "bba484fafb43fd7a"
-  },
-  {
-    "frame": 180,
-    "id": "quill-homepage",
-    "build": 2,
-    "title": "Quill homepage",
-    "hash": "d68a1b4f812fdc3c"
-  },
-  {
-    "frame": 181,
-    "id": "quill-homepage",
-    "build": 3,
-    "title": "Quill homepage",
-    "hash": "1807802feb8dc411"
-  },
-  {
-    "frame": 182,
-    "id": "semantic-html",
-    "build": 0,
-    "title": "Semantic HTML",
-    "hash": "a7c9bafa0eee3f22"
-  },
-  {
-    "frame": 183,
-    "id": "containers-need-meaning",
-    "build": 0,
-    "title": "Containers need meaning",
-    "hash": "70d7e2c5d49f5b1a"
-  },
-  {
-    "frame": 184,
-    "id": "containers-need-meaning",
-    "build": 1,
-    "title": "Containers need meaning",
-    "hash": "28e42f7bfc266fbe"
-  },
-  {
-    "frame": 185,
-    "id": "what-is-semantic-html",
-    "build": 0,
-    "title": "What is semantic HTML?",
-    "hash": "59570839cc37c6d5"
-  },
-  {
-    "frame": 186,
-    "id": "what-is-semantic-html",
-    "build": 1,
-    "title": "What is semantic HTML?",
-    "hash": "efc72f42cc09cb4c"
-  },
-  {
-    "frame": 187,
-    "id": "what-is-semantic-html",
-    "build": 2,
-    "title": "What is semantic HTML?",
-    "hash": "1db53a2849bc30fb"
-  },
-  {
-    "frame": 188,
-    "id": "semantic-elements-in-a-wireframe",
-    "build": 0,
-    "title": "Semantic elements in a wireframe",
-    "hash": "5b875775c891728b"
-  },
-  {
-    "frame": 189,
-    "id": "semantic-elements-in-a-wireframe",
-    "build": 1,
-    "title": "Semantic elements in a wireframe",
-    "hash": "2890f7142c5161a7"
-  },
-  {
-    "frame": 190,
-    "id": "semantic-elements-in-a-wireframe",
-    "build": 2,
-    "title": "Semantic elements in a wireframe",
-    "hash": "650b943d5460846e"
-  },
-  {
-    "frame": 191,
-    "id": "semantic-elements-in-a-wireframe",
-    "build": 3,
-    "title": "Semantic elements in a wireframe",
-    "hash": "f0bc211129a78e60"
-  },
-  {
-    "frame": 192,
-    "id": "semantic-page-structure",
-    "build": 0,
-    "title": "Semantic page structure",
-    "hash": "bdc1c297d574d82b"
-  },
-  {
-    "frame": 193,
-    "id": "semantic-page-structure",
-    "build": 1,
-    "title": "Semantic page structure",
-    "hash": "d7b48ed2cab4cdd0"
-  },
-  {
-    "frame": 194,
-    "id": "semantic-page-structure",
-    "build": 2,
-    "title": "Semantic page structure",
-    "hash": "c8b4a6818563c0c2"
-  },
-  {
-    "frame": 195,
-    "id": "semantic-elements-vs-the-div-element",
-    "build": 0,
-    "title": "Semantic elements vs. the div element",
-    "hash": "57b4652d3337cd18"
-  },
-  {
-    "frame": 196,
-    "id": "quill-homepage-semantic-structure",
-    "build": 0,
-    "title": "Quill homepage — semantic structure",
-    "hash": "c956bb3226d4aa1f"
-  },
-  {
-    "frame": 197,
-    "id": "quill-homepage-semantic-structure",
-    "build": 1,
-    "title": "Quill homepage — semantic structure",
-    "hash": "f301dad9411cc21c"
-  },
-  {
-    "frame": 198,
-    "id": "quill-homepage-semantic-structure",
-    "build": 2,
-    "title": "Quill homepage — semantic structure",
-    "hash": "5c4569e629556d12"
-  },
-  {
-    "frame": 199,
-    "id": "scientific-html",
-    "build": 0,
-    "title": "Scientific HTML",
-    "hash": "58271b2a2e6ec372"
-  },
-  {
-    "frame": 200,
-    "id": "tables",
-    "build": 0,
-    "title": "Tables",
-    "hash": "c44f6a655897cb19"
-  },
-  {
-    "frame": 201,
-    "id": "what-is-a-table",
-    "build": 0,
-    "title": "What is a table?",
-    "hash": "0a16d221f8dd5b57"
-  },
-  {
-    "frame": 202,
-    "id": "table-elements",
-    "build": 0,
-    "title": "Table elements",
-    "hash": "606fd30057dde45c"
-  },
-  {
-    "frame": 203,
-    "id": "table-elements",
-    "build": 1,
-    "title": "Table elements",
-    "hash": "7608f5ea69404611"
-  },
-  {
-    "frame": 204,
-    "id": "table-elements",
-    "build": 2,
-    "title": "Table elements",
-    "hash": "d3da810fac4ab94f"
-  },
-  {
-    "frame": 205,
-    "id": "table-elements",
-    "build": 3,
-    "title": "Table elements",
-    "hash": "645795e639d2da03"
-  },
-  {
-    "frame": 206,
-    "id": "table-elements",
-    "build": 4,
-    "title": "Table elements",
-    "hash": "9c574a7ae3e9096a"
-  },
-  {
-    "frame": 207,
-    "id": "col-span",
-    "build": 0,
-    "title": "Col span",
-    "hash": "35444a357cc8c7af"
-  },
-  {
-    "frame": 208,
-    "id": "col-span",
-    "build": 1,
-    "title": "Col span",
-    "hash": "12650b8cb4847990"
-  },
-  {
-    "frame": 209,
-    "id": "row-span",
-    "build": 0,
-    "title": "Row span",
-    "hash": "e01a37ae2383887c"
-  },
-  {
-    "frame": 210,
-    "id": "row-span",
-    "build": 1,
-    "title": "Row span",
-    "hash": "2d1486dd56ba3529"
-  },
-  {
-    "frame": 211,
-    "id": "a-complete-table",
-    "build": 0,
-    "title": "A complete table",
-    "hash": "2807e33b44ae5184"
-  },
-  {
-    "frame": 212,
-    "id": "evolution-of-layouts",
-    "build": 0,
-    "title": "Evolution of layouts",
-    "hash": "694e3add997cc759"
-  },
-  {
-    "frame": 213,
-    "id": "evolution-of-layouts",
-    "build": 1,
-    "title": "Evolution of layouts",
-    "hash": "67767499429dd9c0"
-  },
-  {
-    "frame": 214,
-    "id": "scientific-elements",
-    "build": 0,
-    "title": "Scientific elements",
-    "hash": "141e1797add256de"
-  },
-  {
-    "frame": 215,
-    "id": "a-brief-history-of-html",
-    "build": 0,
-    "title": "A brief history of HTML",
-    "hash": "6892c94aa92251ce"
-  },
-  {
-    "frame": 216,
-    "id": "html-for-scientists",
-    "build": 0,
-    "title": "HTML for scientists",
-    "hash": "270e1f0c537999b0"
-  },
-  {
-    "frame": 217,
-    "id": "superscript-and-subscript",
-    "build": 0,
-    "title": "Superscript and subscript",
-    "hash": "82fbe881152c8706"
-  },
-  {
-    "frame": 218,
-    "id": "superscript-and-subscript",
-    "build": 1,
-    "title": "Superscript and subscript",
-    "hash": "a672b42ea3513761"
-  },
-  {
-    "frame": 219,
-    "id": "figure-and-figcaption",
-    "build": 0,
-    "title": "Figure and figcaption",
-    "hash": "2fdabe00ac4d8fc5"
-  },
-  {
-    "frame": 220,
-    "id": "figure-and-figcaption",
-    "build": 1,
-    "title": "Figure and figcaption",
-    "hash": "65e1405d18b2b07b"
-  },
-  {
-    "frame": 221,
-    "id": "html-complete",
-    "build": 0,
-    "title": "HTML — complete",
-    "hash": "db34974be79b4adc"
-  }
+{
+"frame": 1,
+"id": "html-presentation-slides",
+"build": 0,
+"title": "HTML — presentation slides",
+"hash": "337d5262efef6a12"
+},
+{
+"frame": 2,
+"id": "course-map",
+"build": 0,
+"title": "Course map",
+"hash": "4c063e1ce40e89a0"
+},
+{
+"frame": 3,
+"id": "introduction-to-html",
+"build": 0,
+"title": "Introduction to HTML",
+"hash": "d85d590f74285763"
+},
+{
+"frame": 4,
+"id": "introduction-to-html",
+"build": 1,
+"title": "Introduction to HTML",
+"hash": "48cff06b1701c745"
+},
+{
+"frame": 5,
+"id": "what-is-html",
+"build": 0,
+"title": "What is HTML?",
+"hash": "dddd90245710eeba"
+},
+{
+"frame": 6,
+"id": "what-is-html",
+"build": 1,
+"title": "What is HTML?",
+"hash": "9196eea8199ca9aa"
+},
+{
+"frame": 7,
+"id": "a-page-and-its-parts",
+"build": 0,
+"title": "A page and its parts",
+"hash": "697a22c205a5dca4"
+},
+{
+"frame": 8,
+"id": "the-foundation-of-a-webpage",
+"build": 0,
+"title": "The foundation of a webpage",
+"hash": "1a92e68fa4696417"
+},
+{
+"frame": 9,
+"id": "html-tags",
+"build": 0,
+"title": "HTML tags",
+"hash": "3294eb9a6954b57a"
+},
+{
+"frame": 10,
+"id": "html-tags",
+"build": 1,
+"title": "HTML tags",
+"hash": "3ea5e2b6dd14921b"
+},
+{
+"frame": 11,
+"id": "html-tags",
+"build": 2,
+"title": "HTML tags",
+"hash": "58a6c6481b85f072"
+},
+{
+"frame": 12,
+"id": "list-of-html-tags",
+"build": 0,
+"title": "List of HTML tags",
+"hash": "705ee0200ca7e5cf"
+},
+{
+"frame": 13,
+"id": "html-files",
+"build": 0,
+"title": "HTML files",
+"hash": "23b85718b91e0334"
+},
+{
+"frame": 14,
+"id": "file-types",
+"build": 0,
+"title": "File types",
+"hash": "4435d2099e95099b"
+},
+{
+"frame": 15,
+"id": "creating-editing-and-viewing-files",
+"build": 0,
+"title": "Creating, editing and viewing files",
+"hash": "31a56186199f9686"
+},
+{
+"frame": 16,
+"id": "saving-html-files",
+"build": 0,
+"title": "Saving HTML files",
+"hash": "e43cfaa73e95ee29"
+},
+{
+"frame": 17,
+"id": "html-document-structure-boilerplate",
+"build": 0,
+"title": "HTML document structure — boilerplate",
+"hash": "5690db45c12e1696"
+},
+{
+"frame": 18,
+"id": "html-document-structure-boilerplate",
+"build": 1,
+"title": "HTML document structure — boilerplate",
+"hash": "1c6d2bab56ba973d"
+},
+{
+"frame": 19,
+"id": "html-document-structure-template",
+"build": 0,
+"title": "HTML document structure — template",
+"hash": "0d2423fc76d68d54"
+},
+{
+"frame": 20,
+"id": "html-document-structure-template",
+"build": 1,
+"title": "HTML document structure — template",
+"hash": "51524fd0463d4066"
+},
+{
+"frame": 21,
+"id": "doctype",
+"build": 0,
+"title": "DOCTYPE",
+"hash": "5fafe8667acf2973"
+},
+{
+"frame": 22,
+"id": "doctype",
+"build": 1,
+"title": "DOCTYPE",
+"hash": "9e3e2551d8d03dbd"
+},
+{
+"frame": 23,
+"id": "the-html-tag",
+"build": 0,
+"title": "The html tag",
+"hash": "848fb37562c3f54c"
+},
+{
+"frame": 24,
+"id": "the-html-tag",
+"build": 1,
+"title": "The html tag",
+"hash": "179452bf78e99c78"
+},
+{
+"frame": 25,
+"id": "the-html-tag",
+"build": 2,
+"title": "The html tag",
+"hash": "01bc91b79cdd2cab"
+},
+{
+"frame": 26,
+"id": "the-head-tag",
+"build": 0,
+"title": "The head tag",
+"hash": "8988c3bb5911a2b3"
+},
+{
+"frame": 27,
+"id": "the-head-tag",
+"build": 1,
+"title": "The head tag",
+"hash": "3160ac7dd5d3f422"
+},
+{
+"frame": 28,
+"id": "the-head-tag",
+"build": 2,
+"title": "The head tag",
+"hash": "1e0956f4a729d666"
+},
+{
+"frame": 29,
+"id": "the-body-tag",
+"build": 0,
+"title": "The body tag",
+"hash": "016085ceeaf35236"
+},
+{
+"frame": 30,
+"id": "the-body-tag",
+"build": 1,
+"title": "The body tag",
+"hash": "69079f4f27b090a5"
+},
+{
+"frame": 31,
+"id": "the-body-tag",
+"build": 2,
+"title": "The body tag",
+"hash": "717cafdcf6d6714d"
+},
+{
+"frame": 32,
+"id": "boilerplate-shortcut",
+"build": 0,
+"title": "Boilerplate shortcut",
+"hash": "9bdd1018bbdb4140"
+},
+{
+"frame": 33,
+"id": "nesting-and-indenting",
+"build": 0,
+"title": "Nesting & indenting",
+"hash": "a5e7961b795248b6"
+},
+{
+"frame": 34,
+"id": "nesting",
+"build": 0,
+"title": "Nesting",
+"hash": "67468b7680915842"
+},
+{
+"frame": 35,
+"id": "nesting-dolls",
+"build": 0,
+"title": "Nesting — dolls",
+"hash": "212719b1f4cc0814"
+},
+{
+"frame": 36,
+"id": "indenting",
+"build": 0,
+"title": "Indenting",
+"hash": "ae096a89ed9d4343"
+},
+{
+"frame": 37,
+"id": "indenting",
+"build": 1,
+"title": "Indenting",
+"hash": "601b6f5630f8ea40"
+},
+{
+"frame": 38,
+"id": "html-text",
+"build": 0,
+"title": "HTML text",
+"hash": "bf81e87e0230f5b2"
+},
+{
+"frame": 39,
+"id": "headings",
+"build": 0,
+"title": "Headings",
+"hash": "49653dcd32ac8e75"
+},
+{
+"frame": 40,
+"id": "what-are-headings",
+"build": 0,
+"title": "What are headings?",
+"hash": "62f1f36445a2b74e"
+},
+{
+"frame": 41,
+"id": "what-are-headings",
+"build": 1,
+"title": "What are headings?",
+"hash": "c22f1820ac255ca1"
+},
+{
+"frame": 42,
+"id": "the-heading-tag",
+"build": 0,
+"title": "The heading tag",
+"hash": "e2e9d6da20f358b8"
+},
+{
+"frame": 43,
+"id": "the-heading-tag",
+"build": 1,
+"title": "The heading tag",
+"hash": "dca9ed6f1c924e25"
+},
+{
+"frame": 44,
+"id": "heading-hierarchy",
+"build": 0,
+"title": "Heading hierarchy",
+"hash": "3b466028ff0abbee"
+},
+{
+"frame": 45,
+"id": "heading-hierarchy",
+"build": 1,
+"title": "Heading hierarchy",
+"hash": "9224a63d94df21e7"
+},
+{
+"frame": 46,
+"id": "heading-hierarchy",
+"build": 2,
+"title": "Heading hierarchy",
+"hash": "9ea90529a59ac51a"
+},
+{
+"frame": 47,
+"id": "heading-hierarchy",
+"build": 3,
+"title": "Heading hierarchy",
+"hash": "be056b6e971e50eb"
+},
+{
+"frame": 48,
+"id": "heading-hierarchy",
+"build": 4,
+"title": "Heading hierarchy",
+"hash": "df134bde672bab7d"
+},
+{
+"frame": 49,
+"id": "heading-hierarchy",
+"build": 5,
+"title": "Heading hierarchy",
+"hash": "cf31e38e0c08d1f3"
+},
+{
+"frame": 50,
+"id": "heading-hierarchy",
+"build": 6,
+"title": "Heading hierarchy",
+"hash": "67e0580e8cb854d6"
+},
+{
+"frame": 51,
+"id": "headings-in-a-real-homepage",
+"build": 0,
+"title": "Headings in a real homepage",
+"hash": "919948c18579866c"
+},
+{
+"frame": 52,
+"id": "headings-in-a-real-homepage",
+"build": 1,
+"title": "Headings in a real homepage",
+"hash": "8ea0ab48bcbbf2f2"
+},
+{
+"frame": 53,
+"id": "headings-in-a-real-homepage",
+"build": 2,
+"title": "Headings in a real homepage",
+"hash": "49bd6edb5ba2afe1"
+},
+{
+"frame": 54,
+"id": "paragraphs",
+"build": 0,
+"title": "Paragraphs",
+"hash": "e92f5d51f95508ae"
+},
+{
+"frame": 55,
+"id": "what-are-paragraphs",
+"build": 0,
+"title": "What are paragraphs?",
+"hash": "f342c1a5896c56cc"
+},
+{
+"frame": 56,
+"id": "what-are-paragraphs",
+"build": 1,
+"title": "What are paragraphs?",
+"hash": "25481a9b8728b9ed"
+},
+{
+"frame": 57,
+"id": "what-are-paragraphs",
+"build": 2,
+"title": "What are paragraphs?",
+"hash": "c440d0f36c7bdb04"
+},
+{
+"frame": 58,
+"id": "the-paragraph-tag",
+"build": 0,
+"title": "The paragraph tag",
+"hash": "b82e79836e141161"
+},
+{
+"frame": 59,
+"id": "paragraphs-in-a-real-homepage",
+"build": 0,
+"title": "Paragraphs in a real homepage",
+"hash": "9b767c58ff2731d1"
+},
+{
+"frame": 60,
+"id": "paragraphs-in-a-real-homepage",
+"build": 1,
+"title": "Paragraphs in a real homepage",
+"hash": "0ff77cf126a80f09"
+},
+{
+"frame": 61,
+"id": "paragraphs-in-a-real-homepage",
+"build": 2,
+"title": "Paragraphs in a real homepage",
+"hash": "f39adaa933bf9836"
+},
+{
+"frame": 62,
+"id": "lists",
+"build": 0,
+"title": "Lists",
+"hash": "fde78bae55df3bfe"
+},
+{
+"frame": 63,
+"id": "list-types",
+"build": 0,
+"title": "List types",
+"hash": "1bf896aea6a83747"
+},
+{
+"frame": 64,
+"id": "ordered-list",
+"build": 0,
+"title": "Ordered list",
+"hash": "d22243330f956929"
+},
+{
+"frame": 65,
+"id": "ordered-list-tags",
+"build": 0,
+"title": "Ordered list tags",
+"hash": "7eae11d5dcd79555"
+},
+{
+"frame": 66,
+"id": "unordered-list",
+"build": 0,
+"title": "Unordered list",
+"hash": "b8dd891bad66c52b"
+},
+{
+"frame": 67,
+"id": "unordered-list-tags",
+"build": 0,
+"title": "Unordered list tags",
+"hash": "516f85f1a8d33df6"
+},
+{
+"frame": 68,
+"id": "nested-lists",
+"build": 0,
+"title": "Nested lists",
+"hash": "cc9011d3da65be53"
+},
+{
+"frame": 69,
+"id": "nested-list-combinations",
+"build": 0,
+"title": "Nested list combinations",
+"hash": "3656dd5c47156131"
+},
+{
+"frame": 70,
+"id": "lists-in-a-real-homepage",
+"build": 0,
+"title": "Lists in a real homepage",
+"hash": "53238f926f9176be"
+},
+{
+"frame": 71,
+"id": "lists-in-a-real-homepage",
+"build": 1,
+"title": "Lists in a real homepage",
+"hash": "ed276a0c102f2cfa"
+},
+{
+"frame": 72,
+"id": "comments",
+"build": 0,
+"title": "Comments",
+"hash": "39d70b6880aea75c"
+},
+{
+"frame": 73,
+"id": "what-are-comments",
+"build": 0,
+"title": "What are comments?",
+"hash": "c05e26d02f49fafa"
+},
+{
+"frame": 74,
+"id": "comment-syntax",
+"build": 0,
+"title": "Comment syntax",
+"hash": "d7a3df4823d5f814"
+},
+{
+"frame": 75,
+"id": "chrome-devtools",
+"build": 0,
+"title": "Chrome DevTools",
+"hash": "9d39cbbc42021541"
+},
+{
+"frame": 76,
+"id": "what-are-chrome-devtools",
+"build": 0,
+"title": "What are Chrome DevTools?",
+"hash": "b2abb2c67bd6a54f"
+},
+{
+"frame": 77,
+"id": "hyperlinks-and-attributes",
+"build": 0,
+"title": "Hyperlinks & attributes",
+"hash": "f75f3246cafbe28c"
+},
+{
+"frame": 78,
+"id": "file-paths",
+"build": 0,
+"title": "File paths",
+"hash": "cdca790e027028e0"
+},
+{
+"frame": 79,
+"id": "how-computers-have-developed",
+"build": 0,
+"title": "How computers have developed",
+"hash": "a1a0ee149dca9d61"
+},
+{
+"frame": 80,
+"id": "textbased-computers",
+"build": 0,
+"title": "Text-based computers",
+"hash": "3f278deef82c345a"
+},
+{
+"frame": 81,
+"id": "graphical-computers",
+"build": 0,
+"title": "Graphical computers",
+"hash": "ad5721379bef0730"
+},
+{
+"frame": 82,
+"id": "directory-structure",
+"build": 0,
+"title": "Directory structure",
+"hash": "dccf655c8585f342"
+},
+{
+"frame": 83,
+"id": "absolute-file-paths",
+"build": 0,
+"title": "Absolute file paths",
+"hash": "88f4f329a509b63a"
+},
+{
+"frame": 84,
+"id": "relative-file-paths",
+"build": 0,
+"title": "Relative file paths",
+"hash": "1fbdb786f802b13f"
+},
+{
+"frame": 85,
+"id": "html-part-2",
+"build": 0,
+"title": "HTML — Part 2",
+"hash": "bffe09b7ac75c0b2"
+},
+{
+"frame": 86,
+"id": "course-map-part-2",
+"build": 0,
+"title": "Course map — Part 2",
+"hash": "ee6e3bafffb0e6d5"
+},
+{
+"frame": 87,
+"id": "the-quill-project",
+"build": 0,
+"title": "The Quill project",
+"hash": "db9bc5e3b443f7ff"
+},
+{
+"frame": 88,
+"id": "relative-and-absolute-paths",
+"build": 0,
+"title": "Relative and absolute paths",
+"hash": "2e92de5d543edfe6"
+},
+{
+"frame": 89,
+"id": "relative-and-absolute-paths",
+"build": 1,
+"title": "Relative and absolute paths",
+"hash": "8e6ead46a53ef3d3"
+},
+{
+"frame": 90,
+"id": "hyperlinks",
+"build": 0,
+"title": "Hyperlinks",
+"hash": "200db27f42013f8b"
+},
+{
+"frame": 91,
+"id": "the-anchor-tag",
+"build": 0,
+"title": "The anchor tag",
+"hash": "f7f0787e9dd42a35"
+},
+{
+"frame": 92,
+"id": "the-anchor-tag",
+"build": 1,
+"title": "The anchor tag",
+"hash": "a3ceb382d947cefd"
+},
+{
+"frame": 93,
+"id": "the-anchor-tag",
+"build": 2,
+"title": "The anchor tag",
+"hash": "fa56537a95ec42fe"
+},
+{
+"frame": 94,
+"id": "external-and-internal-links",
+"build": 0,
+"title": "External and internal links",
+"hash": "8dee5d9f5ff476a1"
+},
+{
+"frame": 95,
+"id": "links-in-a-navigation-list",
+"build": 0,
+"title": "Links in a navigation list",
+"hash": "2192f8bd0b62b06c"
+},
+{
+"frame": 96,
+"id": "links-in-a-navigation-list",
+"build": 1,
+"title": "Links in a navigation list",
+"hash": "7801f7773364aa2e"
+},
+{
+"frame": 97,
+"id": "links-in-a-navigation-list",
+"build": 2,
+"title": "Links in a navigation list",
+"hash": "18e777bc3c2f97b6"
+},
+{
+"frame": 98,
+"id": "the-id-attribute",
+"build": 0,
+"title": "The id attribute",
+"hash": "890bc2ac5b875134"
+},
+{
+"frame": 99,
+"id": "linking-to-an-id",
+"build": 0,
+"title": "Linking to an id",
+"hash": "ca9998cfb3b593fa"
+},
+{
+"frame": 100,
+"id": "linking-to-an-id",
+"build": 1,
+"title": "Linking to an id",
+"hash": "43ee64890dbf4b42"
+},
+{
+"frame": 101,
+"id": "linking-to-an-id",
+"build": 2,
+"title": "Linking to an id",
+"hash": "639ac7355842da30"
+},
+{
+"frame": 102,
+"id": "selfclosing-tags-and-images",
+"build": 0,
+"title": "Self-closing tags & images",
+"hash": "ab9c8b8a8f4828aa"
+},
+{
+"frame": 103,
+"id": "wrapping-vs-selfclosing-tags",
+"build": 0,
+"title": "Wrapping vs self-closing tags",
+"hash": "4a8278580f28d762"
+},
+{
+"frame": 104,
+"id": "wrapping-vs-selfclosing-tags",
+"build": 1,
+"title": "Wrapping vs self-closing tags",
+"hash": "d637cd2797a3b1da"
+},
+{
+"frame": 105,
+"id": "void-elements",
+"build": 0,
+"title": "Void elements",
+"hash": "5d893796cd6c066e"
+},
+{
+"frame": 106,
+"id": "hr-and-br",
+"build": 0,
+"title": "hr and br",
+"hash": "b3725972f5de96bc"
+},
+{
+"frame": 107,
+"id": "images",
+"build": 0,
+"title": "Images",
+"hash": "b5e87e389ca2ac5b"
+},
+{
+"frame": 108,
+"id": "the-img-tag",
+"build": 0,
+"title": "The img tag",
+"hash": "08f908308464aec1"
+},
+{
+"frame": 109,
+"id": "the-img-tag",
+"build": 1,
+"title": "The img tag",
+"hash": "3c159e7f83cd7362"
+},
+{
+"frame": 110,
+"id": "the-img-tag",
+"build": 2,
+"title": "The img tag",
+"hash": "7e13f2a84ad3991f"
+},
+{
+"frame": 111,
+"id": "local-vs-remote-images",
+"build": 0,
+"title": "Local vs remote images",
+"hash": "2e18e66a456b01a9"
+},
+{
+"frame": 112,
+"id": "local-vs-remote-images",
+"build": 1,
+"title": "Local vs remote images",
+"hash": "df44f47c7eaa4715"
+},
+{
+"frame": 113,
+"id": "alternative-text",
+"build": 0,
+"title": "Alternative text",
+"hash": "b6cdda80565dc918"
+},
+{
+"frame": 114,
+"id": "alternative-text",
+"build": 1,
+"title": "Alternative text",
+"hash": "fc01032f3cb3c972"
+},
+{
+"frame": 115,
+"id": "raster-vs-vector",
+"build": 0,
+"title": "Raster vs vector",
+"hash": "251f6c1623ccf0b9"
+},
+{
+"frame": 116,
+"id": "raster-vs-vector",
+"build": 1,
+"title": "Raster vs vector",
+"hash": "783365abb6641484"
+},
+{
+"frame": 117,
+"id": "inline-svg",
+"build": 0,
+"title": "Inline SVG",
+"hash": "3d3c9d6c9276e041"
+},
+{
+"frame": 118,
+"id": "two-ways-to-use-svg",
+"build": 0,
+"title": "Two ways to use SVG",
+"hash": "a21745794121236d"
+},
+{
+"frame": 119,
+"id": "two-ways-to-use-svg",
+"build": 1,
+"title": "Two ways to use SVG",
+"hash": "efd67883028904ae"
+},
+{
+"frame": 120,
+"id": "html-forms",
+"build": 0,
+"title": "HTML forms",
+"hash": "fc3ea793f9cedcee"
+},
+{
+"frame": 121,
+"id": "the-form-tag",
+"build": 0,
+"title": "The form tag",
+"hash": "c325410289e99ca2"
+},
+{
+"frame": 122,
+"id": "the-form-tag",
+"build": 1,
+"title": "The form tag",
+"hash": "bdd6fdf858cb0450"
+},
+{
+"frame": 123,
+"id": "the-form-tag",
+"build": 2,
+"title": "The form tag",
+"hash": "43e5792ef9151e48"
+},
+{
+"frame": 124,
+"id": "http-methods",
+"build": 0,
+"title": "HTTP methods",
+"hash": "26889b722482fe9b"
+},
+{
+"frame": 125,
+"id": "get-and-post-requests",
+"build": 0,
+"title": "GET and POST requests",
+"hash": "975470fec5bd9891"
+},
+{
+"frame": 126,
+"id": "get-and-post-requests",
+"build": 1,
+"title": "GET and POST requests",
+"hash": "a3ca51f7f63e08be"
+},
+{
+"frame": 127,
+"id": "get-vs-post-at-a-glance",
+"build": 0,
+"title": "GET vs POST at a glance",
+"hash": "f0c62c3fcffa9697"
+},
+{
+"frame": 128,
+"id": "input-types",
+"build": 0,
+"title": "Input types",
+"hash": "3bad740e16b39ed0"
+},
+{
+"frame": 129,
+"id": "input-types",
+"build": 1,
+"title": "Input types",
+"hash": "ed3422989e4cee8f"
+},
+{
+"frame": 130,
+"id": "input-types",
+"build": 2,
+"title": "Input types",
+"hash": "c74b3d20f11082b6"
+},
+{
+"frame": 131,
+"id": "input-types",
+"build": 3,
+"title": "Input types",
+"hash": "512bc1fe0733987e"
+},
+{
+"frame": 132,
+"id": "the-name-attribute",
+"build": 0,
+"title": "The name attribute",
+"hash": "2c23c1dbfc180c2f"
+},
+{
+"frame": 133,
+"id": "the-name-attribute",
+"build": 1,
+"title": "The name attribute",
+"hash": "4dadcd048c0d62d6"
+},
+{
+"frame": 134,
+"id": "input-attributes",
+"build": 0,
+"title": "Input attributes",
+"hash": "1341f47dce2b54d9"
+},
+{
+"frame": 135,
+"id": "limits-length-and-range",
+"build": 0,
+"title": "Limits: length and range",
+"hash": "fb19f132bc46b596"
+},
+{
+"frame": 136,
+"id": "label",
+"build": 0,
+"title": "Label",
+"hash": "a5dcbec7f58d9baa"
+},
+{
+"frame": 137,
+"id": "label",
+"build": 1,
+"title": "Label",
+"hash": "afb2e36dfe22b5b9"
+},
+{
+"frame": 138,
+"id": "textarea",
+"build": 0,
+"title": "Textarea",
+"hash": "f106fd657d69acb5"
+},
+{
+"frame": 139,
+"id": "select",
+"build": 0,
+"title": "Select",
+"hash": "32b7aad6d05166c9"
+},
+{
+"frame": 140,
+"id": "select",
+"build": 1,
+"title": "Select",
+"hash": "f3efb44736e34f64"
+},
+{
+"frame": 141,
+"id": "button",
+"build": 0,
+"title": "Button",
+"hash": "d9288ca27b105185"
+},
+{
+"frame": 142,
+"id": "button",
+"build": 1,
+"title": "Button",
+"hash": "12b5177802e67db1"
+},
+{
+"frame": 143,
+"id": "putting-it-together",
+"build": 0,
+"title": "Putting it together",
+"hash": "9ef0af769cbcbfde"
+},
+{
+"frame": 144,
+"id": "putting-it-together",
+"build": 1,
+"title": "Putting it together",
+"hash": "495c9f44e034f711"
+},
+{
+"frame": 145,
+"id": "putting-it-together",
+"build": 2,
+"title": "Putting it together",
+"hash": "25fb17e798c131e7"
+},
+{
+"frame": 146,
+"id": "what-gets-submitted",
+"build": 0,
+"title": "What gets submitted",
+"hash": "80242131273f9458"
+},
+{
+"frame": 147,
+"id": "what-gets-submitted",
+"build": 1,
+"title": "What gets submitted",
+"hash": "47d15a81a7d4df88"
+},
+{
+"frame": 148,
+"id": "checkboxes",
+"build": 0,
+"title": "Checkboxes",
+"hash": "516779c41e5436a7"
+},
+{
+"frame": 149,
+"id": "checkboxes",
+"build": 1,
+"title": "Checkboxes",
+"hash": "22cf958e2c3ce5e2"
+},
+{
+"frame": 150,
+"id": "radio-buttons",
+"build": 0,
+"title": "Radio buttons",
+"hash": "43ff25e58b7fb170"
+},
+{
+"frame": 151,
+"id": "radio-buttons",
+"build": 1,
+"title": "Radio buttons",
+"hash": "0052c85dd20b0c78"
+},
+{
+"frame": 152,
+"id": "forms-recap",
+"build": 0,
+"title": "Forms recap",
+"hash": "c188725011cf76d6"
+},
+{
+"frame": 153,
+"id": "value-attribute-reminder",
+"build": 0,
+"title": "Value attribute reminder",
+"hash": "38a623dd380e7a2c"
+},
+{
+"frame": 154,
+"id": "value-attribute-reminder",
+"build": 1,
+"title": "Value attribute reminder",
+"hash": "6cfefdcfba2c99c0"
+},
+{
+"frame": 155,
+"id": "checkbox-vs-radio-buttons",
+"build": 0,
+"title": "Checkbox vs radio buttons",
+"hash": "46aa6a1e88c04d38"
+},
+{
+"frame": 156,
+"id": "checkbox-vs-radio-buttons",
+"build": 1,
+"title": "Checkbox vs radio buttons",
+"hash": "66cee2e4532b12b9"
+},
+{
+"frame": 157,
+"id": "containers-and-semantic-html",
+"build": 0,
+"title": "Containers & semantic HTML",
+"hash": "39f3fdedb99d4942"
+},
+{
+"frame": 158,
+"id": "block-and-inline",
+"build": 0,
+"title": "Block and inline",
+"hash": "c7c00203cddd9903"
+},
+{
+"frame": 159,
+"id": "what-are-block-and-inline-elements",
+"build": 0,
+"title": "What are block and inline elements?",
+"hash": "b7ec509e97ba2379"
+},
+{
+"frame": 160,
+"id": "what-are-block-and-inline-elements",
+"build": 1,
+"title": "What are block and inline elements?",
+"hash": "4a2fa8844cdaef28"
+},
+{
+"frame": 161,
+"id": "what-are-block-and-inline-elements",
+"build": 2,
+"title": "What are block and inline elements?",
+"hash": "d3c30773acabe9f7"
+},
+{
+"frame": 162,
+"id": "nesting-inline-inside-block",
+"build": 0,
+"title": "Nesting inline inside block",
+"hash": "dd65a09f03b2fbb1"
+},
+{
+"frame": 163,
+"id": "block-inside-inline",
+"build": 0,
+"title": "Block inside inline",
+"hash": "941c874c333920f7"
+},
+{
+"frame": 164,
+"id": "block-inside-inline",
+"build": 1,
+"title": "Block inside inline",
+"hash": "e242b92c50116858"
+},
+{
+"frame": 165,
+"id": "nesting-rules-at-a-glance",
+"build": 0,
+"title": "Nesting rules at a glance",
+"hash": "6b60e6f2661d8444"
+},
+{
+"frame": 166,
+"id": "nesting-rules-at-a-glance",
+"build": 1,
+"title": "Nesting rules at a glance",
+"hash": "848058b9fb7299f5"
+},
+{
+"frame": 167,
+"id": "div-and-span",
+"build": 0,
+"title": "Div and span",
+"hash": "0d703cf6e2e50ac4"
+},
+{
+"frame": 168,
+"id": "containers",
+"build": 0,
+"title": "Containers",
+"hash": "661bae3d1b62a000"
+},
+{
+"frame": 169,
+"id": "containers",
+"build": 1,
+"title": "Containers",
+"hash": "ec6fc8522d3c5eba"
+},
+{
+"frame": 170,
+"id": "containers",
+"build": 2,
+"title": "Containers",
+"hash": "06d34e66fb15e73a"
+},
+{
+"frame": 171,
+"id": "containers-in-a-web-page",
+"build": 0,
+"title": "Containers in a web page",
+"hash": "caa68d6a12d49216"
+},
+{
+"frame": 172,
+"id": "containers-in-a-web-page",
+"build": 1,
+"title": "Containers in a web page",
+"hash": "5b5fc7ca352e12ea"
+},
+{
+"frame": 173,
+"id": "the-div-element",
+"build": 0,
+"title": "The div element",
+"hash": "d36f6241b67a6ce9"
+},
+{
+"frame": 174,
+"id": "inline-containers",
+"build": 0,
+"title": "Inline containers",
+"hash": "673a031e8db6e8d1"
+},
+{
+"frame": 175,
+"id": "the-span-element",
+"build": 0,
+"title": "The span element",
+"hash": "b4fd2d6a78c00185"
+},
+{
+"frame": 176,
+"id": "the-span-element",
+"build": 1,
+"title": "The span element",
+"hash": "a13e1a52e051578a"
+},
+{
+"frame": 177,
+"id": "div-vs-span",
+"build": 0,
+"title": "Div vs. span",
+"hash": "c71f0460af432b7f"
+},
+{
+"frame": 178,
+"id": "quill-homepage",
+"build": 0,
+"title": "Quill homepage",
+"hash": "9f4b2adf5d59168f"
+},
+{
+"frame": 179,
+"id": "quill-homepage",
+"build": 1,
+"title": "Quill homepage",
+"hash": "bba484fafb43fd7a"
+},
+{
+"frame": 180,
+"id": "quill-homepage",
+"build": 2,
+"title": "Quill homepage",
+"hash": "d68a1b4f812fdc3c"
+},
+{
+"frame": 181,
+"id": "quill-homepage",
+"build": 3,
+"title": "Quill homepage",
+"hash": "1807802feb8dc411"
+},
+{
+"frame": 182,
+"id": "semantic-html",
+"build": 0,
+"title": "Semantic HTML",
+"hash": "a7c9bafa0eee3f22"
+},
+{
+"frame": 183,
+"id": "containers-need-meaning",
+"build": 0,
+"title": "Containers need meaning",
+"hash": "70d7e2c5d49f5b1a"
+},
+{
+"frame": 184,
+"id": "containers-need-meaning",
+"build": 1,
+"title": "Containers need meaning",
+"hash": "28e42f7bfc266fbe"
+},
+{
+"frame": 185,
+"id": "what-is-semantic-html",
+"build": 0,
+"title": "What is semantic HTML?",
+"hash": "59570839cc37c6d5"
+},
+{
+"frame": 186,
+"id": "what-is-semantic-html",
+"build": 1,
+"title": "What is semantic HTML?",
+"hash": "efc72f42cc09cb4c"
+},
+{
+"frame": 187,
+"id": "what-is-semantic-html",
+"build": 2,
+"title": "What is semantic HTML?",
+"hash": "1db53a2849bc30fb"
+},
+{
+"frame": 188,
+"id": "semantic-elements-in-a-wireframe",
+"build": 0,
+"title": "Semantic elements in a wireframe",
+"hash": "5b875775c891728b"
+},
+{
+"frame": 189,
+"id": "semantic-elements-in-a-wireframe",
+"build": 1,
+"title": "Semantic elements in a wireframe",
+"hash": "2890f7142c5161a7"
+},
+{
+"frame": 190,
+"id": "semantic-elements-in-a-wireframe",
+"build": 2,
+"title": "Semantic elements in a wireframe",
+"hash": "650b943d5460846e"
+},
+{
+"frame": 191,
+"id": "semantic-elements-in-a-wireframe",
+"build": 3,
+"title": "Semantic elements in a wireframe",
+"hash": "f0bc211129a78e60"
+},
+{
+"frame": 192,
+"id": "semantic-page-structure",
+"build": 0,
+"title": "Semantic page structure",
+"hash": "bdc1c297d574d82b"
+},
+{
+"frame": 193,
+"id": "semantic-page-structure",
+"build": 1,
+"title": "Semantic page structure",
+"hash": "d7b48ed2cab4cdd0"
+},
+{
+"frame": 194,
+"id": "semantic-page-structure",
+"build": 2,
+"title": "Semantic page structure",
+"hash": "c8b4a6818563c0c2"
+},
+{
+"frame": 195,
+"id": "semantic-elements-vs-the-div-element",
+"build": 0,
+"title": "Semantic elements vs. the div element",
+"hash": "57b4652d3337cd18"
+},
+{
+"frame": 196,
+"id": "quill-homepage-semantic-structure",
+"build": 0,
+"title": "Quill homepage — semantic structure",
+"hash": "c956bb3226d4aa1f"
+},
+{
+"frame": 197,
+"id": "quill-homepage-semantic-structure",
+"build": 1,
+"title": "Quill homepage — semantic structure",
+"hash": "f301dad9411cc21c"
+},
+{
+"frame": 198,
+"id": "quill-homepage-semantic-structure",
+"build": 2,
+"title": "Quill homepage — semantic structure",
+"hash": "5c4569e629556d12"
+},
+{
+"frame": 199,
+"id": "scientific-html",
+"build": 0,
+"title": "Scientific HTML",
+"hash": "58271b2a2e6ec372"
+},
+{
+"frame": 200,
+"id": "tables",
+"build": 0,
+"title": "Tables",
+"hash": "c44f6a655897cb19"
+},
+{
+"frame": 201,
+"id": "what-is-a-table",
+"build": 0,
+"title": "What is a table?",
+"hash": "0a16d221f8dd5b57"
+},
+{
+"frame": 202,
+"id": "table-elements",
+"build": 0,
+"title": "Table elements",
+"hash": "606fd30057dde45c"
+},
+{
+"frame": 203,
+"id": "table-elements",
+"build": 1,
+"title": "Table elements",
+"hash": "7608f5ea69404611"
+},
+{
+"frame": 204,
+"id": "table-elements",
+"build": 2,
+"title": "Table elements",
+"hash": "d3da810fac4ab94f"
+},
+{
+"frame": 205,
+"id": "table-elements",
+"build": 3,
+"title": "Table elements",
+"hash": "645795e639d2da03"
+},
+{
+"frame": 206,
+"id": "table-elements",
+"build": 4,
+"title": "Table elements",
+"hash": "9c574a7ae3e9096a"
+},
+{
+"frame": 207,
+"id": "col-span",
+"build": 0,
+"title": "Col span",
+"hash": "35444a357cc8c7af"
+},
+{
+"frame": 208,
+"id": "col-span",
+"build": 1,
+"title": "Col span",
+"hash": "12650b8cb4847990"
+},
+{
+"frame": 209,
+"id": "row-span",
+"build": 0,
+"title": "Row span",
+"hash": "e01a37ae2383887c"
+},
+{
+"frame": 210,
+"id": "row-span",
+"build": 1,
+"title": "Row span",
+"hash": "2d1486dd56ba3529"
+},
+{
+"frame": 211,
+"id": "a-complete-table",
+"build": 0,
+"title": "A complete table",
+"hash": "2807e33b44ae5184"
+},
+{
+"frame": 212,
+"id": "evolution-of-layouts",
+"build": 0,
+"title": "Evolution of layouts",
+"hash": "694e3add997cc759"
+},
+{
+"frame": 213,
+"id": "evolution-of-layouts",
+"build": 1,
+"title": "Evolution of layouts",
+"hash": "67767499429dd9c0"
+},
+{
+"frame": 214,
+"id": "scientific-elements",
+"build": 0,
+"title": "Scientific elements",
+"hash": "141e1797add256de"
+},
+{
+"frame": 215,
+"id": "a-brief-history-of-html",
+"build": 0,
+"title": "A brief history of HTML",
+"hash": "6892c94aa92251ce"
+},
+{
+"frame": 216,
+"id": "html-for-scientists",
+"build": 0,
+"title": "HTML for scientists",
+"hash": "270e1f0c537999b0"
+},
+{
+"frame": 217,
+"id": "superscript-and-subscript",
+"build": 0,
+"title": "Superscript and subscript",
+"hash": "82fbe881152c8706"
+},
+{
+"frame": 218,
+"id": "superscript-and-subscript",
+"build": 1,
+"title": "Superscript and subscript",
+"hash": "a672b42ea3513761"
+},
+{
+"frame": 219,
+"id": "figure-and-figcaption",
+"build": 0,
+"title": "Figure and figcaption",
+"hash": "2fdabe00ac4d8fc5"
+},
+{
+"frame": 220,
+"id": "figure-and-figcaption",
+"build": 1,
+"title": "Figure and figcaption",
+"hash": "65e1405d18b2b07b"
+},
+{
+"frame": 221,
+"id": "html-complete",
+"build": 0,
+"title": "HTML — complete",
+"hash": "db34974be79b4adc"
+}
 ]

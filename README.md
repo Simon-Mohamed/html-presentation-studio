@@ -36,19 +36,19 @@ One continuous presentation of the HTML course in the instructor's teaching sequ
 **205 frames** (the cover, the roadmap, then modules A–J, then the closing slide). Modules are only
 logical groupings (no separate parts or viewers).
 
-| Module | Title |
-|---|---|
-| A | Introduction & working environment (cover, roadmap, FormCarry, what HTML is, toolkit, files) |
-| B | Comments, tags & attributes |
-| C | Document structure |
-| D | Head tags |
-| E | HTML text (headings, paragraphs, formatting, lists) |
-| F | File paths & images |
-| G | Hyperlinks |
-| H | Block, inline & containers |
-| I | Tables |
-| J | Forms |
-| Z | Closing ("Thank you") |
+| Module | Title                                                                                        |
+| ------ | -------------------------------------------------------------------------------------------- |
+| A      | Introduction & working environment (cover, roadmap, FormCarry, what HTML is, toolkit, files) |
+| B      | Comments, tags & attributes                                                                  |
+| C      | Document structure                                                                           |
+| D      | Head tags                                                                                    |
+| E      | HTML text (headings, paragraphs, formatting, lists)                                          |
+| F      | File paths & images                                                                          |
+| G      | Hyperlinks                                                                                   |
+| H      | Block, inline & containers                                                                   |
+| I      | Tables                                                                                       |
+| J      | Forms                                                                                        |
+| Z      | Closing ("Thank you")                                                                        |
 
 The earlier HTML5 and appendix sections (semantic HTML, figures and SVG, HTML5 form features,
 history slides) and the final recap were removed in the revision pass.
@@ -98,4 +98,3 @@ python3 scripts/overflow-scan.py # every frame: content outside the slide area o
 ### Pending items
 
 See `docs/pending-input.md`.
-

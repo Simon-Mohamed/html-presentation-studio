@@ -1,5 +1,4 @@
 import type { ReactNode } from "react";
-import formcarryImage from "@/assets/formcarry.png";
 import { Anatomy, Callout, Card, Code, Slide, Split, Title } from "./parts";
 import { Tree, type TreeRow } from "./visuals";
 import { M1 } from "./module-01";
@@ -30,7 +29,7 @@ const marked = (...names: string[]): TreeRow[] =>
   PROJECT.map((r) => (names.includes(r.name) ? { ...r, mark: true } : r));
 
 export const NEW_REVISION: SlideDef[] = [
-  /* The FormCarry page (image supplied by the instructor: src/assets/formcarry.png) */
+  /* The FormCarry page (image supplied by the instructor: public/formcarry.png) */
   {
     id: "formcarry",
     title: "FormCarry",
@@ -46,7 +45,7 @@ export const NEW_REVISION: SlideDef[] = [
           </div>
           <div className="h-full overflow-hidden rounded-[40px_16px_16px_16px] border-2 border-border bg-white">
             <img
-              src={formcarryImage}
+              src="/formcarry.png"
               alt="The formcarry.com home page: heading, two feature sections and a footer"
               className="h-full w-full object-contain object-top"
             />
