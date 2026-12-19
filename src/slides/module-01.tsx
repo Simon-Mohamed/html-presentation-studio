@@ -75,102 +75,44 @@ function Landscape() {
 const ico = "h-[48px] w-[48px]";
 
 export const MODULE_01: SlideDef[] = [
-   /* 1 — title (red) — Tech Canvas Keynote */
+  /* 1 — title (red) */
   {
     id: "html-presentation-slides",
     title: "HTML — presentation slides",
     steps: 1,
     render: (_s, n) => (
       <Slide tone="red" n={n} module="Information Technology Institute · Menoufia">
-        <div className="tc-cover">
-          {/* Left Column: Hero & Lecturer Identity */}
-          <div className="tc-cover-left">
-            <div className="tc-badge">
-              <span className="tc-badge-dot" />
-              <span>Web Development Track · Core Foundations</span>
-            </div>
-
-            <h1 className="tc-hero-title">
-              <span className="tc-bracket">&lt;</span>HTML<span className="tc-bracket">/&gt;</span>
-            </h1>
-
-            <p className="tc-hero-lead">
-              Building the Semantic Web · From First Tag to Live Interface
-            </p>
-
-            <div className="tc-divider" />
-
-            <div className="tc-presenter">
-              <span className="tc-presenter-label">Prepared &amp; Delivered by</span>
-              <strong className="tc-presenter-name">Simon Mohamed</strong>
-              <div className="tc-presenter-org">
-                <span>ITI Intake Cohort</span>
-                <span className="tc-sep">•</span>
-                <span>Live Lecture &amp; Code Labs</span>
-              </div>
+        <div className="day1-cover">
+          <div className="day1-cover-copy">
+            <h1 className="day1-cover-title">HTML</h1>
+            <div className="day1-cover-rule" aria-hidden="true"><span /></div>
+            <div className="day1-cover-byline">
+              <span>Prepared &amp; Delivered by</span>
+              <strong>Simon Mohamed</strong>
             </div>
           </div>
 
-          {/* Right Column: Live Tech Canvas (IDE + Live Browser Split-Pane) */}
-          <div className="tc-canvas-wrapper" aria-hidden="true">
-            <div className="tc-mockup-frame">
-              {/* Window Header */}
-              <div className="tc-mockup-header">
-                <div className="tc-traffic-lights">
-                  <span className="tc-tl tc-tl-red" />
-                  <span className="tc-tl tc-tl-yellow" />
-                  <span className="tc-tl tc-tl-green" />
-                </div>
-                <div className="tc-tab-pill">
-                  <span className="tc-tab-icon">&lt;&gt;</span>
-                  <span className="tc-tab-title">index.html</span>
-                </div>
-                <div className="tc-url-pill">
-                  <span className="tc-url-signal" />
-                  <span>localhost:3000</span>
-                </div>
+          <div className="day1-cover-art" aria-hidden="true">
+            <span className="day1-cover-ghost-tag">&lt;/&gt;</span>
+            <div className="day1-cover-document">
+              <div className="day1-cover-document-top">
+                <span className="day1-cover-document-mark">&lt;html&gt;</span>
+                <span className="day1-cover-document-caption">DOCUMENT STRUCTURE</span>
+                <span className="day1-cover-document-signal" />
               </div>
-
-              {/* Split Body: Code Editor | Live Browser */}
-              <div className="tc-split-body">
-                {/* Editor Pane */}
-                <div className="tc-editor-pane">
-                  <div className="tc-pane-kicker">CODE EDITOR · VS CODE</div>
-                  <pre className="tc-code-block">
-                    <code>
-                      <span className="tc-ln">1</span><span className="tc-tok-meta">&lt;!DOCTYPE html&gt;</span>{`\n`}
-                      <span className="tc-ln">2</span><span className="tc-tok-tag">&lt;html</span> <span className="tc-tok-attr">lang</span>=<span className="tc-tok-str">"en"</span><span className="tc-tok-tag">&gt;</span>{`\n`}
-                      <span className="tc-ln">3</span>  <span className="tc-tok-tag">&lt;head&gt;</span>{`\n`}
-                      <span className="tc-ln">4</span>    <span className="tc-tok-tag">&lt;title&gt;</span>Web App<span className="tc-tok-tag">&lt;/title&gt;</span>{`\n`}
-                      <span className="tc-ln">5</span>  <span className="tc-tok-tag">&lt;/head&gt;</span>{`\n`}
-                      <span className="tc-ln">6</span>  <span className="tc-tok-tag">&lt;body&gt;</span>{`\n`}
-                      <span className="tc-ln">7</span>    <span className="tc-tok-tag">&lt;h1&gt;</span>Hello World!<span className="tc-tok-tag">&lt;/h1&gt;</span>{`\n`}
-                      <span className="tc-ln">8</span>    <span className="tc-tok-tag">&lt;p&gt;</span>First Page<span className="tc-tok-tag">&lt;/p&gt;</span>{`\n`}
-                      <span className="tc-ln">9</span>    <span className="tc-tok-tag">&lt;button&gt;</span>Explore &rarr;<span className="tc-tok-tag">&lt;/button&gt;</span><span className="tc-cursor" />{`\n`}
-                      <span className="tc-ln">10</span> <span className="tc-tok-tag">&lt;/body&gt;</span>{`\n`}
-                      <span className="tc-ln">11</span><span className="tc-tok-tag">&lt;/html&gt;</span>
-                    </code>
-                  </pre>
-                </div>
-
-                {/* Connecting Flow Beam */}
-                <div className="tc-flow-indicator">
-                  <span className="tc-flow-arrow">&rarr;</span>
-                </div>
-
-                {/* Live Preview Pane */}
-                <div className="tc-preview-pane">
-                  <div className="tc-pane-kicker">LIVE PREVIEW · BROWSER</div>
-                  <div className="tc-rendered-card">
-                    <div className="tc-rendered-badge">LIVE DEMO</div>
-                    <div className="tc-rendered-h1">Hello World!</div>
-                    <div className="tc-rendered-p">First interactive web page rendered in real time.</div>
-                    <div className="tc-rendered-btn">Explore &rarr;</div>
-                    <div className="tc-rendered-meta">
-                      <span className="tc-pulse-dot" /> Live Server Active
-                    </div>
-                  </div>
-                </div>
+              <div className="day1-cover-layer day1-cover-layer-head">
+                <span className="day1-cover-layer-index">01</span>
+                <code>&lt;head&gt;</code>
+                <span className="day1-cover-layer-lines"><i /><i /><i /></span>
+              </div>
+              <div className="day1-cover-layer day1-cover-layer-body">
+                <span className="day1-cover-layer-index">02</span>
+                <code>&lt;body&gt;</code>
+                <span className="day1-cover-body-blocks"><i /><i /><i /></span>
+              </div>
+              <div className="day1-cover-document-bottom">
+                <span>OPEN</span>
+                <span className="day1-cover-document-close">&lt;/html&gt;</span>
               </div>
             </div>
           </div>
@@ -178,90 +120,61 @@ export const MODULE_01: SlideDef[] = [
       </Slide>
     ),
   },
-  /* 2 — course map: Tech Canvas Metro Roadmap */
+  /* 2 — course map: a roadmap, not a grid of cards */
+   /* 2 — course map: a roadmap, not a grid of cards */
   {
     id: "course-map",
     title: "Course roadmap",
     steps: 1,
     render: (_s, n) => {
-      const topics: { icon: ReactNode; name: string; tag: string }[] = [
-        { icon: <Code2 />, name: "Introduction to HTML", tag: "Syntax Core" },
-        { icon: <FileCode />, name: "Head Tags", tag: "SEO & Meta" },
-        { icon: <Type />, name: "HTML Text", tag: "Hierarchy" },
-        { icon: <ImageIcon />, name: "Images", tag: "Visuals" },
-        { icon: <Link2 />, name: "Hyperlinks & Attributes", tag: "Navigation" },
-        { icon: <Boxes />, name: "Containers", tag: "Layout Grid" },
-        { icon: <Table2 />, name: "Tables", tag: "Data Grids" },
-        { icon: <AtSign />, name: "Forms", tag: "Interactive Apps" },
+      const topics: { icon: ReactNode; name: string }[] = [
+        { icon: <Code2 />, name: "Introduction to HTML" },
+        { icon: <FileCode />, name: "Head Tags" },
+        { icon: <Type />, name: "HTML Text" },
+        { icon: <ImageIcon />, name: "Images" },
+        { icon: <Link2 />, name: "Hyperlinks & Attributes" },
+        { icon: <Boxes />, name: "Containers" },
+        { icon: <Table2 />, name: "Tables" },
+        { icon: <AtSign />, name: "Forms" },
       ];
-
-      const renderStation = (
-        topic: (typeof topics)[number],
-        index: number
-      ) => {
+      const renderTopic = (topic: (typeof topics)[number], index: number) => {
         const number = index + 1;
-        const isStart = number === 1;
-        const isEnd = number === topics.length;
-        const phase = number <= 4 ? "Line 1 · Core Syntax" : "Line 2 · Architecture";
-
+        const endpoint = number === 1 ? " is-start" : number === topics.length ? " is-finish" : "";
         return (
-          <div
-            className={`tc-metro-station ${isStart ? "is-start" : ""} ${isEnd ? "is-end" : ""}`}
-            key={topic.name}
-          >
-            <div className="tc-station-header">
-              <span className="tc-station-num">{String(number).padStart(2, "0")}</span>
-              <span className="tc-station-phase">{phase}</span>
-              <span className="tc-station-tag">{topic.tag}</span>
+          <div className={`day1-roadmap-step${endpoint}`} key={topic.name}>
+            <div className="day1-roadmap-node">
+              <span className="day1-roadmap-number">{String(number).padStart(2, "0")}</span>
+              <span className="day1-roadmap-icon">{topic.icon}</span>
             </div>
-
-            <div className="tc-station-body">
-              <span className="tc-station-icon">{topic.icon}</span>
-              <div className="tc-station-title">{topic.name}</div>
-            </div>
-
-            <div className="tc-station-track-node">
-              <span className="tc-track-ring" />
-              <span className="tc-track-dot" />
-            </div>
+            <div className="day1-roadmap-topic">{topic.name}</div>
           </div>
         );
       };
-
       return (
         <Slide n={n} module="Course roadmap">
-          <div className="tc-roadmap-container">
-            {/* Header Banner */}
-            <div className="tc-roadmap-header">
+          <div className="day1-roadmap">
+            <div className="day1-roadmap-heading">
               <div>
-                <div className="tc-roadmap-kicker">
-                  <span className="tc-kicker-bar" />
-                  <span>THE LEARNING JOURNEY · METRO TRANSIT MAP</span>
-                </div>
-                <h2 className="tc-roadmap-title">Course roadmap</h2>
-                <p className="tc-roadmap-lead">
-                  Eight stops from your first tag to a working interactive web application.
-                </p>
+                <div className="day1-roadmap-kicker"><span />THE LEARNING JOURNEY</div>
+                <h2 className="day1-roadmap-title">Course roadmap</h2>
+                <p className="day1-roadmap-lead">Eight steps from your first tag to a working form.</p>
               </div>
-
-              <div className="tc-milestone-pill">
-                <span className="tc-pill-label">COMPLETE JOURNEY</span>
-                <strong className="tc-pill-value">08</strong>
-                <span className="tc-pill-sub">STATIONS</span>
+              <div className="day1-roadmap-count" aria-label="Eight topics in Day 1">
+                <span>DAY 01</span>
+                <strong>08</strong>
+                <span>TOPICS</span>
               </div>
             </div>
-
-            {/* Metro Circuit Grid */}
-            <div className="tc-metro-circuit">
-              <div className="tc-circuit-line tc-circuit-line-1" />
-              <div className="tc-circuit-line tc-circuit-line-2" />
-
-              <div className="tc-metro-row tc-metro-row-top">
-                {topics.slice(0, 4).map((topic, index) => renderStation(topic, index))}
+            <div className="day1-roadmap-route">
+              <svg className="day1-roadmap-path" viewBox="0 0 1760 480" preserveAspectRatio="none" aria-hidden="true">
+                <path className="day1-roadmap-track" d="M 180 90 H 1580" />
+                <path className="day1-roadmap-track" d="M 180 340 H 1580" />
+              </svg>
+              <div className="day1-roadmap-row day1-roadmap-row-top">
+                {topics.slice(0, 4).map((topic, index) => renderTopic(topic, index))}
               </div>
-
-              <div className="tc-metro-row tc-metro-row-bottom">
-                {topics.slice(4).map((topic, index) => renderStation(topic, index + 4))}
+              <div className="day1-roadmap-row day1-roadmap-row-bottom">
+                {topics.slice(4).map((topic, index) => renderTopic(topic, index + 4))}
               </div>
             </div>
           </div>
@@ -269,7 +182,6 @@ export const MODULE_01: SlideDef[] = [
       );
     },
   },
-
 
   /* 3–4 — module opener (red) */
   {
