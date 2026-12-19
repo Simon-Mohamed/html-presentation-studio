@@ -1583,3 +1583,464 @@
 .slide-ink .fm-opt {
   color: var(--ink-foreground);
 }
+
+/* ==========================================================================
+   DAY 1 — Hero Cover & Course Roadmap Redesign
+   ========================================================================== */
+
+/* ---------- Cover Slide (Slide 1) ---------- */
+.day1-cover {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+  padding: 20px 40px 40px 20px;
+  gap: 60px;
+}
+
+.day1-cover-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  max-width: 880px;
+  z-index: 2;
+}
+
+.day1-cover-title {
+  font-family: var(--font-display);
+  font-size: 260px;
+  font-weight: 950;
+  line-height: 0.88;
+  letter-spacing: -0.04em;
+  color: #ffffff;
+  text-shadow: 0 16px 40px rgb(0 0 0 / 0.25);
+  animation: coverTitleRise 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.day1-cover-rule {
+  margin: 36px 0 32px;
+  height: 6px;
+  width: 140px;
+  border-radius: 999px;
+  background: #ffffff;
+  opacity: 0.85;
+  box-shadow: 0 4px 14px rgb(255 255 255 / 0.4);
+  animation: coverRuleExpand 0.7s cubic-bezier(0.16, 1, 0.3, 1) 0.15s both;
+}
+
+.day1-cover-byline {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  animation: coverBylineFade 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.25s both;
+}
+
+.day1-cover-byline span {
+  font-size: 26px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgb(255 255 255 / 0.82);
+}
+
+.day1-cover-byline strong {
+  font-size: 46px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: #ffffff;
+  text-shadow: 0 4px 12px rgb(0 0 0 / 0.2);
+}
+
+.day1-cover-art {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 680px;
+  height: 680px;
+  flex-shrink: 0;
+}
+
+.day1-cover-ghost-tag {
+  position: absolute;
+  font-family: var(--font-mono);
+  font-size: 420px;
+  font-weight: 300;
+  line-height: 1;
+  color: #ffffff;
+  opacity: 0.12;
+  user-select: none;
+  pointer-events: none;
+  transform: translate(-10px, -10px);
+  animation: ghostTagPulse 6s ease-in-out infinite alternate;
+}
+
+.day1-cover-document {
+  position: relative;
+  z-index: 2;
+  width: 580px;
+  padding: 38px 42px;
+  border-radius: 36px;
+  background: rgb(255 255 255 / 0.12);
+  border: 2px solid rgb(255 255 255 / 0.28);
+  backdrop-filter: blur(28px);
+  box-shadow:
+    0 30px 80px -15px rgb(0 0 0 / 0.35),
+    inset 0 1px 2px rgb(255 255 255 / 0.4);
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  animation: documentCardFloat 4s ease-in-out infinite alternate, coverCardIn 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.2s both;
+}
+
+.day1-cover-document-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 16px;
+  border-bottom: 1.5px solid rgb(255 255 255 / 0.18);
+}
+
+.day1-cover-document-mark {
+  font-family: var(--font-mono);
+  font-size: 26px;
+  font-weight: 700;
+  color: #ffffff;
+  background: rgb(255 255 255 / 0.16);
+  padding: 6px 14px;
+  border-radius: 10px;
+}
+
+.day1-cover-document-caption {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: rgb(255 255 255 / 0.75);
+}
+
+.day1-cover-document-signal {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #4ade80;
+  box-shadow: 0 0 14px #4ade80;
+  animation: signalBlink 2s ease-in-out infinite;
+}
+
+.day1-cover-layer {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 20px 24px;
+  border-radius: 20px;
+  border: 1px solid rgb(255 255 255 / 0.2);
+}
+
+.day1-cover-layer-head {
+  background: rgb(0 0 0 / 0.18);
+}
+
+.day1-cover-layer-body {
+  background: rgb(255 255 255 / 0.22);
+  border-color: rgb(255 255 255 / 0.4);
+  box-shadow: 0 12px 30px -10px rgb(0 0 0 / 0.25);
+}
+
+.day1-cover-layer-index {
+  font-family: var(--font-mono);
+  font-size: 20px;
+  font-weight: 700;
+  color: rgb(255 255 255 / 0.6);
+}
+
+.day1-cover-layer code {
+  font-family: var(--font-mono);
+  font-size: 28px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.day1-cover-layer-lines,
+.day1-cover-body-blocks {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.day1-cover-layer-lines i {
+  display: block;
+  height: 8px;
+  border-radius: 4px;
+  background: rgb(255 255 255 / 0.4);
+}
+.day1-cover-layer-lines i:nth-child(1) { width: 50px; }
+.day1-cover-layer-lines i:nth-child(2) { width: 32px; }
+.day1-cover-layer-lines i:nth-child(3) { width: 22px; }
+
+.day1-cover-body-blocks i {
+  display: block;
+  height: 18px;
+  border-radius: 6px;
+  background: rgb(255 255 255 / 0.85);
+}
+.day1-cover-body-blocks i:nth-child(1) { width: 44px; }
+.day1-cover-body-blocks i:nth-child(2) { width: 62px; }
+.day1-cover-body-blocks i:nth-child(3) { width: 34px; }
+
+.day1-cover-document-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 14px;
+  border-top: 1.5px solid rgb(255 255 255 / 0.18);
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: rgb(255 255 255 / 0.65);
+}
+
+.day1-cover-document-close {
+  font-family: var(--font-mono);
+  font-size: 24px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+@keyframes coverTitleRise {
+  from { opacity: 0; transform: translateY(30px) scale(0.97); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes coverRuleExpand {
+  from { opacity: 0; width: 0; }
+  to { opacity: 0.85; width: 140px; }
+}
+
+@keyframes coverBylineFade {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes coverCardIn {
+  from { opacity: 0; transform: translateY(40px) scale(0.94); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes documentCardFloat {
+  0% { transform: translateY(0px); }
+  100% { transform: translateY(-12px); }
+}
+
+@keyframes ghostTagPulse {
+  0% { opacity: 0.08; transform: scale(0.98); }
+  100% { opacity: 0.16; transform: scale(1.02); }
+}
+
+@keyframes signalBlink {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.4; transform: scale(0.85); }
+}
+
+
+/* ---------- Course Roadmap Slide (Slide 2) ---------- */
+.day1-roadmap {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: flex-start;
+  padding-top: 10px;
+  gap: 32px;
+}
+
+.day1-roadmap-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  border-bottom: 2px solid var(--border);
+  padding-bottom: 22px;
+}
+
+.day1-roadmap-kicker {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: var(--primary);
+  text-transform: uppercase;
+}
+
+.day1-roadmap-kicker span {
+  display: inline-block;
+  width: 28px;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--primary);
+}
+
+.day1-roadmap-title {
+  font-family: var(--font-display);
+  font-size: 78px;
+  font-weight: 800;
+  line-height: 1.05;
+  color: var(--foreground);
+  letter-spacing: -0.02em;
+  margin-top: 4px;
+}
+
+.day1-roadmap-lead {
+  font-size: 28px;
+  color: var(--muted-foreground);
+  margin-top: 6px;
+  font-weight: 500;
+}
+
+.day1-roadmap-count {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 28px;
+  border-radius: 20px;
+  background: color-mix(in oklab, var(--primary) 8%, var(--background));
+  border: 1.5px solid color-mix(in oklab, var(--primary) 22%, transparent);
+}
+
+.day1-roadmap-count span {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  color: var(--muted-foreground);
+}
+
+.day1-roadmap-count strong {
+  font-family: var(--font-display);
+  font-size: 52px;
+  font-weight: 900;
+  line-height: 1;
+  color: var(--primary);
+  margin: 2px 0;
+}
+
+.day1-roadmap-route {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  margin-top: 10px;
+}
+
+.day1-roadmap-path {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.35;
+}
+
+.day1-roadmap-track {
+  fill: none;
+  stroke: var(--border);
+  stroke-width: 4;
+  stroke-dasharray: 8 8;
+}
+
+.day1-roadmap-row {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px;
+}
+
+.day1-roadmap-step {
+  display: flex;
+  flex-direction: column;
+  padding: 26px 28px;
+  background: #ffffff;
+  border: 2px solid var(--border);
+  border-radius: 26px;
+  box-shadow: 0 14px 30px -18px color-mix(in oklab, var(--foreground) 10%, transparent);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  animation: stepCardIn 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.day1-roadmap-step:nth-child(1) { animation-delay: 0.05s; }
+.day1-roadmap-step:nth-child(2) { animation-delay: 0.12s; }
+.day1-roadmap-step:nth-child(3) { animation-delay: 0.19s; }
+.day1-roadmap-step:nth-child(4) { animation-delay: 0.26s; }
+
+.day1-roadmap-step.is-start {
+  border-color: color-mix(in oklab, var(--primary) 50%, var(--border));
+  background: linear-gradient(145deg, #ffffff, color-mix(in oklab, var(--primary) 5%, #ffffff));
+}
+
+.day1-roadmap-step.is-finish {
+  background: linear-gradient(145deg, var(--primary), var(--primary-deep));
+  color: #ffffff;
+  border-color: transparent;
+  box-shadow: 0 20px 40px -16px color-mix(in oklab, var(--primary) 65%, transparent);
+}
+
+.day1-roadmap-node {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.day1-roadmap-number {
+  font-family: var(--font-mono);
+  font-size: 26px;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: color-mix(in oklab, var(--primary) 10%, transparent);
+  color: var(--primary);
+}
+
+.day1-roadmap-step.is-finish .day1-roadmap-number {
+  background: rgb(255 255 255 / 0.22);
+  color: #ffffff;
+}
+
+.day1-roadmap-icon {
+  display: grid;
+  place-items: center;
+  color: var(--primary);
+}
+
+.day1-roadmap-icon svg {
+  width: 40px;
+  height: 40px;
+}
+
+.day1-roadmap-step.is-finish .day1-roadmap-icon {
+  color: #ffffff;
+}
+
+.day1-roadmap-topic {
+  font-family: var(--font-display);
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--foreground);
+}
+
+.day1-roadmap-step.is-finish .day1-roadmap-topic {
+  color: #ffffff;
+}
+
+@keyframes stepCardIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
