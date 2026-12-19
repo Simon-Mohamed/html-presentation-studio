@@ -121,6 +121,7 @@ export const MODULE_01: SlideDef[] = [
     ),
   },
   /* 2 — course map: a roadmap, not a grid of cards */
+   /* 2 — course map: a roadmap, not a grid of cards */
   {
     id: "course-map",
     title: "Course roadmap",
@@ -165,15 +166,15 @@ export const MODULE_01: SlideDef[] = [
               </div>
             </div>
             <div className="day1-roadmap-route">
-              <svg className="day1-roadmap-path" viewBox="0 0 1760 610" preserveAspectRatio="none" aria-hidden="true">
-                <path className="day1-roadmap-track" d="M 220 58 H 1450 Q 1540 58 1540 148 V 268 Q 1540 358 1450 358 H 220" />
-                <path className="day1-roadmap-progress" pathLength="100" d="M 220 58 H 1450 Q 1540 58 1540 148 V 268 Q 1540 358 1450 358 H 220" />
+              <svg className="day1-roadmap-path" viewBox="0 0 1760 480" preserveAspectRatio="none" aria-hidden="true">
+                <path className="day1-roadmap-track" d="M 180 90 H 1580" />
+                <path className="day1-roadmap-track" d="M 180 340 H 1580" />
               </svg>
               <div className="day1-roadmap-row day1-roadmap-row-top">
                 {topics.slice(0, 4).map((topic, index) => renderTopic(topic, index))}
               </div>
               <div className="day1-roadmap-row day1-roadmap-row-bottom">
-                {topics.slice(4).reverse().map((topic) => renderTopic(topic, topics.indexOf(topic)))}
+                {topics.slice(4).map((topic, index) => renderTopic(topic, index + 4))}
               </div>
             </div>
           </div>
@@ -181,6 +182,7 @@ export const MODULE_01: SlideDef[] = [
       );
     },
   },
+
   /* 3–4 — module opener (red) */
   {
     id: "introduction-to-html",
