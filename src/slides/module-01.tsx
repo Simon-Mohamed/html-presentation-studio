@@ -81,22 +81,40 @@ export const MODULE_01: SlideDef[] = [
     title: "HTML — presentation slides",
     steps: 1,
     render: (_s, n) => (
-      <Slide n={n} module="Information Technology Institute · Menoufia">
-        <div className="rise relative flex h-full items-center">
-          <div className="relative z-10 max-w-[1020px]">
-            <div className="slide-kicker !text-[28px] text-primary">Web development course</div>
-            <h1 className="slide-title-lg mt-6 !text-[300px] !leading-[0.9] !tracking-[-0.03em]">
-              HTML
-            </h1>
-            <div className="title-bar !w-[170px]" />
-            <p className="slide-body-lg mt-10 max-w-[860px] opacity-75">
-              From your first tag to a working web page.
-            </p>
+      <Slide tone="red" n={n} module="Information Technology Institute · Menoufia">
+        <div className="day1-cover">
+          <div className="day1-cover-copy">
+            <h1 className="day1-cover-title">HTML</h1>
+            <div className="day1-cover-rule" aria-hidden="true"><span /></div>
+            <div className="day1-cover-byline">
+              <span>Prepared &amp; Delivered by</span>
+              <strong>Simon Mohamed</strong>
+            </div>
           </div>
-          <div className="absolute bottom-[10px] right-0 top-[10px] flex w-[600px] items-center justify-center rounded-[160px_30px_30px_30px] bg-[image:var(--gradient-red)]">
-            <span className="slide-mono text-[290px] font-light leading-none text-white/90">
-              &lt;/&gt;
-            </span>
+
+          <div className="day1-cover-art" aria-hidden="true">
+            <span className="day1-cover-ghost-tag">&lt;/&gt;</span>
+            <div className="day1-cover-document">
+              <div className="day1-cover-document-top">
+                <span className="day1-cover-document-mark">&lt;html&gt;</span>
+                <span className="day1-cover-document-caption">DOCUMENT STRUCTURE</span>
+                <span className="day1-cover-document-signal" />
+              </div>
+              <div className="day1-cover-layer day1-cover-layer-head">
+                <span className="day1-cover-layer-index">01</span>
+                <code>&lt;head&gt;</code>
+                <span className="day1-cover-layer-lines"><i /><i /><i /></span>
+              </div>
+              <div className="day1-cover-layer day1-cover-layer-body">
+                <span className="day1-cover-layer-index">02</span>
+                <code>&lt;body&gt;</code>
+                <span className="day1-cover-body-blocks"><i /><i /><i /></span>
+              </div>
+              <div className="day1-cover-document-bottom">
+                <span>OPEN</span>
+                <span className="day1-cover-document-close">&lt;/html&gt;</span>
+              </div>
+            </div>
           </div>
         </div>
       </Slide>
@@ -118,44 +136,46 @@ export const MODULE_01: SlideDef[] = [
         { icon: <Table2 />, name: "Tables" },
         { icon: <AtSign />, name: "Forms" },
       ];
+      const renderTopic = (topic: (typeof topics)[number], index: number) => {
+        const number = index + 1;
+        const endpoint = number === 1 ? " is-start" : number === topics.length ? " is-finish" : "";
+        return (
+          <div className={`day1-roadmap-step${endpoint}`} key={topic.name}>
+            <div className="day1-roadmap-node">
+              <span className="day1-roadmap-number">{String(number).padStart(2, "0")}</span>
+              <span className="day1-roadmap-icon">{topic.icon}</span>
+            </div>
+            <div className="day1-roadmap-topic">{topic.name}</div>
+          </div>
+        );
+      };
       return (
         <Slide n={n} module="Course roadmap">
-          <Title
-            kicker="The learning journey"
-            size="md"
-            lead="Eight steps from your first tag to a working form."
-          >
-            Course roadmap
-          </Title>
-          <div className="rise mt-12 flex flex-col gap-14">
-            {[topics.slice(0, 4), topics.slice(4)].map((row, r) => (
-              <div key={r} className="relative grid grid-cols-4">
-                <div className="absolute left-[12.5%] right-[12.5%] top-[39px] h-[4px] rounded-full bg-border" />
-                {row.map((t, i) => {
-                  const num = r * 4 + i + 1;
-                  const last = num === 8;
-                  return (
-                    <div key={t.name} className="relative flex flex-col items-center text-center">
-                      <span
-                        className={`relative z-10 grid h-[80px] w-[80px] place-items-center rounded-full font-mono text-[34px] font-bold ${
-                          last
-                            ? "bg-[image:var(--gradient-red)] text-white shadow-[0_18px_30px_-14px_var(--primary)]"
-                            : "border-[4px] border-primary bg-white text-primary"
-                        }`}
-                      >
-                        {String(num).padStart(2, "0")}
-                      </span>
-                      <span className="mt-6 text-primary [&>svg]:h-[46px] [&>svg]:w-[46px]">
-                        {t.icon}
-                      </span>
-                      <span className="slide-display mt-3 max-w-[330px] text-[38px] font-bold leading-[1.15]">
-                        {t.name}
-                      </span>
-                    </div>
-                  );
-                })}
+          <div className="day1-roadmap">
+            <div className="day1-roadmap-heading">
+              <div>
+                <div className="day1-roadmap-kicker"><span />THE LEARNING JOURNEY</div>
+                <h2 className="day1-roadmap-title">Course roadmap</h2>
+                <p className="day1-roadmap-lead">Eight steps from your first tag to a working form.</p>
               </div>
-            ))}
+              <div className="day1-roadmap-count" aria-label="Eight topics in Day 1">
+                <span>DAY 01</span>
+                <strong>08</strong>
+                <span>TOPICS</span>
+              </div>
+            </div>
+            <div className="day1-roadmap-route">
+              <svg className="day1-roadmap-path" viewBox="0 0 1760 610" preserveAspectRatio="none" aria-hidden="true">
+                <path className="day1-roadmap-track" d="M 220 58 H 1450 Q 1540 58 1540 148 V 268 Q 1540 358 1450 358 H 220" />
+                <path className="day1-roadmap-progress" pathLength="100" d="M 220 58 H 1450 Q 1540 58 1540 148 V 268 Q 1540 358 1450 358 H 220" />
+              </svg>
+              <div className="day1-roadmap-row day1-roadmap-row-top">
+                {topics.slice(0, 4).map((topic, index) => renderTopic(topic, index))}
+              </div>
+              <div className="day1-roadmap-row day1-roadmap-row-bottom">
+                {topics.slice(4).reverse().map((topic) => renderTopic(topic, topics.indexOf(topic)))}
+              </div>
+            </div>
           </div>
         </Slide>
       );
