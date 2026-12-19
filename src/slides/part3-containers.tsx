@@ -3,6 +3,7 @@ import { Anatomy, Browser, Callout, Code, Slide, Split, Title } from "./parts";
 import { ModuleOpener, TopicDivider } from "./visuals";
 import { Pair } from "./forms";
 import { C, QuillPage, Rg, Skeleton, Wire, type QMarks } from "./semantic";
+import { PageWireframe, type PageRegion } from "./new-parts";
 import type { SlideDef } from "./slides";
 
 const M5 = "05 · HTML forms";
@@ -300,15 +301,15 @@ export const PART3_CONTAINERS: SlideDef[] = [
   /* ------------------------------ module 06 ------------------------------ */
   {
     id: "containers-and-semantic-html",
-    title: "Containers & semantic HTML",
+    title: "Containers",
     steps: 1,
     render: (_s, n) => (
       <ModuleOpener
         n={n}
         num="06"
         kicker="Module 06"
-        title="Containers & semantic HTML"
-        items={["Block and inline", "Div and span", "Semantic HTML", "Semantic vs div"]}
+        title="Containers"
+        items={["Block and inline", "Div and span"]}
       />
     ),
   },
@@ -844,26 +845,21 @@ export const PART3_CONTAINERS: SlideDef[] = [
   /* Quill homepage anatomy */
   {
     id: "quill-homepage",
-    title: "Quill homepage",
+    title: "A page built with containers",
     steps: 4,
     render: (s, n) => {
-      const marks: QMarks[] = [
-        { nav: { tag: "Navbar", c: C.struct }, hero: { tag: "Hero", c: C.nav } },
-        { features: { tag: "Features", c: C.section } },
-        { cta: { tag: "CTA", c: C.article }, footer: { tag: "Footer", c: C.aside } },
-        { sp1: { tag: "span", c: C.struct }, sp2: { tag: "span", c: C.struct } },
-      ];
+      const regions: PageRegion[][] = [["nav", "hero"], ["features"], ["cta", "footer"], ["span"]];
       const items = ["Navbar", "Hero", "Features", "CTA", "Footer", "span"];
       const active = [[0, 1], [2], [3, 4], [5]][s]!;
       return (
         <Slide n={n} module={M6}>
           <div className="grid grid-cols-[840px_1fr] gap-14">
             <div>
-              <Title kicker="A real page" size="sm">
-                Quill homepage
+              <Title kicker="A page layout" size="sm">
+                A page built with containers
               </Title>
               <div className="mt-4">
-                <QuillView m={marks[s]!} off={OFFS[Math.min(s, 2)]!} />
+                <PageWireframe active={regions[s]!} />
               </div>
             </div>
             <div className="flex flex-col justify-center gap-5 pt-20">
@@ -879,325 +875,6 @@ export const PART3_CONTAINERS: SlideDef[] = [
                   <span className="slide-display text-[44px] font-bold">{t}</span>
                 </div>
               ))}
-            </div>
-          </div>
-        </Slide>
-      );
-    },
-  },
-
-  /* ----------------------------- semantic HTML ----------------------------- */
-  {
-    id: "semantic-html",
-    title: "Semantic HTML",
-    steps: 1,
-    render: (_s, n) => (
-      <TopicDivider
-        n={n}
-        kicker="Containers & semantic HTML"
-        title="Semantic HTML"
-        items={["Containers", "Semantic elements", "Semantic elements vs. the div element"]}
-        icon={<Layers />}
-      />
-    ),
-  },
-  /* box analogy → tags */
-  {
-    id: "containers-need-meaning",
-    title: "Containers need meaning",
-    steps: 2,
-    render: (s, n) => (
-      <Slide n={n} module={M6}>
-        <Title
-          kicker="Back to the analogy"
-          size="md"
-          lead={
-            s === 0
-              ? "Six div elements: containers with no meaning."
-              : "Semantic elements are labelled containers."
-          }
-        >
-          Containers need meaning
-        </Title>
-        <div className="fade-in mt-8 grid grid-cols-3 gap-x-14 gap-y-8" key={s}>
-          {(s === 0
-            ? ["<div>", "<div>", "<div>", "<div>", "<div>", "<div>"]
-            : ["<header>", "<nav>", "<main>", "<section>", "<aside>", "<footer>"]
-          ).map((l, i) => (
-            <Crate key={i} label={l} hue={HUES[i]!} />
-          ))}
-        </div>
-        <div className="slide-kicker mt-6 text-center text-primary">
-          {s === 0 ? "Not very helpful" : "A lot more helpful"}
-        </div>
-      </Slide>
-    ),
-  },
-  /* definition + benefits */
-  {
-    id: "what-is-semantic-html",
-    title: "What is semantic HTML?",
-    steps: 3,
-    render: (s, n) => {
-      const cards = [
-        [
-          "Accessibility",
-          "Helps users with disabilities who rely on screen readers and other assistive technology.",
-        ],
-        ["SEO", "Improves search rankings by helping search engines index page content better."],
-        [
-          "Cleaner code",
-          "Creates clean, structured code that you and other developers can understand more easily.",
-        ],
-      ] as const;
-      return (
-        <Slide n={n} module={M6}>
-          <Title
-            kicker="Meaningful"
-            size="md"
-            lead="Using HTML elements that describe the type of content they contain."
-          >
-            Semantic HTML
-          </Title>
-          <div className="mt-10 grid grid-cols-3 gap-8">
-            {cards.map(([t, d], i) => (
-              <div
-                key={t}
-                className="slide-card flex h-[480px] flex-col gap-6 px-10 py-12 transition-opacity duration-500"
-                style={{ opacity: i <= s ? 1 : 0.08 }}
-              >
-                <span className="flex h-[76px] w-[76px] items-center justify-center rounded-full bg-[image:var(--gradient-red)] text-[40px] font-bold text-white">
-                  {i + 1}
-                </span>
-                <div className="slide-display text-[52px] font-extrabold">{t}</div>
-                <div className="text-[30px] leading-snug text-muted-foreground">{d}</div>
-              </div>
-            ))}
-          </div>
-        </Slide>
-      );
-    },
-  },
-  /* wireframe build */
-  {
-    id: "semantic-elements-in-a-wireframe",
-    title: "Semantic elements in a wireframe",
-    steps: 4,
-    render: (s, n) => {
-      const info: [string, string, string][][] = [
-        [],
-        [["<body>", C.struct, "Everything visible on the page."]],
-        [
-          ["<header>", C.struct, "Introductory content: logos, navigation and headings."],
-          ["<main>", C.struct, "The main content of the page — one per page."],
-          ["<footer>", C.struct, "Contact details, related links and copyright."],
-        ],
-        [
-          ["<nav>", C.nav, "Navigation menu, typically containing links."],
-          [
-            "<article>",
-            C.article,
-            "Self-contained content: a blog post, news article, product card or comment.",
-          ],
-          ["<aside>", C.aside, "Tangentially related content: sidebars, adverts or quotes."],
-          ["<section>", C.section, "Thematic grouping of content, usually with a heading."],
-        ],
-      ] as never;
-      return (
-        <Slide n={n} module={M6}>
-          <div className="grid grid-cols-[900px_1fr] gap-12">
-            <Wire s={s} />
-            <div className="flex flex-col justify-center gap-5">
-              {s === 0 ? (
-                <div className="fade-in">
-                  <div className="slide-kicker mb-3 text-primary">Wireframe</div>
-                  <div className="slide-display text-[48px] font-extrabold leading-tight">
-                    A simple visual guide to a page’s structure — without design details.
-                  </div>
-                </div>
-              ) : (
-                <>
-                  <div className="slide-kicker text-primary">Semantic elements</div>
-                  {info[s]!.map(([t, c, d]) => (
-                    <div
-                      key={t}
-                      className="fade-in rounded-[28px_12px_12px_12px] border-[3px] bg-white px-7 py-5"
-                      style={{ borderColor: c }}
-                    >
-                      <div className="slide-mono text-[32px] font-bold" style={{ color: c }}>
-                        {t}
-                      </div>
-                      <div className="mt-1 text-[24px] leading-snug">{d}</div>
-                    </div>
-                  ))}
-                </>
-              )}
-            </div>
-          </div>
-        </Slide>
-      );
-    },
-  },
-  /* skeleton variants */
-  {
-    id: "semantic-page-structure",
-    title: "Semantic page structure",
-    steps: 3,
-    render: (s, n) => (
-      <Slide n={n} module={M6}>
-        <div className="grid grid-cols-[900px_1fr] gap-12">
-          <Skeleton v={(["full", "side", "simple"] as const)[s]!} />
-          <div className="flex flex-col justify-center gap-6">
-            <div className="slide-kicker text-primary">
-              {["The structure", "Placement varies", "Keep it simple"][s]}
-            </div>
-            <div className="fade-in slide-display text-[50px] font-extrabold leading-tight" key={s}>
-              {
-                [
-                  "A simple diagram showing the semantic elements.",
-                  "Where each element goes depends on the layout of the page.",
-                  "Most web apps follow a simple structure and won’t use every semantic element on one page.",
-                ][s]
-              }
-            </div>
-          </div>
-        </div>
-      </Slide>
-    ),
-  },
-  /* semantic vs div */
-  {
-    id: "semantic-elements-vs-the-div-element",
-    title: "Semantic elements vs. the div element",
-    steps: 1,
-    render: (_s, n) => (
-      <Slide n={n} module={M6}>
-        <Title kicker="Which one?" size="md">
-          Semantic elements vs. the div element
-        </Title>
-        <div className="mt-6 grid grid-cols-2 gap-12">
-          <div>
-            <div className="slide-display text-[52px] font-extrabold" style={{ color: C.struct }}>
-              Semantic elements
-            </div>
-            <div className="text-[28px] leading-snug">
-              Provide meaningful structure, typically used for significant sections.
-            </div>
-          </div>
-          <div>
-            <div className="slide-display text-[52px] font-extrabold" style={{ color: C.section }}>
-              The div element
-            </div>
-            <div className="text-[28px] leading-snug">
-              Generic containers, typically used for smaller groups of content.
-            </div>
-          </div>
-        </div>
-        <div className="rise mt-8">
-          <Rg
-            tag="<footer>"
-            c={C.struct}
-            w={6}
-            fs={28}
-            className="rounded-[40px_16px_16px_16px] px-10 pb-10 pt-16 text-white"
-            style={{ background: "oklch(0.2 0.012 20)" }}
-          >
-            <Rg
-              tag="<div> links"
-              c={C.section}
-              w={5}
-              fs={22}
-              className="grid grid-cols-4 gap-6 px-6 pb-6 pt-12 text-[24px]"
-              style={{ background: "rgba(255,255,255,.06)" }}
-            >
-              {[
-                ["Product", "Pricing", "Templates"],
-                ["Company", "Careers", "Press"],
-                ["Resources", "Help centre", "Community"],
-                ["Learn", "Guides", "Webinars"],
-              ].map(([h, a, b]) => (
-                <div key={h} className="flex flex-col gap-2">
-                  <b className="text-[26px]">{h}</b>
-                  <span className="opacity-70">{a}</span>
-                  <span className="opacity-70">{b}</span>
-                </div>
-              ))}
-            </Rg>
-            <Rg
-              tag="<div> bottom bar"
-              c={C.section}
-              w={5}
-              fs={22}
-              className="mt-5 flex justify-between px-6 pb-4 pt-12 text-[24px] opacity-90"
-              style={{ background: "rgba(255,255,255,.06)" }}
-            >
-              <span>© 2026 Orbit</span>
-              <span>English</span>
-              <span>Terms &amp; Privacy</span>
-            </Rg>
-          </Rg>
-        </div>
-      </Slide>
-    ),
-  },
-  /* Quill semantic mapping */
-  {
-    id: "quill-homepage-semantic-structure",
-    title: "Quill homepage — semantic structure",
-    steps: 3,
-    render: (s, n) => {
-      const marks: QMarks[] = [
-        {
-          header: { tag: "<header>", c: C.struct },
-          nav: { tag: "<nav>", c: C.nav },
-          hero: { tag: "<section>", c: C.section },
-        },
-        {
-          main: { tag: "<main>", c: C.struct },
-          features: { tag: "<section>", c: C.section },
-          f1: { tag: "<div>", c: C.div },
-          f2: { tag: "<div>", c: C.div },
-          f3: { tag: "<div>", c: C.div },
-        },
-        {
-          main: { tag: "<main>", c: C.struct },
-          cta: { tag: "<section>", c: C.section },
-          footer: { tag: "<footer>", c: C.struct },
-        },
-      ];
-      const lines = [
-        "<header>",
-        "  <nav>…</nav>",
-        "  <section>…</section>",
-        "</header>",
-        "<main>",
-        "  <section>",
-        "    <div>…</div>",
-        "    <div>…</div>",
-        "    <div>…</div>",
-        "  </section>",
-        "  <section>…</section>",
-        "</main>",
-        "<footer>…</footer>",
-      ];
-      const hl = [
-        [0, 1, 2, 3],
-        [4, 5, 6, 7, 8, 9],
-        [4, 10, 11, 12],
-      ][s]!;
-      return (
-        <Slide n={n} module={M6}>
-          <div className="grid grid-cols-[840px_1fr] gap-12">
-            <div>
-              <Title kicker="Semantic structure" size="sm">
-                Quill homepage
-              </Title>
-              <div className="mt-4">
-                <QuillView m={marks[s]!} off={OFFS[s]!} />
-              </div>
-            </div>
-            <div className="flex flex-col justify-center pt-24">
-              <Code size={27} lines={lines} hl={hl} />
             </div>
           </div>
         </Slide>

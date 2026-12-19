@@ -408,37 +408,6 @@ export const PART2_FORMS: SlideDef[] = [
       </Slide>
     ),
   },
-  /* min/max */
-  {
-    id: "limits-length-and-range",
-    title: "Limits: length and range",
-    steps: 1,
-    render: (_s, n) => (
-      <Slide tone="ink" n={n} module={M5}>
-        <Title kicker="Validating on the page" size="md">
-          Limits: length and range
-        </Title>
-        <div className="rise mt-10 grid grid-cols-2 gap-10">
-          <div className="flex flex-col gap-6">
-            <div className="slide-kicker">Text length</div>
-            <Code
-              size={28}
-              lines={[
-                '<input type="text" name="title"',
-                '  minlength="3" maxlength="10" required />',
-              ]}
-            />
-            <Callout>Between 3 and 10 characters.</Callout>
-          </div>
-          <div className="flex flex-col gap-6">
-            <div className="slide-kicker">Number range</div>
-            <Code size={28} lines={['<input type="number" name="age"', '  min="18" max="30" />']} />
-            <Callout>From 18 up to 30.</Callout>
-          </div>
-        </div>
-      </Slide>
-    ),
-  },
   /* label */
   {
     id: "label",
@@ -763,32 +732,6 @@ export const PART2_FORMS: SlideDef[] = [
             <Pair name="size" value={s === 0 ? "s" : "m"} />
           </FormCard>
         </Split>
-      </Slide>
-    ),
-  },
-  /* recap */
-  {
-    id: "forms-recap",
-    title: "Forms recap",
-    steps: 1,
-    render: (_s, n) => (
-      <Slide n={n} module={M5}>
-        <Title kicker="Module 05 recap" size="md">
-          Forms at a glance
-        </Title>
-        <div className="rise mt-8">
-          <Notes
-            compact
-            items={[
-              { n: 1, title: "form", text: "action says where, method says how." },
-              { n: 2, title: "input", text: "type, name, placeholder, required, min and max." },
-              { n: 3, title: "label", text: "for matches the input id." },
-              { n: 4, title: "textarea · select", text: "Multi-line text and a list of options." },
-              { n: 5, title: "button", text: 'type="submit" sends the form.' },
-              { n: 6, title: "checkbox · radio", text: "Many choices, or exactly one." },
-            ]}
-          />
-        </div>
       </Slide>
     ),
   },

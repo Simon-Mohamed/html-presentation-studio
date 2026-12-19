@@ -3,6 +3,7 @@ import { Image as ImageIcon } from "lucide-react";
 import { Anatomy, Browser, Callout, Code, Slide, Split, Title } from "./parts";
 import { FlowArrow, ModuleOpener, PathBar, TopicDivider } from "./visuals";
 import { PixelCurve, VectorCurve } from "./forms";
+import { PictureFrame } from "./new-parts";
 import type { SlideDef } from "./slides";
 
 const M4 = "04 · Self-closing tags & images";
@@ -38,26 +39,6 @@ function Dolphin({ w = 360 }: { w?: number }) {
 }
 
 export const PART2_IMAGES: SlideDef[] = [
-  {
-    id: "selfclosing-tags-and-images",
-    title: "Self-closing tags & images",
-    steps: 1,
-    render: (_s, n) => (
-      <ModuleOpener
-        n={n}
-        num="04"
-        kicker="Module 04"
-        title="Self-closing tags & images"
-        items={[
-          "Tags with no content",
-          "Void elements",
-          "The img tag",
-          "Raster and vector images",
-          "Inline SVG",
-        ]}
-      />
-    ),
-  },
   /* wrapping vs self-closing */
   {
     id: "wrapping-vs-selfclosing-tags",
@@ -81,7 +62,10 @@ export const PART2_IMAGES: SlideDef[] = [
             style={{ opacity: s >= 1 ? 1 : 0.15 }}
           >
             <div className="slide-kicker text-primary">Self-closing tag</div>
-            <Code lines={["<meta>", "<meta />"]} size={38} />
+            <Code
+              lines={['<img src="images/dolphin.jpg">', '<img src="images/dolphin.jpg" />']}
+              size={25}
+            />
             <div className="text-[30px] leading-snug">
               No content, so there is no closing tag. The slash is optional.
             </div>
@@ -165,13 +149,7 @@ export const PART2_IMAGES: SlideDef[] = [
         n={n}
         kicker="Self-closing tags & images"
         title="Images"
-        items={[
-          "The img tag",
-          "Local and remote sources",
-          "Alternative text",
-          "Raster vs vector",
-          "SVG",
-        ]}
+        items={["The img tag", "Local and remote sources", "Alternative text"]}
         icon={<ImageIcon />}
       />
     ),
@@ -225,7 +203,9 @@ export const PART2_IMAGES: SlideDef[] = [
             />
           </div>
           <div className="fade-in shrink-0" key={s} style={{ opacity: s >= 1 ? 1 : 0.15 }}>
-            <Dolphin w={420} />
+            <PictureFrame w={440}>
+              <Dolphin w={272} />
+            </PictureFrame>
           </div>
         </div>
       </Slide>
@@ -310,140 +290,6 @@ export const PART2_IMAGES: SlideDef[] = [
             </div>
           </div>
         </Split>
-      </Slide>
-    ),
-  },
-  /* raster vs vector */
-  {
-    id: "raster-vs-vector",
-    title: "Raster vs vector",
-    steps: 2,
-    render: (s, n) => {
-      const col = (title: string, types: string[], text: string, vis: ReactNode, on: boolean) => (
-        <div
-          className={`slide-card flex flex-col items-center gap-6 px-10 py-10 transition-opacity duration-500`}
-          style={{ opacity: on ? 1 : 0.15 }}
-        >
-          <div className="slide-kicker text-primary">{title}</div>
-          <div className="w-[300px]">{vis}</div>
-          <div className="flex gap-3">
-            {types.map((t) => (
-              <span
-                key={t}
-                className="slide-mono rounded-full bg-ink px-6 py-2 text-[28px] font-bold text-white"
-              >
-                {t}
-              </span>
-            ))}
-          </div>
-          <div className="text-center text-[28px] leading-snug">{text}</div>
-        </div>
-      );
-      return (
-        <Slide n={n} module={M4}>
-          <Title kicker="Image formats" size="md">
-            Raster vs vector
-          </Title>
-          <div className="mt-8 grid grid-cols-2 gap-10">
-            {col(
-              "Raster",
-              ["JPG", "PNG"],
-              "A grid of pixels. Zoom in and it turns blocky.",
-              <PixelCurve />,
-              true,
-            )}
-            {col(
-              "Vector",
-              ["SVG", "AI"],
-              "Math-based shapes. Always sharp at any size.",
-              <VectorCurve />,
-              s >= 1,
-            )}
-          </div>
-        </Slide>
-      );
-    },
-  },
-  /* svg inline */
-  {
-    id: "inline-svg",
-    title: "Inline SVG",
-    steps: 1,
-    render: (_s, n) => (
-      <Slide tone="ink" n={n} module={M4}>
-        <Split
-          asideWidth={560}
-          gap={60}
-          aside={
-            <div>
-              <Title
-                kicker="Vector in code"
-                size="md"
-                lead="SVG is written in markup, so it can live right inside the HTML."
-              >
-                Inline SVG
-              </Title>
-              <div className="mt-8 flex h-[300px] w-[300px] items-center justify-center rounded-[60px_20px_20px_20px] bg-white text-primary">
-                <svg
-                  viewBox="0 0 24 24"
-                  width="190"
-                  height="190"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1.5"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                >
-                  <path d="M2.25 12l8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25" />
-                </svg>
-              </div>
-            </div>
-          }
-        >
-          <Code
-            size={34}
-            lines={[
-              '<svg stroke-width="1.5" fill="none">',
-              '  <path d="M2.25 12l8.954-8.955c.44-.439',
-              '    1.152-.439 1.591 0L21.75 12…" />',
-              "</svg>",
-            ]}
-          />
-        </Split>
-      </Slide>
-    ),
-  },
-  /* svg two ways */
-  {
-    id: "two-ways-to-use-svg",
-    title: "Two ways to use SVG",
-    steps: 2,
-    render: (s, n) => (
-      <Slide n={n} module={M4}>
-        <Title kicker="Same graphic, two methods" size="md">
-          Two ways to use SVG
-        </Title>
-        <div className="mt-10 grid grid-cols-2 gap-10">
-          <div className="slide-card flex flex-col gap-6 px-10 py-10">
-            <div className="slide-kicker text-primary">1 · Inline in index.html</div>
-            <Code lines={["<svg …>", "  <path … />", "</svg>"]} size={32} />
-            <div className="text-[28px] leading-snug">The shapes are part of the page itself.</div>
-          </div>
-          <div
-            className="slide-card flex flex-col gap-6 px-10 py-10 transition-opacity duration-500"
-            style={{ opacity: s >= 1 ? 1 : 0.12 }}
-          >
-            <div className="slide-kicker text-primary">2 · As a file</div>
-            <PathBar>images/logo.svg</PathBar>
-            <Code lines={['<img src="images/logo.svg"', '  alt="Quill logo">']} size={28} />
-            <div className="text-[28px] leading-snug">
-              Keep it in the images folder and load it like any image.
-            </div>
-          </div>
-        </div>
-        <div className="hidden">
-          <FlowArrow />
-        </div>
       </Slide>
     ),
   },

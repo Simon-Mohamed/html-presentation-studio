@@ -21,8 +21,8 @@ describe("App routing", () => {
     expect(parseSlideSearch({ slide: 84 })).toEqual({ slide: 84 });
   });
 
-  it("renders the 221 original frames plus the 43 new ones (264 frames)", () => {
-    expect(TOTAL_FRAMES).toBe(264);
+  it("renders the revised deck (205 frames)", () => {
+    expect(TOTAL_FRAMES).toBe(205);
   });
 
   it("accepts a canonical slide link with a slide id and a step", () => {

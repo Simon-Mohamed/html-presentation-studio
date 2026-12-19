@@ -1,5 +1,5 @@
 import { Callout, Card, Code, Slide, Split, Title } from "./parts";
-import { Result, Pair, FormatRow } from "./new-parts";
+import { Pair, Result } from "./new-parts";
 import type { SlideDef } from "./slides";
 
 /*
@@ -66,49 +66,6 @@ export const NEW_TEXT: SlideDef[] = [
       </Slide>
     ),
   },
-  /* N-15 — dummy text (notes p8, demo paragraphs) */
-  {
-    id: "dummy-text",
-    title: "Dummy text",
-    steps: 1,
-    render: (_s, n) => (
-      <Slide n={n} module={M2}>
-        <Title
-          kicker="Work faster"
-          size="md"
-          lead="While you build a page you often need sample text. Emmet writes it for you."
-        >
-          Dummy text
-        </Title>
-        <div className="mt-8 grid grid-cols-[560px_1fr] items-start gap-12">
-          <div className="flex flex-col gap-5">
-            {[
-              ["lorem", "30 words"],
-              ["lorem*2", "60 words"],
-              ["lorem100", "100 words"],
-            ].map(([abbr, words]) => (
-              <div key={abbr} className="grid grid-cols-[1fr_auto] items-center gap-6">
-                <Code size={38} lines={[abbr!]} />
-                <span className="pill !text-[28px]">{words}</span>
-              </div>
-            ))}
-            <p className="mt-2 text-[28px] leading-[1.3] opacity-75">
-              Type the abbreviation, then press Tab.
-            </p>
-          </div>
-          <div className="flex flex-col gap-6">
-            <Result label="Result of lorem (start of the text)">
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas nulla velit repudiandae
-              repellendus dignissimos iste ea optio debitis …
-            </Result>
-            <Callout className="!text-[30px]">
-              Another place to get dummy text: <b>Hipster Ipsum</b>.
-            </Callout>
-          </div>
-        </div>
-      </Slide>
-    ),
-  },
   /* N-16 — whitespace and pre (notes p8, demo paragraphs and pre) */
   {
     id: "whitespace-and-pre",
@@ -121,7 +78,7 @@ export const NEW_TEXT: SlideDef[] = [
           size="md"
           lead={
             s === 0
-              ? "In a paragraph, extra spaces and new lines are ignored."
+              ? "A browser squeezes extra spaces and new lines into single spaces."
               : "To show text exactly as you typed it, use pre."
           }
         >
@@ -131,42 +88,24 @@ export const NEW_TEXT: SlideDef[] = [
           <Pair
             left={
               <Code
-                size={28}
-                lines={
-                  s === 0
-                    ? [
-                        "<p>",
-                        "  const x = 5;",
-                        "  const y = 3;",
-                        "",
-                        "  if (x > y){",
-                        '    console.log("x is greater than y")',
-                        "  }",
-                        "</p>",
-                      ]
-                    : [
-                        "<pre>",
-                        "  const x = 5;",
-                        "  const y = 3;",
-                        "",
-                        "  if (x > y){",
-                        '    console.log("x is greater than y")',
-                        "  }",
-                        "</pre>",
-                      ]
-                }
+                size={30}
+                lines={[
+                  s === 0 ? "<p>" : "<pre>",
+                  "Name:  Sara",
+                  "City:  Cairo",
+                  "Track: Web",
+                  s === 0 ? "</p>" : "</pre>",
+                ]}
               />
             }
             right={
               s === 0 ? (
-                <Result>
-                  {'const x = 5; const y = 3; if (x > y){ console.log("x is greater than y") }'}
-                </Result>
+                <Result>Name: Sara City: Cairo Track: Web</Result>
               ) : (
                 <Card className="!p-8">
                   <div className="slide-kicker mb-4 !text-[20px] text-primary">In the browser</div>
-                  <pre className="slide-mono m-0 whitespace-pre text-[28px] leading-[1.4]">
-                    {`const x = 5;\nconst y = 3;\n\nif (x > y){\n  console.log("x is greater than y")\n}`}
+                  <pre className="slide-mono m-0 whitespace-pre text-[34px] leading-[1.5]">
+                    {"Name:  Sara\nCity:  Cairo\nTrack: Web"}
                   </pre>
                 </Card>
               )
@@ -174,7 +113,7 @@ export const NEW_TEXT: SlideDef[] = [
           />
           <Callout className="mt-8">
             {s === 0
-              ? "Every space and new line collapses into one line of text."
+              ? "Three lines became one line: the spaces and the line breaks were ignored."
               : "pre keeps the spaces and the line breaks. It is most used to show code."}
           </Callout>
         </div>
@@ -189,12 +128,12 @@ export const NEW_TEXT: SlideDef[] = [
     render: (_s, n) => (
       <Slide n={n} module={M2}>
         <Split
-          asideWidth={680}
+          asideWidth={620}
           aside={
             <Title
               kicker="Special characters"
               size="md"
-              lead="Need more than one space in a paragraph? Use an entity."
+              lead="Some characters have a special meaning in HTML, or cannot be typed. An entity writes them safely."
             >
               Entities
             </Title>
@@ -202,25 +141,33 @@ export const NEW_TEXT: SlideDef[] = [
         >
           <div className="flex flex-col gap-8">
             <Code
-              size={34}
-              lines={["<p>This is &nbsp; &nbsp;&nbsp; a</p>", "<p>&copy; ITI Menoufia</p>"]}
+              size={30}
+              lines={[
+                "<p>5 &lt; 10 and 10 &gt; 5</p>",
+                "<p>Fish &nbsp;&nbsp;&nbsp; Chips</p>",
+                "<p>&copy; 2026 ITI Menoufia</p>",
+              ]}
             />
             <Result>
-              <div>This is &nbsp; &nbsp;&nbsp; a</div>
-              <div>&copy; ITI Menoufia</div>
+              <div>5 &lt; 10 and 10 &gt; 5</div>
+              <div>Fish &nbsp;&nbsp;&nbsp; Chips</div>
+              <div>&copy; 2026 ITI Menoufia</div>
             </Result>
-            <div className="grid grid-cols-2 gap-6">
-              <Card className="!p-7">
-                <div className="slide-mono text-[36px] font-bold text-primary">&amp;nbsp;</div>
-                <div className="mt-2 text-[28px] opacity-80">a space</div>
-              </Card>
-              <Card className="!p-7">
-                <div className="slide-mono text-[36px] font-bold text-primary">&amp;copy;</div>
-                <div className="mt-2 text-[28px] opacity-80">the © symbol</div>
-              </Card>
+            <div className="grid grid-cols-4 gap-4">
+              {[
+                ["&lt;", "the < sign"],
+                ["&gt;", "the > sign"],
+                ["&nbsp;", "an extra space"],
+                ["&copy;", "the © symbol"],
+              ].map(([code, text]) => (
+                <Card key={code} className="!p-5">
+                  <div className="slide-mono text-[30px] font-bold text-primary">{code}</div>
+                  <div className="mt-1 text-[24px] opacity-80">{text}</div>
+                </Card>
+              ))}
             </div>
-            <p className="text-[28px] opacity-75">
-              Entities add spaces and any other special character.
+            <p className="text-[26px] opacity-75">
+              Every entity starts with <b>&amp;</b> and ends with <b>;</b>
             </p>
           </div>
         </Split>
@@ -230,86 +177,109 @@ export const NEW_TEXT: SlideDef[] = [
   /* N-18 — b/strong, i/em (notes p9, demo formatting) */
   {
     id: "bold-and-italic",
-    title: "Bold and italic",
+    title: "Making text stand out",
     steps: 1,
     render: (_s, n) => (
       <Slide n={n} module={M2}>
-        <Title kicker="Formatting elements" size="md">
-          Bold and italic
+        <Title
+          kicker="Formatting elements"
+          size="md"
+          lead="b and i only change how text looks. strong and em also say that the text matters."
+        >
+          Making text stand out
         </Title>
-        <div className="mt-8 flex flex-col gap-5">
-          <FormatRow
-            tag="b"
-            meaning="bold text"
-            code="<p>This is a <b>paragraph</b></p>"
-            shown={<b>paragraph</b>}
+        <div className="mt-8 grid grid-cols-[1fr_1fr] items-start gap-10">
+          <Code
+            size={24}
+            lines={[
+              "<p><b>Ingredients:</b> rice, water, salt</p>",
+              "<p><strong>Warning:</strong> the pan is hot!</p>",
+              "<p>My favourite book is <i>Matilda</i>.</p>",
+              "<p>You <em>must</em> save the file first.</p>",
+            ]}
           />
-          <FormatRow
-            tag="strong"
-            meaning="important text"
-            code="<p>This is a <strong>paragraph</strong></p>"
-            shown={<strong>paragraph</strong>}
-          />
-          <FormatRow
-            tag="i"
-            meaning="italic"
-            code="<p>This is a <i>paragraph</i></p>"
-            shown={<i>paragraph</i>}
-          />
-          <FormatRow
-            tag="em"
-            meaning="emphasized text"
-            code="<p>This is a <em>paragraph</em></p>"
-            shown={<em>paragraph</em>}
-          />
+          <Card className="!p-8">
+            <div className="slide-kicker mb-4 !text-[20px] text-primary">In the browser</div>
+            <div className="flex flex-col gap-3 text-[34px] leading-[1.35]">
+              <p className="m-0">
+                <b>Ingredients:</b> rice, water, salt
+              </p>
+              <p className="m-0">
+                <strong>Warning:</strong> the pan is hot!
+              </p>
+              <p className="m-0">
+                My favourite book is <i>Matilda</i>.
+              </p>
+              <p className="m-0">
+                You <em>must</em> save the file first.
+              </p>
+            </div>
+          </Card>
         </div>
-        <p className="mt-6 text-[26px] opacity-70">
-          Each pair looks the same. The meaning is different.
-        </p>
+        <div className="mt-8 grid grid-cols-2 gap-8">
+          <Card className="!p-7">
+            <div className="slide-mono text-[34px] font-bold text-primary">b · i</div>
+            <p className="mt-2 text-[28px] leading-[1.3] opacity-85">
+              Look: bold for a label, italic for a title.
+            </p>
+          </Card>
+          <Card className="!p-7">
+            <div className="slide-mono text-[34px] font-bold text-primary">strong · em</div>
+            <p className="mt-2 text-[28px] leading-[1.3] opacity-85">
+              Meaning: important text, and a word you stress when you read it.
+            </p>
+          </Card>
+        </div>
       </Slide>
     ),
   },
   /* N-19 — mark, u/ins, s/del (notes p9, demo formatting) */
   {
     id: "mark-underline-and-strike",
-    title: "Highlight, underline and strike-through",
+    title: "Marking text",
     steps: 1,
     render: (_s, n) => (
       <Slide n={n} module={M2}>
-        <Title kicker="Formatting elements" size="md">
-          Highlight, underline, strike-through
+        <Title
+          kicker="Formatting elements"
+          size="md"
+          lead="Show what to look at, what changed and what is no longer true."
+        >
+          Marking text
         </Title>
-        <div className="mt-6 flex flex-col gap-4">
-          <FormatRow
-            tag="mark"
-            meaning="highlighted text"
-            code="<p>This is a <mark>paragraph</mark></p>"
-            shown={<mark>paragraph</mark>}
-          />
-          <FormatRow
-            tag="u"
-            meaning="underline"
-            code="<p>This is a <u>paragraph</u></p>"
-            shown={<u>paragraph</u>}
-          />
-          <FormatRow
-            tag="ins"
-            meaning="inserted text"
-            code="<p>This is a <ins>paragraph</ins></p>"
-            shown={<ins>paragraph</ins>}
-          />
-          <FormatRow
-            tag="s"
-            meaning="line-through"
-            code="<p>This is a <s>paragraph</s></p>"
-            shown={<s>paragraph</s>}
-          />
-          <FormatRow
-            tag="del"
-            meaning="deleted text"
-            code="<p>This is a <del>paragraph</del></p>"
-            shown={<del>paragraph</del>}
-          />
+        <div className="mt-8 grid grid-cols-3 gap-8">
+          <Card className="!p-8">
+            <div className="slide-kicker text-primary">Highlight</div>
+            <p className="mt-5 text-[38px] leading-[1.3]">
+              Learn <mark>HTML</mark> today
+            </p>
+            <div className="mt-5">
+              <Code size={22} lines={["Learn <mark>HTML</mark> today"]} />
+            </div>
+            <p className="mt-4 text-[26px] opacity-80">mark highlights the important part.</p>
+          </Card>
+          <Card className="!p-8">
+            <div className="slide-kicker text-primary">What changed</div>
+            <p className="mt-5 text-[38px] leading-[1.3]">
+              Price: <del>$20</del> <ins>$15</ins>
+            </p>
+            <div className="mt-5">
+              <Code size={22} lines={["Price:", "<del>$20</del>", "<ins>$15</ins>"]} />
+            </div>
+            <p className="mt-4 text-[26px] opacity-80">del is removed text, ins is added text.</p>
+          </Card>
+          <Card className="!p-8">
+            <div className="slide-kicker text-primary">Style only</div>
+            <p className="mt-5 text-[38px] leading-[1.3]">
+              <u>Cairo</u> · <s>Monday</s> Tuesday
+            </p>
+            <div className="mt-5">
+              <Code size={22} lines={["<u>Cairo</u>", "<s>Monday</s> Tuesday"]} />
+            </div>
+            <p className="mt-4 text-[26px] opacity-80">
+              u underlines. s crosses out text that is no longer correct.
+            </p>
+          </Card>
         </div>
       </Slide>
     ),
@@ -417,38 +387,44 @@ export const NEW_TEXT: SlideDef[] = [
     render: (_s, n) => (
       <Slide n={n} module={M2}>
         <Split
-          asideWidth={660}
+          asideWidth={620}
           aside={
             <div>
-              <Title kicker="Lists" size="md" lead="A list of terms, each with its description.">
+              <Title
+                kicker="Lists"
+                size="md"
+                lead="A list of terms, each with its description. Think of a glossary."
+              >
                 Description list
               </Title>
-              <Callout className="mt-10">dl is not used very often.</Callout>
+              <Callout className="mt-10">
+                dt is the term. dd is its description. dl is not used very often.
+              </Callout>
             </div>
           }
         >
           <div className="grid grid-cols-[1fr_1fr] items-start gap-8">
             <Code
-              size={27}
+              size={25}
               guides
               lines={[
                 "<dl>",
-                "  <dt>Frontend</dt>",
-                "  <dd>Html</dd>",
-                "  <dd>css</dd>",
-                "  <dt>Backend</dt>",
-                "  <dd>PHP</dd>",
-                "  <dd>Python</dd>",
+                "  <dt>HTML</dt>",
+                "  <dd>The structure of a page</dd>",
+                "  <dt>CSS</dt>",
+                "  <dd>The look of a page</dd>",
+                "  <dt>JavaScript</dt>",
+                "  <dd>The behaviour of a page</dd>",
                 "</dl>",
               ]}
             />
             <Result>
-              <div className="font-bold">Frontend</div>
-              <div className="pl-10">Html</div>
-              <div className="pl-10">css</div>
-              <div className="mt-3 font-bold">Backend</div>
-              <div className="pl-10">PHP</div>
-              <div className="pl-10">Python</div>
+              <div className="font-bold">HTML</div>
+              <div className="pl-10 text-[30px]">The structure of a page</div>
+              <div className="mt-3 font-bold">CSS</div>
+              <div className="pl-10 text-[30px]">The look of a page</div>
+              <div className="mt-3 font-bold">JavaScript</div>
+              <div className="pl-10 text-[30px]">The behaviour of a page</div>
             </Result>
           </div>
         </Split>

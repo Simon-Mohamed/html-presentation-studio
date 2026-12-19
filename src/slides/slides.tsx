@@ -12,6 +12,7 @@ import { NEW_TEXT } from "./new-text";
 import { NEW_CONTAINERS_FORMS } from "./new-containers-forms";
 import { NEW_LINKS_IMAGES } from "./new-links-images";
 import { NEW_ENVIRONMENT } from "./new-environment";
+import { NEW_REVISION } from "./new-revision";
 import { MANIFEST } from "./manifest";
 
 export type SlideDef = {
@@ -41,6 +42,7 @@ export const SLIDES: SlideDef[] = [
   ...NEW_CONTAINERS_FORMS,
   ...NEW_LINKS_IMAGES,
   ...NEW_ENVIRONMENT,
+  ...NEW_REVISION,
 ];
 
 export const SLIDE_BY_ID: ReadonlyMap<string, SlideDef> = (() => {

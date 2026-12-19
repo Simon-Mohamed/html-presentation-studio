@@ -405,7 +405,7 @@ export const MODULE_02: SlideDef[] = [
         n={n}
         kicker="HTML text"
         title="Lists"
-        items={["Ordered lists", "Unordered lists", "Nested lists"]}
+        items={["Ordered lists", "Unordered lists", "Nested lists", "Description lists"]}
         icon={<Type />}
       />
     ),
@@ -417,45 +417,66 @@ export const MODULE_02: SlideDef[] = [
     steps: 1,
     render: (_s, n) => (
       <Slide n={n} module={M2}>
-        <Title
-          kicker="Two kinds"
-          size="md"
-          lead="There are 2 list types in HTML, used for different purposes."
-        >
+        <Title kicker="Three kinds" size="md" lead="Three list types, for three purposes.">
           List types
         </Title>
-        <div className="rise mt-10 grid grid-cols-2 gap-10">
+        <div className="rise mt-8 grid grid-cols-3 gap-8">
           {[
-            { name: "Ordered", kind: "Numbered", ord: true },
-            { name: "Unordered", kind: "Bulleted", ord: false },
-          ].map(({ name, kind, ord }) => (
+            {
+              name: "Unordered",
+              tag: "ul",
+              rule: "The order does not matter",
+              head: "Shopping list",
+              items: ["Milk", "Eggs", "Bread"],
+              kind: "bullet",
+            },
+            {
+              name: "Ordered",
+              tag: "ol",
+              rule: "The order matters: steps",
+              head: "Make tea",
+              items: ["Boil the water", "Add the tea", "Wait three minutes"],
+              kind: "number",
+            },
+            {
+              name: "Description",
+              tag: "dl",
+              rule: "Terms and their descriptions",
+              head: "Glossary",
+              items: ["HTML: the structure", "CSS: the look", "JavaScript: the behaviour"],
+              kind: "term",
+            },
+          ].map((l) => (
             <div
-              key={name}
-              className={`flex h-[480px] flex-col justify-between p-12 ${
-                ord
+              key={l.tag}
+              className={`flex h-[540px] flex-col p-9 ${
+                l.kind === "number"
                   ? "rounded-[90px_28px_28px_28px] bg-[image:var(--gradient-red)] text-white shadow-[0_40px_60px_-30px_var(--primary)]"
                   : "slide-card !rounded-[28px_90px_28px_28px]"
               }`}
             >
-              <div className="flex flex-col gap-5">
-                {[260, 380, 320].map((w, i) => (
-                  <div key={i} className="flex items-center gap-6">
-                    {ord ? (
-                      <span className="w-[52px] font-mono text-[42px] font-bold">{i + 1}.</span>
+              <div className="flex items-baseline justify-between">
+                <span className="slide-display text-[50px] font-extrabold leading-none">
+                  {l.name}
+                </span>
+                <span className="slide-mono text-[40px] font-bold opacity-80">{`<${l.tag}>`}</span>
+              </div>
+              <div className="slide-kicker mt-8 !text-[22px] opacity-70">{l.head}</div>
+              <div className="mt-4 flex flex-col gap-4 text-[32px]">
+                {l.items.map((t, i) => (
+                  <div key={t} className="flex items-center gap-4">
+                    {l.kind === "number" ? (
+                      <span className="w-[44px] font-mono font-bold">{i + 1}.</span>
+                    ) : l.kind === "bullet" ? (
+                      <span className="mx-[10px] h-[16px] w-[16px] rounded-full bg-primary" />
                     ) : (
-                      <span className="mx-[16px] h-[20px] w-[20px] rounded-full bg-primary" />
+                      <span className="w-[16px] font-mono font-bold text-primary">—</span>
                     )}
-                    <span
-                      className={`h-[20px] rounded-full ${ord ? "bg-white/45" : "bg-border"}`}
-                      style={{ width: w }}
-                    />
+                    <span>{t}</span>
                   </div>
                 ))}
               </div>
-              <div>
-                <div className="slide-display text-[56px] font-extrabold leading-none">{name}</div>
-                <div className="slide-body-lg mt-2 opacity-75">{kind}</div>
-              </div>
+              <div className="mt-auto text-[30px] font-semibold leading-snug">{l.rule}</div>
             </div>
           ))}
         </div>
@@ -522,7 +543,8 @@ export const MODULE_02: SlideDef[] = [
                 Ordered list tags
               </Title>
               <Callout className="mt-10">
-                List items are indented and nested inside the list tag.
+                List items are indented and nested inside the list tag. In an ordered list the order
+                matters: each item is a step.
               </Callout>
             </div>
           }
@@ -532,9 +554,9 @@ export const MODULE_02: SlideDef[] = [
             guides
             lines={[
               "<ol>",
-              "  <li>Cairo</li>",
-              "  <li>Alexandria</li>",
-              "  <li>Aswan</li>",
+              "  <li>Boil the water</li>",
+              "  <li>Add the tea</li>",
+              "  <li>Wait three minutes</li>",
               "</ol>",
             ]}
             tags={{ 0: "list opening tag", 1: "list item", 4: "list closing tag" }}
@@ -853,66 +875,6 @@ export const MODULE_02: SlideDef[] = [
         </div>
       </Slide>
     ),
-  },
-  /* 75 — DevTools divider (ink) */
-  {
-    id: "chrome-devtools",
-    title: "Chrome DevTools",
-    steps: 1,
-    render: (_s, n) => (
-      <TopicDivider
-        n={n}
-        kicker="HTML text"
-        title="Chrome DevTools"
-        items={["What are Chrome DevTools", "How to use Chrome DevTools"]}
-        icon={<Wrench />}
-      />
-    ),
-  },
-  /* 76 — what are Chrome DevTools? */
-  {
-    id: "what-are-chrome-devtools",
-    title: "What are Chrome DevTools?",
-    steps: 1,
-    render: (_s, n) => {
-      const items: [ReactNode, string][] = [
-        [<Code2 key="a" className="h-[72px] w-[72px]" />, "See the page’s underlying HTML and CSS"],
-        [<Terminal key="b" className="h-[72px] w-[72px]" />, "View and interact with JavaScript"],
-        [<Globe key="c" className="h-[72px] w-[72px]" />, "Information about network requests"],
-      ];
-      return (
-        <Slide n={n} module={M2}>
-          <Split
-            asideWidth={620}
-            aside={
-              <Title
-                kicker="Browser toolbox"
-                size="sm"
-                lead="A set of web development tools built into the Chrome browser that lets developers inspect, debug and profile web apps."
-              >
-                What are Chrome DevTools?
-              </Title>
-            }
-          >
-            <div className="rise flex flex-col gap-6">
-              {items.map(([icon, text], i) => (
-                <div
-                  key={text}
-                  className={`flex items-center gap-8 px-10 py-9 ${
-                    i === 0
-                      ? "rounded-[90px_28px_28px_28px] bg-[image:var(--gradient-red)] text-white shadow-[0_40px_60px_-30px_var(--primary)]"
-                      : "slide-card !rounded-[28px]"
-                  }`}
-                >
-                  <span className={i === 0 ? "text-white" : "text-primary"}>{icon}</span>
-                  <div className="slide-display text-[40px] font-bold leading-[1.2]">{text}</div>
-                </div>
-              ))}
-            </div>
-          </Split>
-        </Slide>
-      );
-    },
   },
 ];
 

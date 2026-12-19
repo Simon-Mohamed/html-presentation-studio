@@ -15,6 +15,7 @@ import {
   Mic,
   Palette,
   Sigma,
+  Table2,
   Type,
   Zap,
 } from "lucide-react";
@@ -80,14 +81,23 @@ export const MODULE_01: SlideDef[] = [
     title: "HTML — presentation slides",
     steps: 1,
     render: (_s, n) => (
-      <Slide tone="red" n={n} module="Information Technology Institute · Menoufia">
-        <div className="rise flex h-full flex-col justify-center">
-          <h1 className="slide-title-lg !text-[300px] !leading-[0.95]">
-            <span className="opacity-40">&lt;</span>HTML<span className="opacity-40">/&gt;</span>
-          </h1>
-          <p className="slide-body-lg mt-12 max-w-[1100px] opacity-90">
-            Web development course · Part 1 presentation slides
-          </p>
+      <Slide n={n} module="Information Technology Institute · Menoufia">
+        <div className="rise relative flex h-full items-center">
+          <div className="relative z-10 max-w-[1020px]">
+            <div className="slide-kicker !text-[28px] text-primary">Web development course</div>
+            <h1 className="slide-title-lg mt-6 !text-[300px] !leading-[0.9] !tracking-[-0.03em]">
+              HTML
+            </h1>
+            <div className="title-bar !w-[170px]" />
+            <p className="slide-body-lg mt-10 max-w-[860px] opacity-75">
+              From your first tag to a working web page.
+            </p>
+          </div>
+          <div className="absolute bottom-[10px] right-0 top-[10px] flex w-[600px] items-center justify-center rounded-[160px_30px_30px_30px] bg-[image:var(--gradient-red)]">
+            <span className="slide-mono text-[290px] font-light leading-none text-white/90">
+              &lt;/&gt;
+            </span>
+          </div>
         </div>
       </Slide>
     ),
@@ -95,53 +105,57 @@ export const MODULE_01: SlideDef[] = [
   /* 2 — course map: a roadmap, not a grid of cards */
   {
     id: "course-map",
-    title: "Course map",
+    title: "Course roadmap",
     steps: 1,
     render: (_s, n) => {
-      const topics: [ReactNode, string, string][] = [
-        [<Code2 key="a" className={ico} />, "01", "Introduction to HTML"],
-        [<Type key="b" className={ico} />, "02", "HTML text"],
-        [<Link2 key="c" className={ico} />, "03", "Hyperlinks & attributes"],
-        [<ImageIcon key="d" className={ico} />, "04", "Self-closing tags & images"],
-        [<AtSign key="e" className={ico} />, "05", "HTML forms"],
-        [<Boxes key="f" className={ico} />, "06", "Containers & semantic HTML"],
-        [<Sigma key="g" className={ico} />, "07", "Scientific HTML"],
+      const topics: { icon: ReactNode; name: string }[] = [
+        { icon: <Code2 />, name: "Introduction to HTML" },
+        { icon: <FileCode />, name: "Head Tags" },
+        { icon: <Type />, name: "HTML Text" },
+        { icon: <ImageIcon />, name: "Images" },
+        { icon: <Link2 />, name: "Hyperlinks & Attributes" },
+        { icon: <Boxes />, name: "Containers" },
+        { icon: <Table2 />, name: "Tables" },
+        { icon: <AtSign />, name: "Forms" },
       ];
       return (
-        <Slide n={n} module="Course map">
-          <Title kicker="Where we are going">Seven topics, one language</Title>
-          <div className="rise mt-6">
-            <div className="relative">
-              <div className="absolute left-[calc(100%/14)] right-[calc(100%/14)] top-[45px] h-[6px] rounded bg-border" />
-              <div className="absolute left-[calc(100%/14)] top-[45px] h-[6px] w-[calc(100%*2/7)] rounded bg-[image:var(--gradient-red)]" />
-              <div className="relative grid grid-cols-7">
-                {topics.map(([icon, num, label], i) => {
-                  const on = i < 3;
+        <Slide n={n} module="Course roadmap">
+          <Title
+            kicker="The learning journey"
+            size="md"
+            lead="Eight steps from your first tag to a working form."
+          >
+            Course roadmap
+          </Title>
+          <div className="rise mt-12 flex flex-col gap-14">
+            {[topics.slice(0, 4), topics.slice(4)].map((row, r) => (
+              <div key={r} className="relative grid grid-cols-4">
+                <div className="absolute left-[12.5%] right-[12.5%] top-[39px] h-[4px] rounded-full bg-border" />
+                {row.map((t, i) => {
+                  const num = r * 4 + i + 1;
+                  const last = num === 8;
                   return (
-                    <div key={num} className="flex flex-col items-center px-3 text-center">
+                    <div key={t.name} className="relative flex flex-col items-center text-center">
                       <span
-                        className={`grid h-[96px] w-[96px] place-items-center rounded-full font-mono text-[34px] font-bold ${
-                          on
-                            ? "bg-[image:var(--gradient-red)] text-white shadow-[0_20px_30px_-14px_var(--primary)]"
-                            : "border-[5px] border-border bg-white text-muted-foreground"
+                        className={`relative z-10 grid h-[80px] w-[80px] place-items-center rounded-full font-mono text-[34px] font-bold ${
+                          last
+                            ? "bg-[image:var(--gradient-red)] text-white shadow-[0_18px_30px_-14px_var(--primary)]"
+                            : "border-[4px] border-primary bg-white text-primary"
                         }`}
                       >
-                        {num}
+                        {String(num).padStart(2, "0")}
                       </span>
-                      <span className={`mt-9 ${on ? "text-primary" : "text-muted-foreground/60"}`}>
-                        {icon}
+                      <span className="mt-6 text-primary [&>svg]:h-[46px] [&>svg]:w-[46px]">
+                        {t.icon}
                       </span>
-                      <div
-                        className={`mt-4 font-display text-[32px] font-bold leading-[1.15] ${on ? "" : "text-muted-foreground"}`}
-                      >
-                        {label}
-                      </div>
+                      <span className="slide-display mt-3 max-w-[330px] text-[38px] font-bold leading-[1.15]">
+                        {t.name}
+                      </span>
                     </div>
                   );
                 })}
               </div>
-            </div>
-            <Callout className="mt-14 !text-[30px]">Topics 01–03 are covered in this part.</Callout>
+            ))}
           </div>
         </Slide>
       );
@@ -225,57 +239,6 @@ export const MODULE_01: SlideDef[] = [
       );
     },
   },
-  /* 7 — a page and its parts */
-  {
-    id: "a-page-and-its-parts",
-    title: "A page and its parts",
-    steps: 1,
-    render: (_s, n) => (
-      <Slide n={n} module={M1}>
-        <Split
-          asideWidth={440}
-          gap={50}
-          aside={
-            <Title kicker="Example" size="sm">
-              Every part of a page is an element
-            </Title>
-          }
-        >
-          <Zoom z={0.78} width={1500} style={{ marginLeft: "auto" }}>
-            <Browser url="top-5-places.html">
-              <div className="mp" style={{ padding: "64px 70px 48px" }}>
-                <Mark label="Heading" side="left">
-                  <h1 className="mp-h1" style={{ textAlign: "left", fontSize: 52 }}>
-                    Top 5 Places to Study
-                  </h1>
-                </Mark>
-                <div style={{ height: 52 }} />
-                <Mark label="Paragraph" side="left">
-                  <p className="mp-p" style={{ maxWidth: "none" }}>
-                    My list of the quiet corners where I get the most done.
-                  </p>
-                </Mark>
-                <div className="mt-14 flex items-start gap-20">
-                  <Mark label="Image" side="left">
-                    <Landscape />
-                  </Mark>
-                  <Mark label="Numbered list" side="left">
-                    <ol className="list-decimal pl-12 text-[34px] leading-[1.5]">
-                      <li>The library</li>
-                      <li>A quiet lab</li>
-                      <li>Campus garden</li>
-                      <li>Home desk</li>
-                      <li>Coffee shop</li>
-                    </ol>
-                  </Mark>
-                </div>
-              </div>
-            </Browser>
-          </Zoom>
-        </Split>
-      </Slide>
-    ),
-  },
   /* 8 — foundation (ink): a stack, HTML at the base */
   {
     id: "the-foundation-of-a-webpage",
@@ -284,55 +247,65 @@ export const MODULE_01: SlideDef[] = [
     render: (_s, n) => {
       const layers: { icon: ReactNode; name: string; text: string; w: number; main: boolean }[] = [
         {
-          icon: <Zap className="h-[56px] w-[56px]" />,
+          icon: <Zap className="h-[52px] w-[52px]" />,
           name: "JavaScript",
           text: "Behaviour and interaction",
-          w: 980,
+          w: 820,
           main: false,
         },
         {
-          icon: <Palette className="h-[56px] w-[56px]" />,
+          icon: <Palette className="h-[52px] w-[52px]" />,
           name: "CSS",
           text: "Colours, fonts and layout",
-          w: 1340,
+          w: 1000,
           main: false,
         },
         {
-          icon: <Layers className="h-[56px] w-[56px]" />,
+          icon: <Layers className="h-[52px] w-[52px]" />,
           name: "HTML",
           text: "Structure and content",
-          w: 1700,
+          w: 1180,
           main: true,
         },
       ];
       return (
-        <Slide tone="ink" n={n} module={M1}>
-          <Title
-            kicker="The big picture"
-            size="md"
-            lead="HTML is needed on every webpage in order to display content."
-          >
-            HTML is the foundation of a webpage
-          </Title>
-          <div className="rise mt-10 flex flex-col items-center gap-4">
-            {layers.map((l) => (
-              <div
-                key={l.name}
-                className={`flex items-center gap-8 px-12 ${
-                  l.main
-                    ? "h-[170px] rounded-[90px_28px_28px_28px] bg-[image:var(--gradient-red)] shadow-[0_40px_70px_-30px_var(--primary)]"
-                    : "h-[132px] rounded-[70px_24px_24px_24px] border border-white/15 bg-white/[0.06]"
-                }`}
-                style={{ width: l.w }}
+        <Slide n={n} module={M1}>
+          <Split
+            asideWidth={470}
+            gap={60}
+            aside={
+              <Title
+                kicker="The big picture"
+                size="md"
+                lead="HTML is needed on every webpage in order to display content."
               >
-                <span className={l.main ? "text-white" : "text-primary-soft/80"}>{l.icon}</span>
-                <span className="slide-display text-[68px] font-extrabold leading-none">
-                  {l.name}
-                </span>
-                <span className="slide-body-lg ml-auto opacity-80">{l.text}</span>
+                HTML is the foundation of a webpage
+              </Title>
+            }
+          >
+            <div className="rise flex h-full flex-col items-center justify-center gap-5">
+              {layers.map((l) => (
+                <div
+                  key={l.name}
+                  className={`flex items-center gap-7 px-10 ${
+                    l.main
+                      ? "h-[150px] rounded-[70px_24px_24px_24px] bg-[image:var(--gradient-red)] text-white"
+                      : "h-[120px] rounded-[56px_20px_20px_20px] border-2 border-border bg-white"
+                  }`}
+                  style={{ width: l.w, maxWidth: "100%" }}
+                >
+                  <span className={l.main ? "text-white" : "text-primary"}>{l.icon}</span>
+                  <span className="slide-display text-[60px] font-extrabold leading-none">
+                    {l.name}
+                  </span>
+                  <span className="slide-body-lg ml-auto !text-[30px] opacity-80">{l.text}</span>
+                </div>
+              ))}
+              <div className="slide-kicker mt-2 !text-[24px] opacity-60">
+                Each layer is built on top of HTML
               </div>
-            ))}
-          </div>
+            </div>
+          </Split>
         </Slide>
       );
     },
@@ -340,57 +313,23 @@ export const MODULE_01: SlideDef[] = [
   /* 9–11 — HTML tags */
   {
     id: "html-tags",
-    title: "HTML tags",
-    steps: 3,
-    render: (s, n) => (
+    title: "What are HTML tags?",
+    steps: 1,
+    render: (_s, n) => (
       <Slide n={n} module={M1}>
-        <Title
-          kicker="Anatomy"
-          size="md"
-          lead="A tag wraps content and gives instructions to the browser."
-        >
-          HTML tags
-        </Title>
-        <div className="fade-in mt-8">
-          {s === 0 && (
-            <Anatomy
-              size={116}
-              parts={[
-                { text: "<p>", label: "Opening tag" },
-                { text: "  Hello, ITI  ", label: "Content", at: "below", kind: "text" },
-                { text: "</p>", label: "Closing tag" },
-              ]}
-            />
-          )}
-          {s === 1 && (
-            <Anatomy
-              size={100}
-              parts={[
-                { text: "<", label: "Left angle bracket", at: "below" },
-                { text: "p", label: "Tag name" },
-                { text: ">", label: "Right angle bracket", at: "below" },
-                { text: " Hello ", label: "Content", kind: "text" },
-                { text: "<", label: "Left angle bracket", at: "below" },
-                { text: "/", label: "Forward slash" },
-                { text: "p", label: "Tag name" },
-                { text: ">", label: "Right angle bracket", at: "below" },
-              ]}
-            />
-          )}
-          {s === 2 && (
-            <div className="flex flex-col items-center pt-6">
-              <div className="slide-mono text-[116px] font-bold leading-none">
-                <span className="text-primary">{"<p>"}</span>
-                <span className="slide-display font-extrabold">Hello, ITI</span>
-                <span className="text-primary">{"</p>"}</span>
-              </div>
-              <div className="mt-6 h-[40px] w-[900px] rounded-b-[28px] border-x-[6px] border-b-[6px] border-primary" />
-              <div className="slide-kicker mt-4 !text-[34px] text-primary">Element</div>
-              <Callout className="mt-8">
-                Opening tag + content + closing tag = one HTML element.
-              </Callout>
-            </div>
-          )}
+        <div className="rise relative flex h-full items-center">
+          <div className="relative z-10 max-w-[1150px]">
+            <div className="slide-kicker !text-[28px] text-primary">HTML tags</div>
+            <h2 className="slide-title-lg mt-6 !text-[150px] !leading-[1]">What Are HTML Tags?</h2>
+            <div className="title-bar !w-[170px]" />
+            <p className="slide-body-lg mt-10 max-w-[1000px] opacity-80">
+              A browser only sees text. How does it know what is a heading, a paragraph or a
+              picture?
+            </p>
+          </div>
+          <div className="slide-mono absolute right-[20px] top-1/2 -translate-y-1/2 text-[440px] font-bold leading-none text-primary/15">
+            ?
+          </div>
         </div>
       </Slide>
     ),
@@ -485,80 +424,6 @@ export const MODULE_01: SlideDef[] = [
                 </FileSheet>
               );
             })}
-          </div>
-        </Slide>
-      );
-    },
-  },
-  /* 15 — creating, editing, viewing: two pipelines */
-  {
-    id: "creating-editing-and-viewing-files",
-    title: "Creating, editing and viewing files",
-    steps: 1,
-    render: (_s, n) => {
-      const rows: {
-        name: string;
-        i1: ReactNode;
-        l1: string;
-        i2: ReactNode;
-        l2: string;
-        ext: string;
-        on: boolean;
-      }[] = [
-        {
-          name: "Images",
-          i1: <ImageIcon key="a" className="h-[64px] w-[64px]" />,
-          l1: "Photo editor",
-          i2: <Eye key="b" className="h-[64px] w-[64px]" />,
-          l2: "Image viewer",
-          ext: ".jpg",
-          on: false,
-        },
-        {
-          name: "HTML",
-          i1: <Code2 key="c" className="h-[64px] w-[64px]" />,
-          l1: "Code editor",
-          i2: <Globe key="d" className="h-[64px] w-[64px]" />,
-          l2: "Web browser",
-          ext: ".html",
-          on: true,
-        },
-      ];
-      return (
-        <Slide n={n} module={M1}>
-          <Title
-            kicker="Two tools, one file"
-            size="md"
-            lead="Files are often created and edited in one program and viewed in another."
-          >
-            Creating, editing and viewing files
-          </Title>
-          <div className="rise mt-10 flex flex-col gap-7">
-            {rows.map((r) => (
-              <div
-                key={r.name}
-                className={`flex h-[200px] items-center gap-10 rounded-[90px_28px_28px_28px] px-14 ${
-                  r.on
-                    ? "bg-[image:var(--gradient-red)] text-white shadow-[0_40px_60px_-30px_var(--primary)]"
-                    : "border border-border bg-white shadow-[0_30px_60px_-34px_color-mix(in_oklab,var(--primary)_35%,transparent)]"
-                }`}
-              >
-                <div className="w-[170px]">
-                  <Tag solid={!r.on}>{r.name}</Tag>
-                </div>
-                <div className="flex w-[260px] flex-col items-center gap-2 text-center">
-                  <span className={r.on ? "text-white" : "text-primary"}>{r.i1}</span>
-                  <div className="slide-display text-[34px] font-bold">{r.l1}</div>
-                  <div className="slide-kicker !text-[18px] opacity-70">Create / edit</div>
-                </div>
-                <FlowArrow label={r.ext} light={r.on} />
-                <div className="flex w-[260px] flex-col items-center gap-2 text-center">
-                  <span className={r.on ? "text-white" : "text-primary"}>{r.i2}</span>
-                  <div className="slide-display text-[34px] font-bold">{r.l2}</div>
-                  <div className="slide-kicker !text-[18px] opacity-70">View</div>
-                </div>
-              </div>
-            ))}
           </div>
         </Slide>
       );

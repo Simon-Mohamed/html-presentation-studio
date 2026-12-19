@@ -1,4 +1,6 @@
-import { Callout, Card, Code, Slide, Title } from "./parts";
+import { Heart, House, Mail, Phone, Search, Star } from "lucide-react";
+import { Callout, Card, Code, Slide, Split, Title } from "./parts";
+import { SiteLink } from "./new-parts";
 import type { SlideDef } from "./slides";
 
 /*
@@ -12,40 +14,6 @@ const M3 = "03 · Hyperlinks & attributes";
 const M4 = "04 · Self-closing tags & images";
 
 export const NEW_LINKS_IMAGES: SlideDef[] = [
-  /* N-23 — alt and title (notes p. 10: "alt → screen reader → SEO, for people who cannot see"; "title") */
-  {
-    id: "image-title-attribute",
-    title: "The title attribute",
-    steps: 1,
-    render: (_s, n) => (
-      <Slide n={n} module={M4}>
-        <Title
-          kicker="Image attributes"
-          size="md"
-          lead="Two text attributes you can give an image."
-        >
-          alt and title
-        </Title>
-        <div className="mt-12 grid grid-cols-2 gap-12">
-          <Card className="!p-10">
-            <div className="slide-mono text-[48px] font-bold text-primary">alt</div>
-            <ul className="mt-6 flex flex-col gap-3 text-[32px] leading-[1.3] opacity-85">
-              <li>Read by screen readers</li>
-              <li>Helps SEO</li>
-              <li>For people who cannot see the image</li>
-            </ul>
-          </Card>
-          <Card className="!p-10">
-            <div className="slide-mono text-[48px] font-bold text-primary">title</div>
-            {/* PENDING (instructor): what to teach about `title` — the notes only name it. */}
-            <p className="mt-6 text-[32px] leading-[1.3] opacity-85">
-              Another text attribute for the image.
-            </p>
-          </Card>
-        </div>
-      </Slide>
-    ),
-  },
   /* N-24 — image sources (notes p. 10 side notes; the demo uses an unsplash address) */
   {
     id: "image-sources",
@@ -53,27 +21,36 @@ export const NEW_LINKS_IMAGES: SlideDef[] = [
     steps: 1,
     render: (_s, n) => (
       <Slide n={n} module={M4}>
-        <Title kicker="Images" size="md" lead="Two places to get images for your pages.">
+        <Title kicker="Images" size="md">
           Where to find images
         </Title>
-        <div className="mt-10 grid grid-cols-2 gap-12">
-          <Card className="!p-10">
-            <div className="text-[48px] font-bold text-primary">Unsplash</div>
-            <p className="mt-4 text-[32px] leading-[1.3] opacity-85">Photos.</p>
-          </Card>
-          <Card className="!p-10">
-            <div className="text-[48px] font-bold text-primary">unDraw</div>
-            <p className="mt-4 text-[32px] leading-[1.3] opacity-85">Illustration images.</p>
-          </Card>
+        <div className="mt-6 grid grid-cols-2 gap-10">
+          <div className="flex flex-col gap-4">
+            <div className="slide-kicker text-primary">Get images</div>
+            <SiteLink href="https://unsplash.com" name="Unsplash" note="Photos" />
+            <SiteLink href="https://undraw.co" name="unDraw" note="Illustration images" />
+          </div>
+          <div className="flex flex-col gap-5">
+            <div className="slide-kicker text-primary">Learn more about the img tag</div>
+            <SiteLink
+              href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/img"
+              name="MDN Web Docs"
+              note="The img element"
+            />
+            <SiteLink
+              href="https://www.w3schools.com/html/html_images.asp"
+              name="W3Schools"
+              note="HTML images"
+            />
+          </div>
         </div>
-        <div className="mt-10">
-          <div className="slide-kicker mb-3 text-primary">An image from the internet</div>
+        <div className="mt-8">
           <Code
-            size={28}
+            size={26}
             lines={['<img src="https://images.unsplash.com/photo-1606041008023-…" width="200">']}
           />
-          <p className="mt-4 text-[28px] opacity-75">
-            An online image needs an internet connection to be shown.
+          <p className="mt-3 text-[26px] opacity-75">
+            An image from the internet needs an internet connection to be shown.
           </p>
         </div>
       </Slide>
@@ -86,10 +63,30 @@ export const NEW_LINKS_IMAGES: SlideDef[] = [
     steps: 1,
     render: (_s, n) => (
       <Slide n={n} module={M4}>
-        <Title kicker="Images" size="md" lead="A set of ready-made icons for your pages.">
-          Font Awesome
-        </Title>
-        {/* PENDING (instructor): how Font Awesome is added and used — not in the notes. */}
+        <Split
+          asideWidth={700}
+          gap={80}
+          aside={
+            <Title kicker="Images" size="md" lead="A set of ready-made icons for your pages.">
+              Font Awesome
+            </Title>
+          }
+        >
+          <div className="rise grid grid-cols-3 gap-8">
+            {[House, Mail, Phone, Heart, Star, Search].map((Icon, i) => (
+              <div
+                key={i}
+                className={`grid h-[230px] place-items-center ${
+                  i === 0
+                    ? "rounded-[70px_24px_24px_24px] bg-[image:var(--gradient-red)] text-white"
+                    : "slide-card !rounded-[24px] text-primary"
+                }`}
+              >
+                <Icon className="h-[92px] w-[92px]" strokeWidth={1.6} />
+              </div>
+            ))}
+          </div>
+        </Split>
       </Slide>
     ),
   },
